@@ -135,10 +135,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-11-28T22:54:32.985076+00:00",
+          "tweet_id": "2126812012743139398",
+          "reply_tweet_id": "2126812014555148730"
         },
         "telegram_channel": {
           "posted": false,
@@ -149,6 +149,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "12089403",
+        "page": "https://www.pexels.com/photo/a-room-with-lights-12089403/",
+        "photographer": "Yusuf P",
+        "license": "Pexels License",
+        "phrases": [
+          "empty server room night",
+          "gym mat empty hall"
+        ],
+        "tokens": {
+          "input_tokens": 4108,
+          "output_tokens": 26
         }
       }
     }
