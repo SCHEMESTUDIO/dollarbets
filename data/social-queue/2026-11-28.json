@@ -80,10 +80,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-11-29T21:27:31.111735+00:00",
+          "tweet_id": "2127152498049720627",
+          "reply_tweet_id": "2127152500813803871"
         },
         "telegram_channel": {
           "posted": false,
@@ -95,6 +95,9 @@
           "posted_at": null,
           "message_id": null
         }
+      },
+      "photo": {
+        "used": false
       }
     },
     {
