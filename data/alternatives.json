@@ -1,221 +1,205 @@
 {
- "generated_at": "2026-11-29T02:53:07.811658+00:00",
+ "generated_at": "2026-11-30T03:10:44.741733+00:00",
  "markets": {
-  "KXROBOTMARS-35": {
-   "title": "A robot beats humans to Mars by 2035",
+  "KXNHLF10G-26NOV30CHIWPG-Y": {
+   "title": "Chicago vs Winnipeg: Goal in First 10 Minutes",
    "platform": "kalshi",
-   "payout": 1.86,
-   "url": "https://kalshi.com/markets/KXROBOTMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Science and Technology",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXROBOTMARS-35",
-     "title": "A robot beats humans to Mars by 2035",
-     "url": "https://kalshi.com/markets/KXROBOTMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 1.86,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXLIGAMX1HTOTAL-26NOV29CRALEO-2": {
-   "title": "Two goals before halftime tonight",
-   "platform": "kalshi",
-   "payout": 2.44,
-   "url": "https://kalshi.com/markets/KXLIGAMX1HTOTAL?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "payout": 1.64,
+   "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Sports",
    "alts": {
     "kalshi": {
-     "ticker": "KXLIGAMX1HTOTAL-26NOV29CRALEO-2",
-     "title": "Two goals before halftime tonight",
-     "url": "https://kalshi.com/markets/KXLIGAMX1HTOTAL?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 2.44,
+     "ticker": "KXNHLF10G-26NOV30CHIWPG-Y",
+     "title": "Chicago vs Winnipeg: Goal in First 10 Minutes",
+     "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 1.64,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-2407963": {
-   "title": "Kash Patel gets impeached by mid-2027",
+  "pmus-1987020": {
+   "title": "Who will host SNL in December 2026?: Jennifer Lawrence",
    "platform": "polymarket_us",
-   "payout": 4.35,
-   "url": "https://polymarket.us/event/congress-impeach-2027-06-30?marketSlug=pic-congress-impeach-2027-06-30-patel",
+   "payout": 2.04,
+   "url": "https://polymarket.us/event/snlhost-2026-12?marketSlug=phc-snlhost-2026-12-jenlaw",
+   "category": "Entertainment",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-1987020",
+     "title": "Who will host SNL in December 2026?: Jennifer Lawrence",
+     "url": "https://polymarket.us/event/snlhost-2026-12?marketSlug=phc-snlhost-2026-12-jenlaw",
+     "payout": 2.04,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXSNOWXMASCHI-25DEC26-0": {
+   "title": "Will it snow in Chicago on Christmas?",
+   "platform": "kalshi",
+   "payout": 2.5,
+   "url": "https://kalshi.com/markets/KXSNOWXMASCHI?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Climate and Weather",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXSNOWXMASCHI-25DEC26-0",
+     "title": "Will it snow in Chicago on Christmas?",
+     "url": "https://kalshi.com/markets/KXSNOWXMASCHI?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 2.5,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-2637907": {
+   "title": "Traffic through the Strait of Hormuz this week?: 18+ Ships",
+   "platform": "polymarket_us",
+   "payout": 3.57,
+   "url": "https://polymarket.us/event/hormuz-week-2026-11-29?marketSlug=stsc-hormuz-week-2026-11-29-ge18",
    "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-2407963",
-     "title": "Kash Patel gets impeached by mid-2027",
-     "url": "https://polymarket.us/event/congress-impeach-2027-06-30?marketSlug=pic-congress-impeach-2027-06-30-patel",
-     "payout": 4.35,
+     "ticker": "pmus-2637907",
+     "title": "Traffic through the Strait of Hormuz this week?: 18+ Ships",
+     "url": "https://polymarket.us/event/hormuz-week-2026-11-29?marketSlug=stsc-hormuz-week-2026-11-29-ge18",
+     "payout": 3.57,
      "same": true,
      "sim": 1.0
     },
     "kalshi": {
-     "ticker": "KXPATELIMPEACH-28JAN01-27APR01",
-     "title": "Will Kash Patel be impeached?",
-     "url": "https://kalshi.com/markets/KXPATELIMPEACH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 5.0,
-     "same": false,
-     "sim": 0.6
-    }
-   }
-  },
-  "pmus-1450123": {
-   "title": "Digger lands a Best Film Editing nomination",
-   "platform": "polymarket_us",
-   "payout": 5.26,
-   "url": "https://polymarket.us/event/oscars-nom-bstedit-2027-01-21?marketSlug=tac-oscars-nom-bstedit-2027-01-21-digger",
-   "category": "Entertainment",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-1450123",
-     "title": "Digger lands a Best Film Editing nomination",
-     "url": "https://polymarket.us/event/oscars-nom-bstedit-2027-01-21?marketSlug=tac-oscars-nom-bstedit-2027-01-21-digger",
-     "payout": 5.26,
-     "same": true,
-     "sim": 1.0
-    },
-    "polymarket": {
-     "ticker": "0xf9789f83e60d5c0cb32c9de28988355d2a80a9c1997fa2e02b2691f65ba5db75",
-     "title": "Will \"Digger\" be nominated for Best Film Editing at the 99th Academy Awards?",
-     "url": "https://polymarket.com/event/oscars-2027-best-film-editing-nominations-20261013180153422",
-     "payout": 6.9,
+     "ticker": "KXHORMUZWEEKLY-26DEC06-T40",
+     "title": "Traffic through the Strait of Hormuz? (11/30 - 12/6)",
+     "url": "https://kalshi.com/markets/KXHORMUZWEEKLY?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 50.0,
      "same": false,
      "sim": 0.44
     }
    }
   },
-  "pmus-2362236": {
-   "title": "Rooster wins the Golden Globe for Best Comedy Series",
+  "pmus-1323201": {
+   "title": "US Birth Rate in 2026? (Per 1000 Women): 52.5+",
    "platform": "polymarket_us",
-   "payout": 6.67,
-   "url": "https://polymarket.us/event/globes-tvmc-2027-01-10?marketSlug=tac-globes-tvmc-2027-01-10-rooroo",
-   "category": "Entertainment",
+   "payout": 4.35,
+   "url": "https://polymarket.us/event/usbirth-gfr-2026?marketSlug=gfrc-usbirth-gfr-2026-gte52pt5",
+   "category": "Science and Technology",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-2362236",
-     "title": "Rooster wins the Golden Globe for Best Comedy Series",
-     "url": "https://polymarket.us/event/globes-tvmc-2027-01-10?marketSlug=tac-globes-tvmc-2027-01-10-rooroo",
+     "ticker": "pmus-1323201",
+     "title": "US Birth Rate in 2026? (Per 1000 Women): 52.5+",
+     "url": "https://polymarket.us/event/usbirth-gfr-2026?marketSlug=gfrc-usbirth-gfr-2026-gte52pt5",
+     "payout": 4.35,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-800572": {
+   "title": "Which Central Banks Will Cut by Dec. 31?: Bank of Japan",
+   "platform": "polymarket_us",
+   "payout": 6.67,
+   "url": "https://polymarket.us/event/cut-by-2026-12-31?marketSlug=cbpac-cut-by-2026-12-31-boj",
+   "category": "Other",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-800572",
+     "title": "Which Central Banks Will Cut by Dec. 31?: Bank of Japan",
+     "url": "https://polymarket.us/event/cut-by-2026-12-31?marketSlug=cbpac-cut-by-2026-12-31-boj",
      "payout": 6.67,
      "same": true,
      "sim": 1.0
     },
     "kalshi": {
-     "ticker": "KXGGWINNER-TVCOM27-NOB",
-     "title": "Golden Globe Winner:  Best Television Series - Comedy or Musical",
-     "url": "https://kalshi.com/markets/KXGGWINNER?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 50.0,
-     "same": false,
-     "sim": 0.42
-    }
-   }
-  },
-  "pmus-1022776": {
-   "title": "Fed funds rate sits at 5% or higher in 2027",
-   "platform": "polymarket_us",
-   "payout": 11.11,
-   "url": "https://polymarket.us/event/fedfnds-ondt-2027-12-31?marketSlug=rvcus-fedfnds-ondt-2027-12-31-gte5pt00",
-   "category": "Other",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-1022776",
-     "title": "Fed funds rate sits at 5% or higher in 2027",
-     "url": "https://polymarket.us/event/fedfnds-ondt-2027-12-31?marketSlug=rvcus-fedfnds-ondt-2027-12-31-gte5pt00",
-     "payout": 11.11,
-     "same": true,
-     "sim": 1.0
-    },
-    "kalshi": {
-     "ticker": "KXFEDFUNDSYEAR-37JAN01-T4.25",
-     "title": "Fed funds rate at end of 2036",
-     "url": "https://kalshi.com/markets/KXFEDFUNDSYEAR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "ticker": "KXCBRATEHIKE-27-SNB",
+     "title": "Which central banks will hike before 2027?",
+     "url": "https://kalshi.com/markets/KXCBRATEHIKE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
      "payout": 3.45,
      "same": false,
-     "sim": 0.5
+     "sim": 0.43
     }
    }
   },
-  "pmus-1279674": {
-   "title": "Jaafar Jackson is the most googled actor of 2026",
-   "platform": "polymarket_us",
+  "KXCABLEAVE-26NOV06-26DEC": {
+   "title": "Will any member of Trump's Cabinet leave before Dec 2026?",
+   "platform": "kalshi",
    "payout": 14.29,
-   "url": "https://polymarket.us/event/gsearch-1actor-2026?marketSlug=gsrc-gsearch-1actor-2026-jaajac",
-   "category": "Other",
+   "url": "https://kalshi.com/markets/KXCABLEAVE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Politics",
    "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-1279674",
-     "title": "Jaafar Jackson is the most googled actor of 2026",
-     "url": "https://polymarket.us/event/gsearch-1actor-2026?marketSlug=gsrc-gsearch-1actor-2026-jaajac",
+    "kalshi": {
+     "ticker": "KXCABLEAVE-26NOV06-26DEC",
+     "title": "Will any member of Trump's Cabinet leave before Dec 2026?",
+     "url": "https://kalshi.com/markets/KXCABLEAVE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
      "payout": 14.29,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXUSAIRANAGREEMENT-27": {
-   "title": "The US and Iran sign a nuclear deal this year",
+  "pmus-2854942": {
+   "title": "US Diesel Prices This Week: Above $5.6600",
+   "platform": "polymarket_us",
+   "payout": 14.29,
+   "url": "https://polymarket.us/event/usdsl-week-2026-11-30?marketSlug=aaagaspc-usdsl-week-2026-11-30-gt5pt6600",
+   "category": "Other",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-2854942",
+     "title": "US Diesel Prices This Week: Above $5.6600",
+     "url": "https://polymarket.us/event/usdsl-week-2026-11-30?marketSlug=aaagaspc-usdsl-week-2026-11-30-gt5pt6600",
+     "payout": 14.29,
+     "same": true,
+     "sim": 1.0
+    },
+    "kalshi": {
+     "ticker": "KXDIESELW-26NOV30-T5.92",
+     "title": "Diesel prices this week",
+     "url": "https://kalshi.com/markets/KXDIESELW?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 50.0,
+     "same": false,
+     "sim": 0.5
+    }
+   }
+  },
+  "KXTRDBAN-25DEC31-27": {
+   "title": "Will a Congressional stock trading ban become law by December 31, 2026?",
    "platform": "kalshi",
-   "payout": 35.71,
-   "url": "https://kalshi.com/markets/KXUSAIRANAGREEMENT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "payout": 21.28,
+   "url": "https://kalshi.com/markets/KXTRDBAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Politics",
    "alts": {
     "kalshi": {
-     "ticker": "KXUSAIRANAGREEMENT-27",
-     "title": "The US and Iran sign a nuclear deal this year",
-     "url": "https://kalshi.com/markets/KXUSAIRANAGREEMENT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 35.71,
+     "ticker": "KXTRDBAN-25DEC31-27",
+     "title": "Will a Congressional stock trading ban become law by December 31, 2026?",
+     "url": "https://kalshi.com/markets/KXTRDBAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 21.28,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXMODELHIGH-27-1550-OTHE": {
-   "title": "Some other model hits 1550 on Text Arena first",
-   "platform": "kalshi",
-   "payout": 50.0,
-   "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Science and Technology",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXMODELHIGH-27-1550-OTHE",
-     "title": "Some other model hits 1550 on Text Arena first",
-     "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 50.0,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-1495655": {
-   "title": "Taylor Rogers becomes the next White House press secretary",
+  "pmus-276876": {
+   "title": "Who Will Have a #1 Song in 2026?: Doja Cat",
    "platform": "polymarket_us",
    "payout": 100.0,
-   "url": "https://polymarket.us/event/presssec-repkz?marketSlug=nphc-presssec-repkz-tayrog",
-   "category": "World",
+   "url": "https://polymarket.us/event/bilbrd-1song-any2026?marketSlug=ccpc-bilbrd-1song-any2026-dojcat",
+   "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1495655",
-     "title": "Taylor Rogers becomes the next White House press secretary",
-     "url": "https://polymarket.us/event/presssec-repkz?marketSlug=nphc-presssec-repkz-tayrog",
+     "ticker": "pmus-276876",
+     "title": "Who Will Have a #1 Song in 2026?: Doja Cat",
+     "url": "https://polymarket.us/event/bilbrd-1song-any2026?marketSlug=ccpc-bilbrd-1song-any2026-dojcat",
      "payout": 100.0,
      "same": true,
      "sim": 1.0
     },
     "kalshi": {
-     "ticker": "KXSECPRESSMENTION-27FEB01-NQE",
-     "title": "What will the White House Press Secretary say in the next press briefing?",
-     "url": "https://kalshi.com/markets/KXSECPRESSMENTION?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 16.67,
+     "ticker": "KX1ALBUM-26DEC-TYL",
+     "title": "Who will have a #1 album this year?",
+     "url": "https://kalshi.com/markets/KX1ALBUM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 100.0,
      "same": false,
-     "sim": 0.45
-    },
-    "polymarket": {
-     "ticker": "0xa88eb44377a6262388c5b7bbaedc067758dcbac124c76442b6a5841d5fa3b08f",
-     "title": "Will Kayleigh McEnany be the next White House Press Secretary?",
-     "url": "https://polymarket.com/event/next-press-secretary-2027",
-     "payout": 90.91,
-     "same": false,
-     "sim": 0.5
+     "sim": 0.43
     }
    }
   }
