@@ -1,202 +1,178 @@
 {
- "generated_at": "2026-11-30T03:10:44.741733+00:00",
+ "generated_at": "2026-12-01T10:29:15.498288+00:00",
  "markets": {
-  "KXNHLF10G-26NOV30CHIWPG-Y": {
-   "title": "Chicago vs Winnipeg: Goal in First 10 Minutes",
-   "platform": "kalshi",
-   "payout": 1.64,
-   "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Sports",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXNHLF10G-26NOV30CHIWPG-Y",
-     "title": "Chicago vs Winnipeg: Goal in First 10 Minutes",
-     "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 1.64,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-1987020": {
-   "title": "Who will host SNL in December 2026?: Jennifer Lawrence",
+  "pmus-2434215": {
+   "title": "Core inflation comes in above 0.2% this month",
    "platform": "polymarket_us",
-   "payout": 2.04,
-   "url": "https://polymarket.us/event/snlhost-2026-12?marketSlug=phc-snlhost-2026-12-jenlaw",
-   "category": "Entertainment",
+   "payout": 2.13,
+   "url": "https://polymarket.us/event/uscpicore-nov-mom-2026-12-10?marketSlug=cpic-uscpicore-nov-mom-2026-12-10-gt0pt2pct",
+   "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1987020",
-     "title": "Who will host SNL in December 2026?: Jennifer Lawrence",
-     "url": "https://polymarket.us/event/snlhost-2026-12?marketSlug=phc-snlhost-2026-12-jenlaw",
-     "payout": 2.04,
+     "ticker": "pmus-2434215",
+     "title": "Core inflation comes in above 0.2% this month",
+     "url": "https://polymarket.us/event/uscpicore-nov-mom-2026-12-10?marketSlug=cpic-uscpicore-nov-mom-2026-12-10-gt0pt2pct",
+     "payout": 2.13,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXSNOWXMASCHI-25DEC26-0": {
-   "title": "Will it snow in Chicago on Christmas?",
+  "KXSNOWXMASDEN-25DEC26-0": {
+   "title": "It snows in Denver on Christmas",
    "platform": "kalshi",
-   "payout": 2.5,
-   "url": "https://kalshi.com/markets/KXSNOWXMASCHI?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "payout": 2.17,
+   "url": "https://kalshi.com/markets/KXSNOWXMASDEN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Climate and Weather",
    "alts": {
     "kalshi": {
-     "ticker": "KXSNOWXMASCHI-25DEC26-0",
-     "title": "Will it snow in Chicago on Christmas?",
-     "url": "https://kalshi.com/markets/KXSNOWXMASCHI?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 2.5,
+     "ticker": "KXSNOWXMASDEN-25DEC26-0",
+     "title": "It snows in Denver on Christmas",
+     "url": "https://kalshi.com/markets/KXSNOWXMASDEN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 2.17,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-2637907": {
-   "title": "Traffic through the Strait of Hormuz this week?: 18+ Ships",
+  "pmus-3104903": {
+   "title": "ETH gets to $1,800 this month",
    "platform": "polymarket_us",
-   "payout": 3.57,
-   "url": "https://polymarket.us/event/hormuz-week-2026-11-29?marketSlug=stsc-hormuz-week-2026-11-29-ge18",
-   "category": "World",
+   "payout": 2.78,
+   "url": "https://polymarket.us/event/eth-hit-h-m-2026-12?marketSlug=cpceth-eth-hit-h-m-2026-12-1800",
+   "category": "Crypto",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-2637907",
-     "title": "Traffic through the Strait of Hormuz this week?: 18+ Ships",
-     "url": "https://polymarket.us/event/hormuz-week-2026-11-29?marketSlug=stsc-hormuz-week-2026-11-29-ge18",
-     "payout": 3.57,
+     "ticker": "pmus-3104903",
+     "title": "ETH gets to $1,800 this month",
+     "url": "https://polymarket.us/event/eth-hit-h-m-2026-12?marketSlug=cpceth-eth-hit-h-m-2026-12-1800",
+     "payout": 2.78,
      "same": true,
      "sim": 1.0
-    },
-    "kalshi": {
-     "ticker": "KXHORMUZWEEKLY-26DEC06-T40",
-     "title": "Traffic through the Strait of Hormuz? (11/30 - 12/6)",
-     "url": "https://kalshi.com/markets/KXHORMUZWEEKLY?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 50.0,
-     "same": false,
-     "sim": 0.44
     }
    }
   },
-  "pmus-1323201": {
-   "title": "US Birth Rate in 2026? (Per 1000 Women): 52.5+",
+  "pmus-1446816": {
+   "title": "The Odyssey wins Best Film Editing",
    "platform": "polymarket_us",
-   "payout": 4.35,
-   "url": "https://polymarket.us/event/usbirth-gfr-2026?marketSlug=gfrc-usbirth-gfr-2026-gte52pt5",
-   "category": "Science and Technology",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-1323201",
-     "title": "US Birth Rate in 2026? (Per 1000 Women): 52.5+",
-     "url": "https://polymarket.us/event/usbirth-gfr-2026?marketSlug=gfrc-usbirth-gfr-2026-gte52pt5",
-     "payout": 4.35,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-800572": {
-   "title": "Which Central Banks Will Cut by Dec. 31?: Bank of Japan",
-   "platform": "polymarket_us",
-   "payout": 6.67,
-   "url": "https://polymarket.us/event/cut-by-2026-12-31?marketSlug=cbpac-cut-by-2026-12-31-boj",
-   "category": "Other",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-800572",
-     "title": "Which Central Banks Will Cut by Dec. 31?: Bank of Japan",
-     "url": "https://polymarket.us/event/cut-by-2026-12-31?marketSlug=cbpac-cut-by-2026-12-31-boj",
-     "payout": 6.67,
-     "same": true,
-     "sim": 1.0
-    },
-    "kalshi": {
-     "ticker": "KXCBRATEHIKE-27-SNB",
-     "title": "Which central banks will hike before 2027?",
-     "url": "https://kalshi.com/markets/KXCBRATEHIKE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 3.45,
-     "same": false,
-     "sim": 0.43
-    }
-   }
-  },
-  "KXCABLEAVE-26NOV06-26DEC": {
-   "title": "Will any member of Trump's Cabinet leave before Dec 2026?",
-   "platform": "kalshi",
-   "payout": 14.29,
-   "url": "https://kalshi.com/markets/KXCABLEAVE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Politics",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXCABLEAVE-26NOV06-26DEC",
-     "title": "Will any member of Trump's Cabinet leave before Dec 2026?",
-     "url": "https://kalshi.com/markets/KXCABLEAVE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 14.29,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-2854942": {
-   "title": "US Diesel Prices This Week: Above $5.6600",
-   "platform": "polymarket_us",
-   "payout": 14.29,
-   "url": "https://polymarket.us/event/usdsl-week-2026-11-30?marketSlug=aaagaspc-usdsl-week-2026-11-30-gt5pt6600",
-   "category": "Other",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2854942",
-     "title": "US Diesel Prices This Week: Above $5.6600",
-     "url": "https://polymarket.us/event/usdsl-week-2026-11-30?marketSlug=aaagaspc-usdsl-week-2026-11-30-gt5pt6600",
-     "payout": 14.29,
-     "same": true,
-     "sim": 1.0
-    },
-    "kalshi": {
-     "ticker": "KXDIESELW-26NOV30-T5.92",
-     "title": "Diesel prices this week",
-     "url": "https://kalshi.com/markets/KXDIESELW?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 50.0,
-     "same": false,
-     "sim": 0.5
-    }
-   }
-  },
-  "KXTRDBAN-25DEC31-27": {
-   "title": "Will a Congressional stock trading ban become law by December 31, 2026?",
-   "platform": "kalshi",
-   "payout": 21.28,
-   "url": "https://kalshi.com/markets/KXTRDBAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Politics",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXTRDBAN-25DEC31-27",
-     "title": "Will a Congressional stock trading ban become law by December 31, 2026?",
-     "url": "https://kalshi.com/markets/KXTRDBAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 21.28,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-276876": {
-   "title": "Who Will Have a #1 Song in 2026?: Doja Cat",
-   "platform": "polymarket_us",
-   "payout": 100.0,
-   "url": "https://polymarket.us/event/bilbrd-1song-any2026?marketSlug=ccpc-bilbrd-1song-any2026-dojcat",
+   "payout": 3.03,
+   "url": "https://polymarket.us/event/oscars-03-14-2027-bestedit?marketSlug=tac-oscars-03-14-2027-bestedit-odysse",
    "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-276876",
-     "title": "Who Will Have a #1 Song in 2026?: Doja Cat",
-     "url": "https://polymarket.us/event/bilbrd-1song-any2026?marketSlug=ccpc-bilbrd-1song-any2026-dojcat",
+     "ticker": "pmus-1446816",
+     "title": "The Odyssey wins Best Film Editing",
+     "url": "https://polymarket.us/event/oscars-03-14-2027-bestedit?marketSlug=tac-oscars-03-14-2027-bestedit-odysse",
+     "payout": 3.03,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXTRUMPFIRSTENDORSE-28SEP01-AL1": {
+   "title": "Trump's first 2028 endorsement loses the GOP nomination",
+   "platform": "kalshi",
+   "payout": 3.7,
+   "url": "https://kalshi.com/markets/KXTRUMPFIRSTENDORSE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Elections",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXTRUMPFIRSTENDORSE-28SEP01-AL1",
+     "title": "Trump's first 2028 endorsement loses the GOP nomination",
+     "url": "https://kalshi.com/markets/KXTRUMPFIRSTENDORSE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 3.7,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXSPACEXMARS-30": {
+   "title": "SpaceX lands something on Mars before 2030",
+   "platform": "kalshi",
+   "payout": 4.0,
+   "url": "https://kalshi.com/markets/KXSPACEXMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Science and Technology",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXSPACEXMARS-30",
+     "title": "SpaceX lands something on Mars before 2030",
+     "url": "https://kalshi.com/markets/KXSPACEXMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 4.0,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "STARSHIPMARS-29DEC31": {
+   "title": "Starship takes humans to Mars before 2030",
+   "platform": "kalshi",
+   "payout": 7.69,
+   "url": "https://kalshi.com/markets/KXSTARSHIPMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Companies",
+   "alts": {
+    "kalshi": {
+     "ticker": "STARSHIPMARS-29DEC31",
+     "title": "Starship takes humans to Mars before 2030",
+     "url": "https://kalshi.com/markets/KXSTARSHIPMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 7.69,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-2992892": {
+   "title": "XRP hits $1.20 by Friday",
+   "platform": "polymarket_us",
+   "payout": 10.0,
+   "url": "https://polymarket.us/event/xrp-hit-h-w-2026-12-04?marketSlug=cpcxrp-xrp-hit-h-w-2026-12-04-1p2",
+   "category": "Crypto",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-2992892",
+     "title": "XRP hits $1.20 by Friday",
+     "url": "https://polymarket.us/event/xrp-hit-h-w-2026-12-04?marketSlug=cpcxrp-xrp-hit-h-w-2026-12-04-1p2",
+     "payout": 10.0,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXMODELHIGH-27-1550-CLAU": {
+   "title": "Claude is first to 1550 on Text Arena",
+   "platform": "kalshi",
+   "payout": 16.67,
+   "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Science and Technology",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXMODELHIGH-27-1550-CLAU",
+     "title": "Claude is first to 1550 on Text Arena",
+     "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 16.67,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-234548": {
+   "title": "Beyonce is the top US artist next year",
+   "platform": "polymarket_us",
+   "payout": 100.0,
+   "url": "https://polymarket.us/event/sptfy-1-artst-us-yr-2026?marketSlug=ccrc-sptfy-1-artst-us-yr-2026-beyonc",
+   "category": "Entertainment",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-234548",
+     "title": "Beyonce is the top US artist next year",
+     "url": "https://polymarket.us/event/sptfy-1-artst-us-yr-2026?marketSlug=ccrc-sptfy-1-artst-us-yr-2026-beyonc",
      "payout": 100.0,
      "same": true,
      "sim": 1.0
     },
     "kalshi": {
-     "ticker": "KX1ALBUM-26DEC-TYL",
-     "title": "Who will have a #1 album this year?",
-     "url": "https://kalshi.com/markets/KX1ALBUM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "ticker": "KXTOPARTISTUSA-26-KEN",
+     "title": "Top Artist on Spotify U.S. 2026",
+     "url": "https://kalshi.com/markets/KXTOPARTISTUSA?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
      "payout": 100.0,
      "same": false,
      "sim": 0.43

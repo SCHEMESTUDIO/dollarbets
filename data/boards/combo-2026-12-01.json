@@ -1,0 +1,436 @@
+{
+  "generated_at": "2026-12-01T10:30:05.547472+00:00",
+  "board_type": "combo-meal",
+  "board_name": "the combo meal",
+  "market_count": 10,
+  "source": "odds_api",
+  "tier_mix": {
+    "green": 10
+  },
+  "sport_mix": {
+    "Multi": 8,
+    "NCAAB": 2
+  },
+  "board": [
+    {
+      "ticker": "PARLAY-73DB81AF",
+      "title": "Dallas Stars wins + Charleston Southern Buccaneers wins",
+      "payout": 2.4,
+      "tier": "green",
+      "quip": "as sure as gravity",
+      "yes_price": "0.42",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20133388-1581942218-2360230761&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Dallas Stars @ Seattle Kraken + The Citadel Bulldogs @ Charleston Southern Buccaneers",
+      "market_type": "2-leg parlay",
+      "american_odds": 140,
+      "implied_probability": 0.417,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Dallas Stars @ Seattle Kraken",
+          "pick": "Dallas Stars wins",
+          "odds": -180,
+          "implied_prob": "64%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20133388-1581942218-2360230761&type=Single",
+          "commence_time": "2026-12-02T02:50:00Z"
+        },
+        {
+          "matchup": "The Citadel Bulldogs @ Charleston Southern Buccaneers",
+          "pick": "Charleston Southern Buccaneers wins",
+          "odds": -185,
+          "implied_prob": "65%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20153445-1583563471-2364576854&type=Single",
+          "commence_time": "2026-12-02T00:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-02T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-8F50DC08",
+      "title": "Marco Tulio Silva wins + Charleston Southern Buccaneers wins",
+      "payout": 2.4,
+      "tier": "green",
+      "quip": "like taking candy from a vending machine",
+      "yes_price": "0.42",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20115920-1579932953-2354928957&type=Single",
+      "sport": "mma_mixed_martial_arts",
+      "sport_display": "Multi",
+      "matchup": "Marco Tulio Silva @ Jun Yong Park + The Citadel Bulldogs @ Charleston Southern Buccaneers",
+      "market_type": "2-leg parlay",
+      "american_odds": 140,
+      "implied_probability": 0.417,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Marco Tulio Silva @ Jun Yong Park",
+          "pick": "Marco Tulio Silva wins",
+          "odds": -180,
+          "implied_prob": "64%",
+          "sport": "mma_mixed_martial_arts",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20115920-1579932953-2354928957&type=Single",
+          "commence_time": "2026-12-05T15:00:00Z"
+        },
+        {
+          "matchup": "The Citadel Bulldogs @ Charleston Southern Buccaneers",
+          "pick": "Charleston Southern Buccaneers wins",
+          "odds": -185,
+          "implied_prob": "65%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20153445-1583563471-2364576854&type=Single",
+          "commence_time": "2026-12-02T00:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-02T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-9BAD0596",
+      "title": "Ian Garry wins + Charleston Southern Buccaneers wins",
+      "payout": 2.4,
+      "tier": "green",
+      "quip": "rent money",
+      "yes_price": "0.42",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20115913-1579932942-2354928933&type=Single",
+      "sport": "mma_mixed_martial_arts",
+      "sport_display": "Multi",
+      "matchup": "Yaroslav Amosov @ Ian Garry + The Citadel Bulldogs @ Charleston Southern Buccaneers",
+      "market_type": "2-leg parlay",
+      "american_odds": 140,
+      "implied_probability": 0.417,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Yaroslav Amosov @ Ian Garry",
+          "pick": "Ian Garry wins",
+          "odds": -180,
+          "implied_prob": "64%",
+          "sport": "mma_mixed_martial_arts",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20115913-1579932942-2354928933&type=Single",
+          "commence_time": "2026-12-05T20:15:00Z"
+        },
+        {
+          "matchup": "The Citadel Bulldogs @ Charleston Southern Buccaneers",
+          "pick": "Charleston Southern Buccaneers wins",
+          "odds": -185,
+          "implied_prob": "65%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20153445-1583563471-2364576854&type=Single",
+          "commence_time": "2026-12-02T00:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-02T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-07B23194",
+      "title": "Israel Adesanya wins + Charleston Southern Buccaneers wins",
+      "payout": 2.4,
+      "tier": "green",
+      "quip": "paint drying, but profitable",
+      "yes_price": "0.42",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20115912-1579932939-2354928927&type=Single",
+      "sport": "mma_mixed_martial_arts",
+      "sport_display": "Multi",
+      "matchup": "Shara Magomedov @ Israel Adesanya + The Citadel Bulldogs @ Charleston Southern Buccaneers",
+      "market_type": "2-leg parlay",
+      "american_odds": 140,
+      "implied_probability": 0.417,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Shara Magomedov @ Israel Adesanya",
+          "pick": "Israel Adesanya wins",
+          "odds": -180,
+          "implied_prob": "64%",
+          "sport": "mma_mixed_martial_arts",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20115912-1579932939-2354928927&type=Single",
+          "commence_time": "2026-12-05T20:45:00Z"
+        },
+        {
+          "matchup": "The Citadel Bulldogs @ Charleston Southern Buccaneers",
+          "pick": "Charleston Southern Buccaneers wins",
+          "odds": -185,
+          "implied_prob": "65%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20153445-1583563471-2364576854&type=Single",
+          "commence_time": "2026-12-02T00:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-02T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-34F4A4DB",
+      "title": "Furman Paladins wins + Charleston Southern Buccaneers wins",
+      "payout": 2.42,
+      "tier": "green",
+      "quip": "like taking candy from a vending machine",
+      "yes_price": "0.41",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20153374-1583560919-2364569828&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "NCAAB",
+      "matchup": "Furman Paladins @ Troy Trojans + The Citadel Bulldogs @ Charleston Southern Buccaneers",
+      "market_type": "2-leg parlay",
+      "american_odds": 142,
+      "implied_probability": 0.413,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Furman Paladins @ Troy Trojans",
+          "pick": "Furman Paladins wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20153374-1583560919-2364569828&type=Single",
+          "commence_time": "2026-12-02T00:00:00Z"
+        },
+        {
+          "matchup": "The Citadel Bulldogs @ Charleston Southern Buccaneers",
+          "pick": "Charleston Southern Buccaneers wins",
+          "odds": -185,
+          "implied_prob": "65%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20153445-1583563471-2364576854&type=Single",
+          "commence_time": "2026-12-02T00:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-02T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-00DAF212",
+      "title": "Florida Gators wins + Charleston Southern Buccaneers wins",
+      "payout": 2.42,
+      "tier": "green",
+      "quip": "the fundamentals",
+      "yes_price": "0.41",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20153286-1583558334-2364562164&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "NCAAB",
+      "matchup": "Duke Blue Devils @ Florida Gators + The Citadel Bulldogs @ Charleston Southern Buccaneers",
+      "market_type": "2-leg parlay",
+      "american_odds": 142,
+      "implied_probability": 0.413,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Duke Blue Devils @ Florida Gators",
+          "pick": "Florida Gators wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20153286-1583558334-2364562164&type=Single",
+          "commence_time": "2026-12-02T02:30:00Z"
+        },
+        {
+          "matchup": "The Citadel Bulldogs @ Charleston Southern Buccaneers",
+          "pick": "Charleston Southern Buccaneers wins",
+          "odds": -185,
+          "implied_prob": "65%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20153445-1583563471-2364576854&type=Single",
+          "commence_time": "2026-12-02T00:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-02T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-8F7DAFDC",
+      "title": "Anaheim Ducks +1.5 + Charleston Southern Buccaneers wins",
+      "payout": 2.42,
+      "tier": "green",
+      "quip": "another day at the office",
+      "yes_price": "0.41",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20133389-1581942374-2360231261&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Minnesota Wild @ Anaheim Ducks + The Citadel Bulldogs @ Charleston Southern Buccaneers",
+      "market_type": "2-leg parlay",
+      "american_odds": 142,
+      "implied_probability": 0.413,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Minnesota Wild @ Anaheim Ducks",
+          "pick": "Anaheim Ducks +1.5",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20133389-1581942374-2360231261&type=Single",
+          "commence_time": "2026-12-02T03:10:00Z"
+        },
+        {
+          "matchup": "The Citadel Bulldogs @ Charleston Southern Buccaneers",
+          "pick": "Charleston Southern Buccaneers wins",
+          "odds": -185,
+          "implied_prob": "65%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20153445-1583563471-2364576854&type=Single",
+          "commence_time": "2026-12-02T00:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-02T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-46251629",
+      "title": "Over 2.5 + Charleston Southern Buccaneers wins",
+      "payout": 2.42,
+      "tier": "green",
+      "quip": "no surprises here",
+      "yes_price": "0.41",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=2:7921540-208544433-812777047&type=Single",
+      "sport": "soccer_usa_mls",
+      "sport_display": "Multi",
+      "matchup": "Los Angeles FC @ St. Louis City SC + The Citadel Bulldogs @ Charleston Southern Buccaneers",
+      "market_type": "2-leg parlay",
+      "american_odds": 142,
+      "implied_probability": 0.413,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Los Angeles FC @ St. Louis City SC",
+          "pick": "Over 2.5",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "soccer_usa_mls",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=2:7921540-208544433-812777047&type=Single",
+          "commence_time": "2026-12-03T01:30:00Z"
+        },
+        {
+          "matchup": "The Citadel Bulldogs @ Charleston Southern Buccaneers",
+          "pick": "Charleston Southern Buccaneers wins",
+          "odds": -185,
+          "implied_prob": "65%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20153445-1583563471-2364576854&type=Single",
+          "commence_time": "2026-12-02T00:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-02T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-82715356",
+      "title": "Dallas Stars wins + Marco Tulio Silva wins",
+      "payout": 2.42,
+      "tier": "green",
+      "quip": "the fundamentals",
+      "yes_price": "0.41",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20133388-1581942218-2360230761&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Dallas Stars @ Seattle Kraken + Marco Tulio Silva @ Jun Yong Park",
+      "market_type": "2-leg parlay",
+      "american_odds": 142,
+      "implied_probability": 0.413,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Dallas Stars @ Seattle Kraken",
+          "pick": "Dallas Stars wins",
+          "odds": -180,
+          "implied_prob": "64%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20133388-1581942218-2360230761&type=Single",
+          "commence_time": "2026-12-02T02:50:00Z"
+        },
+        {
+          "matchup": "Marco Tulio Silva @ Jun Yong Park",
+          "pick": "Marco Tulio Silva wins",
+          "odds": -180,
+          "implied_prob": "64%",
+          "sport": "mma_mixed_martial_arts",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20115920-1579932953-2354928957&type=Single",
+          "commence_time": "2026-12-05T15:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-02T02:50:00Z"
+    },
+    {
+      "ticker": "PARLAY-253110AE",
+      "title": "Dallas Stars wins + Ian Garry wins",
+      "payout": 2.42,
+      "tier": "green",
+      "quip": "as sure as gravity",
+      "yes_price": "0.41",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20133388-1581942218-2360230761&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Dallas Stars @ Seattle Kraken + Yaroslav Amosov @ Ian Garry",
+      "market_type": "2-leg parlay",
+      "american_odds": 142,
+      "implied_probability": 0.413,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Dallas Stars @ Seattle Kraken",
+          "pick": "Dallas Stars wins",
+          "odds": -180,
+          "implied_prob": "64%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20133388-1581942218-2360230761&type=Single",
+          "commence_time": "2026-12-02T02:50:00Z"
+        },
+        {
+          "matchup": "Yaroslav Amosov @ Ian Garry",
+          "pick": "Ian Garry wins",
+          "odds": -180,
+          "implied_prob": "64%",
+          "sport": "mma_mixed_martial_arts",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20115913-1579932942-2354928933&type=Single",
+          "commence_time": "2026-12-05T20:15:00Z"
+        }
+      ],
+      "close_time": "2026-12-02T02:50:00Z"
+    }
+  ]
+}

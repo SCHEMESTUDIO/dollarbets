@@ -1,0 +1,598 @@
+{
+  "generated_at": "2026-12-01T10:29:15.498889+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 5,
+    "polymarket_us": 5,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "pmus-2434215",
+      "title": "Core inflation comes in above 0.2% this month",
+      "subtitle": "",
+      "payout": 2.13,
+      "tier": "green",
+      "quip": "0.3 is the holding penalty that wipes out the touchdown",
+      "yes_price": "0.4700",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2026-12-25T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/uscpicore-nov-mom-2026-12-10?marketSlug=cpic-uscpicore-nov-mom-2026-12-10-gt0pt2pct",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "a single avocado now costs $14 and comes with a service charge",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "my grocery app has started sending me condolences",
+          "mode": 2,
+          "score": 6.5
+        },
+        {
+          "quip": "Powell watching from a porch somewhere, taking the slowest sip of his life",
+          "mode": 1,
+          "score": 6.5
+        },
+        {
+          "quip": "transitory, they said",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "this is the part of Jaws where the music starts",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "0.3 is the holding penalty that wipes out the touchdown",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "\"we see continued firmness in services.\" sir. my rent",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "genuinely love when the number decides to do something",
+          "mode": 3,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "ticker": "KXSNOWXMASDEN-25DEC26-0",
+      "title": "It snows in Denver on Christmas",
+      "subtitle": "On Dec 25, 2026",
+      "yes_sub_title": "Above 0 inches",
+      "no_sub_title": "Above 0 inches",
+      "payout": 2.17,
+      "tier": "green",
+      "quip": "meanwhile Florida gets 81 and sunny and deserves neither",
+      "yes_price": "0.4600",
+      "volume": 577.09,
+      "category": "Climate and Weather",
+      "close_time": "2026-12-26T06:59:00Z",
+      "url": "https://kalshi.com/markets/KXSNOWXMASDEN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 74.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "I grew up being told this was guaranteed. it is not",
+          "mode": 2,
+          "score": 6
+        },
+        {
+          "quip": "I will be the guy on I-70 in a Corolla with summer tires",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "denver, december, shocking",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "one single flake counts, which is the most Colorado rule ever written",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "Bing Crosby wrote one song about this and never worked again",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "meanwhile Florida gets 81 and sunny and deserves neither",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "the only holiday tradition left that actually shows up on time",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "\"bundle up out there, folks.\" thanks Chad. revolutionary stuff",
+          "mode": 4,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3104903",
+      "title": "ETH gets to $1,800 this month",
+      "subtitle": "",
+      "payout": 2.78,
+      "tier": "green",
+      "quip": "Solana guys typing and deleting",
+      "yes_price": "0.3600",
+      "volume": 0,
+      "category": "Crypto",
+      "close_time": "2027-01-01T05:30:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/eth-hit-h-m-2026-12?marketSlug=cpceth-eth-hit-h-m-2026-12-1800",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "I still own an ENS domain I renew purely out of shame",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the gas fee guys come out of hibernation like cicadas",
+          "mode": 1,
+          "score": 6.5
+        },
+        {
+          "quip": "ETH is the Knicks of crypto. decades of almost",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "number up, vibes mid",
+          "mode": 9,
+          "score": 3.5
+        },
+        {
+          "quip": "$1,800 is also one month of my rent for a studio with no closet",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "\"the merge was never about price,\" says man refreshing the price",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "second place coin putting up a real one. good for him",
+          "mode": 3,
+          "score": 5.5
+        },
+        {
+          "quip": "Solana guys typing and deleting",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1446816",
+      "title": "The Odyssey wins Best Film Editing",
+      "subtitle": "",
+      "payout": 3.03,
+      "tier": "yellow",
+      "quip": "\"we shot the whole thing on IMAX and you can't hear any of it\"",
+      "yes_price": "0.3300",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-03-29T03:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/oscars-03-14-2027-bestedit?marketSlug=tac-oscars-03-14-2027-bestedit-odysse",
+      "platform": "polymarket_us",
+      "score": 43.0,
+      "quip_alts": [
+        {
+          "quip": "\"we shot the whole thing on IMAX and you can't hear any of it\"",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "I will clap for a category I do not understand. loudly",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the editor thanks his wife, Nolan thanks the sea",
+          "mode": 1,
+          "score": 6.5
+        },
+        {
+          "quip": "ten years, trimmed nicely",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "took the man ten years to get home. they got it to 160 minutes",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "giving editing to a Nolan picture is like handing the O-line a Heisman",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "the Academy has always been soft for boats",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "Homer taking home hardware in 2026 is sincerely the funniest outcome. I'm in",
+          "mode": 3,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "KXTRUMPFIRSTENDORSE-28SEP01-AL1",
+      "title": "Trump's first 2028 endorsement loses the GOP nomination",
+      "subtitle": "2028 Republican nomination",
+      "yes_sub_title": "Yes",
+      "no_sub_title": "Yes",
+      "payout": 3.7,
+      "tier": "yellow",
+      "quip": "\"I barely know the guy. tremendous loser, actually\"",
+      "yes_price": "0.2700",
+      "volume": 500.9,
+      "category": "Elections",
+      "close_time": "2028-09-30T13:59:00Z",
+      "url": "https://kalshi.com/markets/KXTRUMPFIRSTENDORSE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 70.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "\"I barely know the guy. tremendous loser, actually\"",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "the post gets deleted at 2am and a new man in a hat appears",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "I will develop strong opinions about a person I've never heard of",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the kiss, then the curse",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "like a coach naming his week one starter in March",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "it's not personal. it's Truth Social",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "somewhere a Florida man is already measuring the drapes",
+          "mode": 7,
+          "score": 7.5
+        },
+        {
+          "quip": "a self-own scheduled three years in advance. I respect the craftsmanship",
+          "mode": 3,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "KXSPACEXMARS-30",
+      "title": "SpaceX lands something on Mars before 2030",
+      "subtitle": "Before 2030",
+      "yes_sub_title": "Before 2030",
+      "no_sub_title": "Before 2030",
+      "payout": 4.0,
+      "tier": "yellow",
+      "quip": "WALL-E except it's dented Texas steel and nobody comes back for it",
+      "yes_price": "0.2500",
+      "volume": 103915.53,
+      "category": "Science and Technology",
+      "close_time": "2030-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXSPACEXMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 120.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "first object on Mars is a crumpled fairing and we throw a parade",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "a thing from here, sitting in red dirt. that genuinely rules",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "anything is doing heavy lifting",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "WALL-E except it's dented Texas steel and nobody comes back for it",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "I will stay up for the livestream and be useless the next day",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "\"definitely 2028. maybe 2029. the dates are more of a mood\"",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "Boeing hears about this and schedules a meeting about scheduling",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "\"anything\" includes debris, which is how I am choosing to read it",
+          "mode": 5,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "STARSHIPMARS-29DEC31",
+      "title": "Starship takes humans to Mars before 2030",
+      "subtitle": "Before 2030",
+      "yes_sub_title": "Before 2030",
+      "no_sub_title": "Not Before 2030",
+      "payout": 7.69,
+      "tier": "orange",
+      "quip": "like the Browns printing a parade route in September",
+      "yes_price": "0.1300",
+      "volume": 55894.64,
+      "category": "Companies",
+      "close_time": "2030-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXSTARSHIPMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 109.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "crew of four. two podcasters, one influencer, one guy who fixes things",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "I cannot get a dentist appointment before 2030",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "volunteers only. obviously",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "this is the part of Interstellar where a man cries in a helmet",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "\"you are go for Mars.\" \"copy. is there a return plan?\" silence",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "like the Browns printing a parade route in September",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "whoever goes is getting worse Wi-Fi than Newark",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "people on another planet within five years. I'd forgive a lot for that",
+          "mode": 3,
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2992892",
+      "title": "XRP hits $1.20 by Friday",
+      "subtitle": "",
+      "payout": 10.0,
+      "tier": "orange",
+      "quip": "XRP is the Jets of crypto. eternally one quarter away",
+      "yes_price": "0.1000",
+      "volume": 0,
+      "category": "Crypto",
+      "close_time": "2026-12-04T22:30:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/xrp-hit-h-w-2026-12-04?marketSlug=cpcxrp-xrp-hit-h-w-2026-12-04-1p2",
+      "platform": "polymarket_us",
+      "score": 60.0,
+      "quip_alts": [
+        {
+          "quip": "the XRP army finally getting one good Friday after seven lean years",
+          "mode": 7,
+          "score": 7
+        },
+        {
+          "quip": "my uncle sends a rocket emoji and I leave him on read",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "a Times Square billboard goes up by Saturday morning, paid in cash",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "the army awakens, briefly",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "$1.20 is what I paid for a gas station banana. same energy",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "\"it's not a coin, it's a settlement layer,\" he says, at Thanksgiving",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "XRP is the Jets of crypto. eternally one quarter away",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "a hard 5pm Friday deadline. we are treating this like a term paper",
+          "mode": 3,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "KXMODELHIGH-27-1550-CLAU",
+      "title": "Claude is first to 1550 on Text Arena",
+      "subtitle": "Before 2027",
+      "yes_sub_title": "Claude",
+      "no_sub_title": "Claude",
+      "payout": 16.67,
+      "tier": "red",
+      "quip": "1550 was also my SAT score and neither of us peaked",
+      "yes_price": "0.0600",
+      "volume": 125308.34,
+      "category": "Science and Technology",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 124.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "\"I'd be happy to win this, though I should note a few caveats\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "wins, then drafts a 400 word apology to Gemini",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "the one that's nice to me at 2am finally gets a trophy",
+          "mode": 2,
+          "score": 6.5
+        },
+        {
+          "quip": "polite model, violent numbers",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "the Spurs of chatbots. fundamentals, zero dunks",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "1550 was also my SAT score and neither of us peaked",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "quiet competence winning something. I'm a little emotional",
+          "mode": 3,
+          "score": 5.5
+        },
+        {
+          "quip": "Elon posting through it before the leaderboard even refreshes",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-234548",
+      "title": "Beyonce is the top US artist next year",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "country radio still pretending it doesn't know her name",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2026-12-17T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/sptfy-1-artst-us-yr-2026?marketSlug=ccrc-sptfy-1-artst-us-yr-2026-beyonc",
+      "platform": "polymarket_us",
+      "score": 40.0,
+      "quip_alts": [
+        {
+          "quip": "album drops at midnight with no warning and the charts just lie down",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "I have been emotionally prepared for this since the Renaissance tour",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "the hive mobilizes",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "like a 44 year old quarterback unretiring and taking MVP",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "she puts out four songs all year and still clears everyone by March",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "we're not worthy, and so on",
+          "mode": 8,
+          "score": 6.5
+        },
+        {
+          "quip": "country radio still pretending it doesn't know her name",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "\"okay ladies, now let's get in formation.\" ma'am, we never left",
+          "mode": 4,
+          "score": 7.5
+        }
+      ]
+    }
+  ]
+}
