@@ -1,0 +1,436 @@
+{
+  "generated_at": "2026-12-02T13:39:56.661782+00:00",
+  "board_type": "combo-meal",
+  "board_name": "the combo meal",
+  "market_count": 10,
+  "source": "odds_api",
+  "tier_mix": {
+    "green": 10
+  },
+  "sport_mix": {
+    "NCAAB": 7,
+    "Multi": 3
+  },
+  "board": [
+    {
+      "ticker": "PARLAY-24F3E272",
+      "title": "Georgia Southern Eagles wins + Harvard Crimson wins",
+      "payout": 2.21,
+      "tier": "green",
+      "quip": "tuesday energy",
+      "yes_price": "0.45",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20156194-1583756637-2365147915&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "NCAAB",
+      "matchup": "Georgia Southern Eagles @ South Carolina Upstate Spartans + Harvard Crimson @ New Hampshire Wildcats",
+      "market_type": "2-leg parlay",
+      "american_odds": 121,
+      "implied_probability": 0.452,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Georgia Southern Eagles @ South Carolina Upstate Spartans",
+          "pick": "Georgia Southern Eagles wins",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20156194-1583756637-2365147915&type=Single",
+          "commence_time": "2026-12-03T00:00:00Z"
+        },
+        {
+          "matchup": "Harvard Crimson @ New Hampshire Wildcats",
+          "pick": "Harvard Crimson wins",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20156506-1583771497-2365188163&type=Single",
+          "commence_time": "2026-12-02T23:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-02T23:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-4AE1FB0A",
+      "title": "Manhattan Jaspers wins + Harvard Crimson wins",
+      "payout": 2.21,
+      "tier": "green",
+      "quip": "the fundamentals",
+      "yes_price": "0.45",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20156183-1583756603-2365147892&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "NCAAB",
+      "matchup": "Saint Peter's Peacocks @ Manhattan Jaspers + Harvard Crimson @ New Hampshire Wildcats",
+      "market_type": "2-leg parlay",
+      "american_odds": 121,
+      "implied_probability": 0.452,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Saint Peter's Peacocks @ Manhattan Jaspers",
+          "pick": "Manhattan Jaspers wins",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20156183-1583756603-2365147892&type=Single",
+          "commence_time": "2026-12-03T00:00:00Z"
+        },
+        {
+          "matchup": "Harvard Crimson @ New Hampshire Wildcats",
+          "pick": "Harvard Crimson wins",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20156506-1583771497-2365188163&type=Single",
+          "commence_time": "2026-12-02T23:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-02T23:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-2FE18CAA",
+      "title": "UIC Flames wins + Harvard Crimson wins",
+      "payout": 2.21,
+      "tier": "green",
+      "quip": "the boring middle",
+      "yes_price": "0.45",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20156196-1583756643-2365147920&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "NCAAB",
+      "matchup": "Valparaiso Beacons @ UIC Flames + Harvard Crimson @ New Hampshire Wildcats",
+      "market_type": "2-leg parlay",
+      "american_odds": 121,
+      "implied_probability": 0.452,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Valparaiso Beacons @ UIC Flames",
+          "pick": "UIC Flames wins",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20156196-1583756643-2365147920&type=Single",
+          "commence_time": "2026-12-03T00:00:00Z"
+        },
+        {
+          "matchup": "Harvard Crimson @ New Hampshire Wildcats",
+          "pick": "Harvard Crimson wins",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20156506-1583771497-2365188163&type=Single",
+          "commence_time": "2026-12-02T23:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-02T23:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-7B05D409",
+      "title": "Pittsburgh Penguins +1.5 + Harvard Crimson wins",
+      "payout": 2.21,
+      "tier": "green",
+      "quip": "just showing up",
+      "yes_price": "0.45",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20133392-1581942843-2360232756&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Pittsburgh Penguins @ St Louis Blues + Harvard Crimson @ New Hampshire Wildcats",
+      "market_type": "2-leg parlay",
+      "american_odds": 121,
+      "implied_probability": 0.452,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Pittsburgh Penguins @ St Louis Blues",
+          "pick": "Pittsburgh Penguins +1.5",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20133392-1581942843-2360232756&type=Single",
+          "commence_time": "2026-12-03T01:10:00Z"
+        },
+        {
+          "matchup": "Harvard Crimson @ New Hampshire Wildcats",
+          "pick": "Harvard Crimson wins",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20156506-1583771497-2365188163&type=Single",
+          "commence_time": "2026-12-02T23:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-02T23:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-83CC865E",
+      "title": "Chicago Bears wins + Harvard Crimson wins",
+      "payout": 2.25,
+      "tier": "green",
+      "quip": "no surprises here",
+      "yes_price": "0.44",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44081-3451351-5411382&type=Single",
+      "sport": "americanfootball_nfl",
+      "sport_display": "Multi",
+      "matchup": "Jacksonville Jaguars @ Chicago Bears + Harvard Crimson @ New Hampshire Wildcats",
+      "market_type": "2-leg parlay",
+      "american_odds": 125,
+      "implied_probability": 0.443,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Jacksonville Jaguars @ Chicago Bears",
+          "pick": "Chicago Bears wins",
+          "odds": -190,
+          "implied_prob": "66%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44081-3451351-5411382&type=Single",
+          "commence_time": "2026-12-06T18:00:00Z"
+        },
+        {
+          "matchup": "Harvard Crimson @ New Hampshire Wildcats",
+          "pick": "Harvard Crimson wins",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20156506-1583771497-2365188163&type=Single",
+          "commence_time": "2026-12-02T23:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-02T23:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-864D1CE5",
+      "title": "Queens University Royals wins + Harvard Crimson wins",
+      "payout": 2.25,
+      "tier": "green",
+      "quip": "autopilot engaged",
+      "yes_price": "0.44",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20156192-1583756631-2365147912&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "NCAAB",
+      "matchup": "Coastal Carolina Chanticleers @ Queens University Royals + Harvard Crimson @ New Hampshire Wildcats",
+      "market_type": "2-leg parlay",
+      "american_odds": 125,
+      "implied_probability": 0.443,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Coastal Carolina Chanticleers @ Queens University Royals",
+          "pick": "Queens University Royals wins",
+          "odds": -190,
+          "implied_prob": "66%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20156192-1583756631-2365147912&type=Single",
+          "commence_time": "2026-12-03T00:00:00Z"
+        },
+        {
+          "matchup": "Harvard Crimson @ New Hampshire Wildcats",
+          "pick": "Harvard Crimson wins",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20156506-1583771497-2365188163&type=Single",
+          "commence_time": "2026-12-02T23:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-02T23:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-E168C2B0",
+      "title": "High Point Panthers wins + Harvard Crimson wins",
+      "payout": 2.25,
+      "tier": "green",
+      "quip": "steady hands",
+      "yes_price": "0.44",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20156521-1583771543-2365188196&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "NCAAB",
+      "matchup": "George Mason Patriots @ High Point Panthers + Harvard Crimson @ New Hampshire Wildcats",
+      "market_type": "2-leg parlay",
+      "american_odds": 125,
+      "implied_probability": 0.443,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "George Mason Patriots @ High Point Panthers",
+          "pick": "High Point Panthers wins",
+          "odds": -190,
+          "implied_prob": "66%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20156521-1583771543-2365188196&type=Single",
+          "commence_time": "2026-12-03T00:00:00Z"
+        },
+        {
+          "matchup": "Harvard Crimson @ New Hampshire Wildcats",
+          "pick": "Harvard Crimson wins",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20156506-1583771497-2365188163&type=Single",
+          "commence_time": "2026-12-02T23:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-02T23:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-9A97B730",
+      "title": "Georgia Southern Eagles wins + Manhattan Jaspers wins",
+      "payout": 2.25,
+      "tier": "green",
+      "quip": "the sun also rises",
+      "yes_price": "0.45",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20156194-1583756637-2365147915&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "NCAAB",
+      "matchup": "Georgia Southern Eagles @ South Carolina Upstate Spartans + Saint Peter's Peacocks @ Manhattan Jaspers",
+      "market_type": "2-leg parlay",
+      "american_odds": 125,
+      "implied_probability": 0.445,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Georgia Southern Eagles @ South Carolina Upstate Spartans",
+          "pick": "Georgia Southern Eagles wins",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20156194-1583756637-2365147915&type=Single",
+          "commence_time": "2026-12-03T00:00:00Z"
+        },
+        {
+          "matchup": "Saint Peter's Peacocks @ Manhattan Jaspers",
+          "pick": "Manhattan Jaspers wins",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20156183-1583756603-2365147892&type=Single",
+          "commence_time": "2026-12-03T00:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-03T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-A853FA93",
+      "title": "Georgia Southern Eagles wins + UIC Flames wins",
+      "payout": 2.25,
+      "tier": "green",
+      "quip": "the safe bet",
+      "yes_price": "0.45",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20156194-1583756637-2365147915&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "NCAAB",
+      "matchup": "Georgia Southern Eagles @ South Carolina Upstate Spartans + Valparaiso Beacons @ UIC Flames",
+      "market_type": "2-leg parlay",
+      "american_odds": 125,
+      "implied_probability": 0.445,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Georgia Southern Eagles @ South Carolina Upstate Spartans",
+          "pick": "Georgia Southern Eagles wins",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20156194-1583756637-2365147915&type=Single",
+          "commence_time": "2026-12-03T00:00:00Z"
+        },
+        {
+          "matchup": "Valparaiso Beacons @ UIC Flames",
+          "pick": "UIC Flames wins",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20156196-1583756643-2365147920&type=Single",
+          "commence_time": "2026-12-03T00:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-03T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-BD7EB376",
+      "title": "Georgia Southern Eagles wins + Pittsburgh Penguins +1.5",
+      "payout": 2.25,
+      "tier": "green",
+      "quip": "as sure as gravity",
+      "yes_price": "0.45",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20156194-1583756637-2365147915&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Georgia Southern Eagles @ South Carolina Upstate Spartans + Pittsburgh Penguins @ St Louis Blues",
+      "market_type": "2-leg parlay",
+      "american_odds": 125,
+      "implied_probability": 0.445,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Georgia Southern Eagles @ South Carolina Upstate Spartans",
+          "pick": "Georgia Southern Eagles wins",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20156194-1583756637-2365147915&type=Single",
+          "commence_time": "2026-12-03T00:00:00Z"
+        },
+        {
+          "matchup": "Pittsburgh Penguins @ St Louis Blues",
+          "pick": "Pittsburgh Penguins +1.5",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20133392-1581942843-2360232756&type=Single",
+          "commence_time": "2026-12-03T01:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-03T00:00:00Z"
+    }
+  ]
+}
