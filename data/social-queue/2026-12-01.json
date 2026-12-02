@@ -25,10 +25,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-02T14:34:44.437124+00:00",
+          "tweet_id": "2128135783051624891",
+          "reply_tweet_id": "2128135784934871187"
         },
         "telegram_channel": {
           "posted": false,
@@ -39,6 +39,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "41388555",
+        "page": "https://www.pexels.com/photo/serene-black-and-white-close-up-of-a-blue-tit-41388555/",
+        "photographer": "Philip Klemm",
+        "license": "Pexels License",
+        "phrases": [
+          "empty stadium night rain",
+          "harbor dock fog dusk"
+        ],
+        "tokens": {
+          "input_tokens": 4090,
+          "output_tokens": 31
         }
       }
     },
