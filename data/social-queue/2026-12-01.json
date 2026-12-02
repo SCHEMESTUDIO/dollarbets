@@ -80,10 +80,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-02T21:52:23.750108+00:00",
+          "tweet_id": "2128245922261766653",
+          "reply_tweet_id": "2128245924342227386"
         },
         "telegram_channel": {
           "posted": false,
@@ -94,6 +94,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "openverse",
+        "id": "db399a5b-a640-4726-9625-f5fad3966d7a",
+        "page": "https://stocksnap.io/photo/ocean-cliff-LHHXHMP77R",
+        "photographer": "Wyncliffe",
+        "license": "CC0 1.0",
+        "phrases": [
+          "empty cinema screen night",
+          "sea cliffs dusk horizon"
+        ],
+        "tokens": {
+          "input_tokens": 7825,
+          "output_tokens": 43
         }
       }
     },
