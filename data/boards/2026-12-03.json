@@ -1,0 +1,596 @@
+{
+  "generated_at": "2026-12-03T17:54:35.412219+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 3,
+    "polymarket_us": 7,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "pmus-3084801",
+      "title": "Panama Canal averages 27+ ships a day",
+      "subtitle": "",
+      "payout": 2.0,
+      "tier": "green",
+      "quip": "27 ships, 14 of them carrying the exact same patio furniture",
+      "yes_price": "0.5000",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-02-16T14:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/panama-avgm-2027-01-31?marketSlug=stsc-panama-avgm-2027-01-31-ge27",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "somewhere a container of knockoff AirPods is finally getting home",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "i think about the Panama Canal more than i think about my own family",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "big boat season",
+          "mode": 9,
+          "score": 3.5
+        },
+        {
+          "quip": "27 ships, 14 of them carrying the exact same patio furniture",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "locks filling, locks draining, nature's most relaxing plumbing and i'm here for it",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "like a Big Ten offense. wide, slow, moves the ball eventually",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "\"captain, we are ship number 27. do not let them close that gate\"",
+          "mode": 4,
+          "score": 6.5
+        },
+        {
+          "quip": "Suez watching this with its arms crossed",
+          "mode": 7,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-795854",
+      "title": "GPT-7 arrives by mid 2027",
+      "subtitle": "",
+      "payout": 2.13,
+      "tier": "green",
+      "quip": "HAL got all the way to nine thousand. we're taking our sweet time",
+      "yes_price": "0.4700",
+      "volume": 0,
+      "category": "Science and Technology",
+      "close_time": "2028-01-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/openai-gpt-7?marketSlug=aimc-openai-gpt-7-2027-06-30",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "GPT-7 launches and immediately asks me for a raise",
+          "mode": 1,
+          "score": 6.5
+        },
+        {
+          "quip": "i still haven't finished the things GPT-4 promised me",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "number go up, literally",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "they skip 6 entirely because Sam doesn't like the number",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "HAL got all the way to nine thousand. we're taking our sweet time",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "i will absolutely buy the $400 a month tier, no notes, no shame",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "\"it's sort of like a PhD in your pocket. anyway, the power grid\"",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "iPhone numbering but each release costs a mid sized country its river",
+          "mode": 6,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXDEELRIP-40-RIPP",
+      "title": "Rippling IPOs before Deel",
+      "subtitle": "Before 2040",
+      "yes_sub_title": "Rippling",
+      "no_sub_title": "Rippling",
+      "payout": 2.7,
+      "tier": "green",
+      "quip": "like the Jets beating the Giants. somebody has to win it",
+      "yes_price": "0.3700",
+      "volume": 4442.93,
+      "category": "Financials",
+      "close_time": "2040-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXDEELRIP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 69.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "the Succession spinoff nobody asked for, set entirely in a payroll portal",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "the S-1 opens with a spy allegation and closes with a bell",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "i have never once understood what either of these companies actually does",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "HR beef goes public",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "two payroll companies, 37 lawsuits, one bell, and i'm watching every second",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "San Francisco's hottest feud is two guys who sell direct deposit",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "\"and to my left, our competitor, who we are currently suing\"",
+          "mode": 4,
+          "score": 6.5
+        },
+        {
+          "quip": "like the Jets beating the Giants. somebody has to win it",
+          "mode": 6,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2506384",
+      "title": "Panama Canal hits 29+ ships a day this month",
+      "subtitle": "",
+      "payout": 3.45,
+      "tier": "yellow",
+      "quip": "$3.45 is also the toll if you show up in a kayak",
+      "yes_price": "0.2900",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2026-12-22T14:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/panama-avgm-2026-11-30?marketSlug=stsc-panama-avgm-2026-11-30-ge29",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "29 deep and the canal starts charging a resort fee",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "i only just learned this depends on rain and now i'm a canal guy",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "wetter than expected",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "$3.45 is also the toll if you show up in a kayak",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "canal traffic is the box score nobody reads and everybody feels",
+          "mode": 6,
+          "score": 6.5
+        },
+        {
+          "quip": "Suez down bad",
+          "mode": 7,
+          "score": 7.5
+        },
+        {
+          "quip": "i'm now a man who checks rainfall in Gat\u00fan Lake, genuinely",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "\"sir, we have an opening at 4am.\" \"take it. take it now\"",
+          "mode": 4,
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-276842",
+      "title": "Lil Uzi Vert gets a number one album this year",
+      "subtitle": "",
+      "payout": 5.88,
+      "tier": "yellow",
+      "quip": "the rap version of a 34 year old dropping 40 on a Tuesday",
+      "yes_price": "0.1700",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-01-10T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/bilbrd-1album-any2026?marketSlug=ccpc-bilbrd-1album-any2026-lilver",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "Uzi drops and i am 19 years old again for eight consecutive weeks",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the forehead diamond gets its own line in the album credits",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "pink tape, green money",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "the rap version of a 34 year old dropping 40 on a Tuesday",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "sincerely the best news this entire board has produced all week",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "Eternal Atake came out and i lost a full academic semester",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "\"new album. no date. no title. no tracklist. love you\"",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "sorry to everyone who assumed country was running the whole year",
+          "mode": 7,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1323128",
+      "title": "Unemployment hits 4.4% by year's end",
+      "subtitle": "",
+      "payout": 6.67,
+      "tier": "yellow",
+      "quip": "my cousin's consulting era begins and we all have to be supportive",
+      "yes_price": "0.1500",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-23T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/usunemp-sa-hi-yr-2026-12-31?marketSlug=unrtc-usunemp-sa-hi-yr-2026-12-31-gte4pt4",
+      "platform": "polymarket_us",
+      "score": 50.0,
+      "quip_alts": [
+        {
+          "quip": "LinkedIn becomes a candlelight vigil where everyone has a job title",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "my cousin's consulting era begins and we all have to be supportive",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "hiring freeze, forever winter",
+          "mode": 9,
+          "score": 3.5
+        },
+        {
+          "quip": "4.4% on paper, 94% inside my inbox",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "every CEO blaming the agents they were bragging about last quarter",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "the economy is fine, says man who personally owns four economies",
+          "mode": 7,
+          "score": 7
+        },
+        {
+          "quip": "finally a number i can see with my own two eyes",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "\"these aren't layoffs. we're right sizing toward a leaner tomorrow\"",
+          "mode": 4,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3129691",
+      "title": "Forrest Frank has the number one album this week",
+      "subtitle": "",
+      "payout": 8.33,
+      "tier": "orange",
+      "quip": "youth pastor smokes the entire Billboard chart wearing a bucket hat",
+      "yes_price": "0.1200",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2026-12-30T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/bilbrd-1album-2026-12-19?marketSlug=ccrc-bilbrd-1album-2026-12-19-jesgen",
+      "platform": "polymarket_us",
+      "score": 50.0,
+      "quip_alts": [
+        {
+          "quip": "youth pastor smokes the entire Billboard chart wearing a bucket hat",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i did not have Christian TikTok pop taking December and yet",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "He is risen, charting",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "like a 16 seed reaching the Elite Eight playing nothing but zone",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "i'm genuinely delighted the Christmas number one is about Christmas's actual guy",
+          "mode": 3,
+          "score": 8.5
+        },
+        {
+          "quip": "the Billboard chart just got slain in the spirit",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "$8.33 and a tithe later",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "condolences to every rapper who picked December 19 to drop",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXTRDBAN-25DEC31-27",
+      "title": "Congress bans its own stock trading by next year",
+      "subtitle": "Before Jan 21, 2029",
+      "yes_sub_title": "Before Jan 1, 2027",
+      "no_sub_title": "Before 2027",
+      "payout": 14.93,
+      "tier": "orange",
+      "quip": "every senator discovers a sudden lifelong passion for municipal bonds",
+      "yes_price": "0.0670",
+      "volume": 192935.79,
+      "category": "Politics",
+      "close_time": "2027-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXTRDBAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 126.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "me, watching turkeys vote for Thanksgiving, suddenly deeply invested in the outcome",
+          "mode": 2,
+          "score": 5
+        },
+        {
+          "quip": "the Capitol basement Robinhood accounts all go dark at midnight",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "the Pelosi index retires",
+          "mode": 9,
+          "score": 8.5
+        },
+        {
+          "quip": "passes 100 to 0 with 100 separate amendments attached",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "Lucy, the football, and a brokerage statement where the football was",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "every senator discovers a sudden lifelong passion for municipal bonds",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "i will throw a parade down my own hallway for this",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "\"we take this seriously, which is why we're forming a committee in 2029\"",
+          "mode": 4,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXUSAIRANAGREEMENT-27",
+      "title": "US signs a new Iran nuclear deal this year",
+      "subtitle": "Before Jan 20, 2029",
+      "yes_sub_title": "Before Jan 1, 2027",
+      "no_sub_title": "Before Jan 1, 2027",
+      "payout": 50.0,
+      "tier": "red",
+      "quip": "\"we have a concept of a deal\"",
+      "yes_price": "0.0200",
+      "volume": 2176759.47,
+      "category": "Politics",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXUSAIRANAGREEMENT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 125.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "i have aged four full years watching this exact sentence come back around",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "fifty dollars and a handshake photo where nobody is smiling",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "Geneva, again, forever",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "$50 says the signing pen costs more than the enrichment cap",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "Groundhog Day and we are still stuck on the piano lesson",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "\"we have a concept of a deal\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "like the Browns naming a franchise quarterback. i only believe the press conference",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "somewhere in Oman a conference room is already booked and catered",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3182653",
+      "title": "Ethereum dips to $700 this month",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "watching a lottery team tank live and calling it a process",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Crypto",
+      "close_time": "2027-01-01T05:30:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/eth-hit-l-m-2026-12?marketSlug=cpceth-eth-hit-l-m-2026-12-700",
+      "platform": "polymarket_us",
+      "score": 50.0,
+      "quip_alts": [
+        {
+          "quip": "i would have to call my dad about this and i cannot do that",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "gas finally cheap and nothing left worth buying with it",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "ultrasound money, flatlined",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "$100 for a dollar, $700 for an ether. the math is mean",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "Vitalik posting nine thousand words on why this is actually healthy",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "the entire NFT class of 2021 quietly returning to their old jobs",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "honestly at $700 i'm buying, which is precisely how i got here",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "watching a lottery team tank live and calling it a process",
+          "mode": 6,
+          "score": 8.5
+        }
+      ]
+    }
+  ]
+}

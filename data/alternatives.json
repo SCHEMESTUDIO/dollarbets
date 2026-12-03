@@ -1,186 +1,170 @@
 {
- "generated_at": "2026-12-02T13:39:05.008292+00:00",
+ "generated_at": "2026-12-03T17:54:35.411646+00:00",
  "markets": {
-  "pmus-287335": {
-   "title": "John Malkovich wins Best Actor",
+  "pmus-3084801": {
+   "title": "Panama Canal averages 27+ ships a day",
    "platform": "polymarket_us",
-   "payout": 2.13,
-   "url": "https://polymarket.us/event/oscars-03-14-2027-bestacto?marketSlug=tac-oscars-03-14-2027-bestacto-johmal",
-   "category": "Entertainment",
+   "payout": 2.0,
+   "url": "https://polymarket.us/event/panama-avgm-2027-01-31?marketSlug=stsc-panama-avgm-2027-01-31-ge27",
+   "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-287335",
-     "title": "John Malkovich wins Best Actor",
-     "url": "https://polymarket.us/event/oscars-03-14-2027-bestacto?marketSlug=tac-oscars-03-14-2027-bestacto-johmal",
+     "ticker": "pmus-3084801",
+     "title": "Panama Canal averages 27+ ships a day",
+     "url": "https://polymarket.us/event/panama-avgm-2027-01-31?marketSlug=stsc-panama-avgm-2027-01-31-ge27",
+     "payout": 2.0,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-795854": {
+   "title": "GPT-7 arrives by mid 2027",
+   "platform": "polymarket_us",
+   "payout": 2.13,
+   "url": "https://polymarket.us/event/openai-gpt-7?marketSlug=aimc-openai-gpt-7-2027-06-30",
+   "category": "Science and Technology",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-795854",
+     "title": "GPT-7 arrives by mid 2027",
+     "url": "https://polymarket.us/event/openai-gpt-7?marketSlug=aimc-openai-gpt-7-2027-06-30",
      "payout": 2.13,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3105148": {
-   "title": "XRP touches $1.10 this month",
-   "platform": "polymarket_us",
-   "payout": 2.22,
-   "url": "https://polymarket.us/event/xrp-hit-h-m-2026-12?marketSlug=cpcxrp-xrp-hit-h-m-2026-12-1p1",
-   "category": "Crypto",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3105148",
-     "title": "XRP touches $1.10 this month",
-     "url": "https://polymarket.us/event/xrp-hit-h-m-2026-12?marketSlug=cpcxrp-xrp-hit-h-m-2026-12-1p1",
-     "payout": 2.22,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXFIFAPEACESCRAP-27": {
-   "title": "FIFA scraps its Peace Prize this month",
+  "KXDEELRIP-40-RIPP": {
+   "title": "Rippling IPOs before Deel",
    "platform": "kalshi",
-   "payout": 2.27,
-   "url": "https://kalshi.com/markets/KXFIFAPEACESCRAP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Politics",
+   "payout": 2.7,
+   "url": "https://kalshi.com/markets/KXDEELRIP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Financials",
    "alts": {
     "kalshi": {
-     "ticker": "KXFIFAPEACESCRAP-27",
-     "title": "FIFA scraps its Peace Prize this month",
-     "url": "https://kalshi.com/markets/KXFIFAPEACESCRAP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 2.27,
+     "ticker": "KXDEELRIP-40-RIPP",
+     "title": "Rippling IPOs before Deel",
+     "url": "https://kalshi.com/markets/KXDEELRIP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 2.7,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-1048278": {
-   "title": "Robert Pattinson lands a Best Actor nomination",
+  "pmus-2506384": {
+   "title": "Panama Canal hits 29+ ships a day this month",
    "platform": "polymarket_us",
-   "payout": 4.17,
-   "url": "https://polymarket.us/event/oscars-nom-bstact-2027-01-21?marketSlug=tac-oscars-nom-bstact-2027-01-21-robpat",
-   "category": "Science and Technology",
+   "payout": 3.45,
+   "url": "https://polymarket.us/event/panama-avgm-2026-11-30?marketSlug=stsc-panama-avgm-2026-11-30-ge29",
+   "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1048278",
-     "title": "Robert Pattinson lands a Best Actor nomination",
-     "url": "https://polymarket.us/event/oscars-nom-bstact-2027-01-21?marketSlug=tac-oscars-nom-bstact-2027-01-21-robpat",
-     "payout": 4.17,
+     "ticker": "pmus-2506384",
+     "title": "Panama Canal hits 29+ ships a day this month",
+     "url": "https://polymarket.us/event/panama-avgm-2026-11-30?marketSlug=stsc-panama-avgm-2026-11-30-ge29",
+     "payout": 3.45,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3109839": {
-   "title": "Gas prices top $3.70 this month",
+  "pmus-276842": {
+   "title": "Lil Uzi Vert gets a number one album this year",
    "platform": "polymarket_us",
-   "payout": 4.55,
-   "url": "https://polymarket.us/event/usgas-highm-2026-12-31?marketSlug=aaagaspc-usgas-highm-2026-12-31-gt3pt7000",
+   "payout": 5.88,
+   "url": "https://polymarket.us/event/bilbrd-1album-any2026?marketSlug=ccpc-bilbrd-1album-any2026-lilver",
+   "category": "Entertainment",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-276842",
+     "title": "Lil Uzi Vert gets a number one album this year",
+     "url": "https://polymarket.us/event/bilbrd-1album-any2026?marketSlug=ccpc-bilbrd-1album-any2026-lilver",
+     "payout": 5.88,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-1323128": {
+   "title": "Unemployment hits 4.4% by year's end",
+   "platform": "polymarket_us",
+   "payout": 6.67,
+   "url": "https://polymarket.us/event/usunemp-sa-hi-yr-2026-12-31?marketSlug=unrtc-usunemp-sa-hi-yr-2026-12-31-gte4pt4",
    "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3109839",
-     "title": "Gas prices top $3.70 this month",
-     "url": "https://polymarket.us/event/usgas-highm-2026-12-31?marketSlug=aaagaspc-usgas-highm-2026-12-31-gt3pt7000",
-     "payout": 4.55,
+     "ticker": "pmus-1323128",
+     "title": "Unemployment hits 4.4% by year's end",
+     "url": "https://polymarket.us/event/usunemp-sa-hi-yr-2026-12-31?marketSlug=unrtc-usunemp-sa-hi-yr-2026-12-31-gte4pt4",
+     "payout": 6.67,
      "same": true,
      "sim": 1.0
-    },
-    "kalshi": {
-     "ticker": "KXAAAGASMTX-26DEC31-3.3500",
-     "title": "Texas gas prices in Dec 2026",
-     "url": "https://kalshi.com/markets/KXAAAGASMTX?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+    }
+   }
+  },
+  "pmus-3129691": {
+   "title": "Forrest Frank has the number one album this week",
+   "platform": "polymarket_us",
+   "payout": 8.33,
+   "url": "https://polymarket.us/event/bilbrd-1album-2026-12-19?marketSlug=ccrc-bilbrd-1album-2026-12-19-jesgen",
+   "category": "Entertainment",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-3129691",
+     "title": "Forrest Frank has the number one album this week",
+     "url": "https://polymarket.us/event/bilbrd-1album-2026-12-19?marketSlug=ccrc-bilbrd-1album-2026-12-19-jesgen",
      "payout": 8.33,
-     "same": false,
-     "sim": 0.5
-    }
-   }
-  },
-  "pmus-2893535": {
-   "title": "Trump meets Jensen Huang by next year",
-   "platform": "polymarket_us",
-   "payout": 4.55,
-   "url": "https://polymarket.us/event/meet-trump-2026-12-31?marketSlug=pintc-meet-trump-2026-12-31-jenhua",
-   "category": "World",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2893535",
-     "title": "Trump meets Jensen Huang by next year",
-     "url": "https://polymarket.us/event/meet-trump-2026-12-31?marketSlug=pintc-meet-trump-2026-12-31-jenhua",
-     "payout": 4.55,
-     "same": true,
-     "sim": 1.0
-    },
-    "kalshi": {
-     "ticker": "KXJOINJENSENHUANG-28JAN-AMD",
-     "title": "Where will Jensen Huang work next before 2028?",
-     "url": "https://kalshi.com/markets/KXJOINJENSENHUANG?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 20.0,
-     "same": false,
-     "sim": 0.43
-    }
-   }
-  },
-  "pmus-2738427": {
-   "title": "The Bab el-Mandeb Strait closes by 2027",
-   "platform": "polymarket_us",
-   "payout": 10.0,
-   "url": "https://polymarket.us/event/bab-el-mandeb-clsd?marketSlug=stsc-bab-el-mandeb-clsd-2027-01-31",
-   "category": "World",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2738427",
-     "title": "The Bab el-Mandeb Strait closes by 2027",
-     "url": "https://polymarket.us/event/bab-el-mandeb-clsd?marketSlug=stsc-bab-el-mandeb-clsd-2027-01-31",
-     "payout": 10.0,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "MOON-27DEC31": {
-   "title": "NASA lands a person on the Moon before 2028",
+  "KXTRDBAN-25DEC31-27": {
+   "title": "Congress bans its own stock trading by next year",
    "platform": "kalshi",
-   "payout": 12.66,
-   "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Science and Technology",
+   "payout": 14.93,
+   "url": "https://kalshi.com/markets/KXTRDBAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Politics",
    "alts": {
     "kalshi": {
-     "ticker": "MOON-27DEC31",
-     "title": "NASA lands a person on the Moon before 2028",
-     "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 12.66,
+     "ticker": "KXTRDBAN-25DEC31-27",
+     "title": "Congress bans its own stock trading by next year",
+     "url": "https://kalshi.com/markets/KXTRDBAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 14.93,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXUSAIRANAGREEMENT-27-27FEB": {
-   "title": "The US signs a new Iran nuclear deal",
+  "KXUSAIRANAGREEMENT-27": {
+   "title": "US signs a new Iran nuclear deal this year",
    "platform": "kalshi",
-   "payout": 25.0,
+   "payout": 50.0,
    "url": "https://kalshi.com/markets/KXUSAIRANAGREEMENT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Politics",
    "alts": {
     "kalshi": {
-     "ticker": "KXUSAIRANAGREEMENT-27-27FEB",
-     "title": "The US signs a new Iran nuclear deal",
+     "ticker": "KXUSAIRANAGREEMENT-27",
+     "title": "US signs a new Iran nuclear deal this year",
      "url": "https://kalshi.com/markets/KXUSAIRANAGREEMENT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 25.0,
+     "payout": 50.0,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-287255": {
-   "title": "Ryan Gosling wins Best Actor",
+  "pmus-3182653": {
+   "title": "Ethereum dips to $700 this month",
    "platform": "polymarket_us",
    "payout": 100.0,
-   "url": "https://polymarket.us/event/oscars-03-14-2027-bestacto?marketSlug=tac-oscars-03-14-2027-bestacto-ryagos",
-   "category": "Entertainment",
+   "url": "https://polymarket.us/event/eth-hit-l-m-2026-12?marketSlug=cpceth-eth-hit-l-m-2026-12-700",
+   "category": "Crypto",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-287255",
-     "title": "Ryan Gosling wins Best Actor",
-     "url": "https://polymarket.us/event/oscars-03-14-2027-bestacto?marketSlug=tac-oscars-03-14-2027-bestacto-ryagos",
+     "ticker": "pmus-3182653",
+     "title": "Ethereum dips to $700 this month",
+     "url": "https://polymarket.us/event/eth-hit-l-m-2026-12?marketSlug=cpceth-eth-hit-l-m-2026-12-700",
      "payout": 100.0,
      "same": true,
      "sim": 1.0

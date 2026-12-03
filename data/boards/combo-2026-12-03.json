@@ -1,0 +1,435 @@
+{
+  "generated_at": "2026-12-03T17:55:35.316220+00:00",
+  "board_type": "combo-meal",
+  "board_name": "the combo meal",
+  "market_count": 10,
+  "source": "odds_api",
+  "tier_mix": {
+    "green": 10
+  },
+  "sport_mix": {
+    "Multi": 10
+  },
+  "board": [
+    {
+      "ticker": "PARLAY-2C69B4BD",
+      "title": "Chicago Bears wins + Wright St Raiders wins",
+      "payout": 2.55,
+      "tier": "green",
+      "quip": "the boring middle",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44081-3451351-5411382&type=Single",
+      "sport": "americanfootball_nfl",
+      "sport_display": "Multi",
+      "matchup": "Jacksonville Jaguars @ Chicago Bears + Wright St Raiders @ Milwaukee Panthers",
+      "market_type": "2-leg parlay",
+      "american_odds": 155,
+      "implied_probability": 0.392,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Jacksonville Jaguars @ Chicago Bears",
+          "pick": "Chicago Bears wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44081-3451351-5411382&type=Single",
+          "commence_time": "2026-12-06T18:00:00Z"
+        },
+        {
+          "matchup": "Wright St Raiders @ Milwaukee Panthers",
+          "pick": "Wright St Raiders wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20159173-1583982232-2365763811&type=Single",
+          "commence_time": "2026-12-04T01:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-04T01:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-5A8CA096",
+      "title": "Islam Dulatov wins + Wright St Raiders wins",
+      "payout": 2.55,
+      "tier": "green",
+      "quip": "autopilot engaged",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20115915-1579932944-2354928938&type=Single",
+      "sport": "mma_mixed_martial_arts",
+      "sport_display": "Multi",
+      "matchup": "Levan Chokheli @ Islam Dulatov + Wright St Raiders @ Milwaukee Panthers",
+      "market_type": "2-leg parlay",
+      "american_odds": 155,
+      "implied_probability": 0.392,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Levan Chokheli @ Islam Dulatov",
+          "pick": "Islam Dulatov wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "mma_mixed_martial_arts",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20115915-1579932944-2354928938&type=Single",
+          "commence_time": "2026-12-05T19:15:00Z"
+        },
+        {
+          "matchup": "Wright St Raiders @ Milwaukee Panthers",
+          "pick": "Wright St Raiders wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20159173-1583982232-2365763811&type=Single",
+          "commence_time": "2026-12-04T01:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-04T01:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-B24D3CA5",
+      "title": "Ian Garry wins + Wright St Raiders wins",
+      "payout": 2.55,
+      "tier": "green",
+      "quip": "routine maintenance",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20115913-1579932942-2354928933&type=Single",
+      "sport": "mma_mixed_martial_arts",
+      "sport_display": "Multi",
+      "matchup": "Yaroslav Amosov @ Ian Garry + Wright St Raiders @ Milwaukee Panthers",
+      "market_type": "2-leg parlay",
+      "american_odds": 155,
+      "implied_probability": 0.392,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Yaroslav Amosov @ Ian Garry",
+          "pick": "Ian Garry wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "mma_mixed_martial_arts",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20115913-1579932942-2354928933&type=Single",
+          "commence_time": "2026-12-05T20:15:00Z"
+        },
+        {
+          "matchup": "Wright St Raiders @ Milwaukee Panthers",
+          "pick": "Wright St Raiders wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20159173-1583982232-2365763811&type=Single",
+          "commence_time": "2026-12-04T01:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-04T01:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-67C7E395",
+      "title": "Israel Adesanya wins + Wright St Raiders wins",
+      "payout": 2.55,
+      "tier": "green",
+      "quip": "just showing up",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20159978-1584083683-2366030520&type=Single",
+      "sport": "mma_mixed_martial_arts",
+      "sport_display": "Multi",
+      "matchup": "Roman Kopylov @ Israel Adesanya + Wright St Raiders @ Milwaukee Panthers",
+      "market_type": "2-leg parlay",
+      "american_odds": 155,
+      "implied_probability": 0.392,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Roman Kopylov @ Israel Adesanya",
+          "pick": "Israel Adesanya wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "mma_mixed_martial_arts",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20159978-1584083683-2366030520&type=Single",
+          "commence_time": "2026-12-05T20:45:00Z"
+        },
+        {
+          "matchup": "Wright St Raiders @ Milwaukee Panthers",
+          "pick": "Wright St Raiders wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20159173-1583982232-2365763811&type=Single",
+          "commence_time": "2026-12-04T01:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-04T01:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-00BB29D5",
+      "title": "Over 2.5 + Wright St Raiders wins",
+      "payout": 2.55,
+      "tier": "green",
+      "quip": "bread and butter",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=2:7923850-208696763-814082348&type=Single",
+      "sport": "soccer_usa_mls",
+      "sport_display": "Multi",
+      "matchup": "Columbus Crew SC @ New England Revolution + Wright St Raiders @ Milwaukee Panthers",
+      "market_type": "2-leg parlay",
+      "american_odds": 155,
+      "implied_probability": 0.392,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Columbus Crew SC @ New England Revolution",
+          "pick": "Over 2.5",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "soccer_usa_mls",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=2:7923850-208696763-814082348&type=Single",
+          "commence_time": "2026-12-06T00:30:00Z"
+        },
+        {
+          "matchup": "Wright St Raiders @ Milwaukee Panthers",
+          "pick": "Wright St Raiders wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20159173-1583982232-2365763811&type=Single",
+          "commence_time": "2026-12-04T01:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-04T01:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-3227E4C6",
+      "title": "Georgia Southern Eagles wins + Wright St Raiders wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "water is wet",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:51523-4788397-7991965&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Louisiana Tech Bulldogs @ Georgia Southern Eagles + Wright St Raiders @ Milwaukee Panthers",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.387,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Louisiana Tech Bulldogs @ Georgia Southern Eagles",
+          "pick": "Georgia Southern Eagles wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:51523-4788397-7991965&type=Single",
+          "commence_time": "2026-12-05T00:00:00Z"
+        },
+        {
+          "matchup": "Wright St Raiders @ Milwaukee Panthers",
+          "pick": "Wright St Raiders wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20159173-1583982232-2365763811&type=Single",
+          "commence_time": "2026-12-04T01:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-04T01:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-94963445",
+      "title": "Miami Hurricanes wins + Wright St Raiders wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "steady hands",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:50930-4675544-7745806&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes + Wright St Raiders @ Milwaukee Panthers",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.387,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes",
+          "pick": "Miami Hurricanes wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:50930-4675544-7745806&type=Single",
+          "commence_time": "2026-12-05T17:00:00Z"
+        },
+        {
+          "matchup": "Wright St Raiders @ Milwaukee Panthers",
+          "pick": "Wright St Raiders wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20159173-1583982232-2365763811&type=Single",
+          "commence_time": "2026-12-04T01:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-04T01:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-F0AEB7AE",
+      "title": "Cleveland Cavaliers wins + Wright St Raiders wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "like taking candy from a vending machine",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:51596-4805555-8028191&type=Single",
+      "sport": "basketball_nba",
+      "sport_display": "Multi",
+      "matchup": "Cleveland Cavaliers @ Chicago Bulls + Wright St Raiders @ Milwaukee Panthers",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.387,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Cleveland Cavaliers @ Chicago Bulls",
+          "pick": "Cleveland Cavaliers wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:51596-4805555-8028191&type=Single",
+          "commence_time": "2026-12-04T01:10:00Z"
+        },
+        {
+          "matchup": "Wright St Raiders @ Milwaukee Panthers",
+          "pick": "Wright St Raiders wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20159173-1583982232-2365763811&type=Single",
+          "commence_time": "2026-12-04T01:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-04T01:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-AB6B3F09",
+      "title": "San Jose Sharks +1.5 + Wright St Raiders wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "steady hands",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20133406-1581945041-2360239756&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "San Jose Sharks @ New York Islanders + Wright St Raiders @ Milwaukee Panthers",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.387,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "San Jose Sharks @ New York Islanders",
+          "pick": "San Jose Sharks +1.5",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20133406-1581945041-2360239756&type=Single",
+          "commence_time": "2026-12-05T00:10:00Z"
+        },
+        {
+          "matchup": "Wright St Raiders @ Milwaukee Panthers",
+          "pick": "Wright St Raiders wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20159173-1583982232-2365763811&type=Single",
+          "commence_time": "2026-12-04T01:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-04T01:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-8EA80221",
+      "title": "Seattle Kraken +1.5 + Wright St Raiders wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "as sure as gravity",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20133628-1581957256-2360279710&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Seattle Kraken @ Anaheim Ducks + Wright St Raiders @ Milwaukee Panthers",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.387,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Seattle Kraken @ Anaheim Ducks",
+          "pick": "Seattle Kraken +1.5",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20133628-1581957256-2360279710&type=Single",
+          "commence_time": "2026-12-05T03:10:00Z"
+        },
+        {
+          "matchup": "Wright St Raiders @ Milwaukee Panthers",
+          "pick": "Wright St Raiders wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20159173-1583982232-2365763811&type=Single",
+          "commence_time": "2026-12-04T01:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-04T01:00:00Z"
+    }
+  ]
+}
