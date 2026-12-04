@@ -1,0 +1,596 @@
+{
+  "generated_at": "2026-12-04T11:00:27.527034+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 3,
+    "polymarket_us": 7,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "pmus-3118214",
+      "title": "Diesel tops $5.20 this month",
+      "subtitle": "",
+      "payout": 2.04,
+      "tier": "green",
+      "quip": "every guy with a lifted Ram is about to post a paragraph",
+      "yes_price": "0.4900",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-08T04:59:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/usdsl-month-2026-12-31?marketSlug=aaagaspc-usdsl-month-2026-12-31-gt5pt2000",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "my car doesn't even take diesel and i still felt that in my chest",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "every Flying J turns into a confessional booth with taquitos",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "$5.20 a gallon and a gas station Snickers is now $9",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "the supply chain guy returns",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "\"rolling coal is a LUXURY good now, son\"",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "like the Yankees payroll but it's one Freightliner",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "every guy with a lifted Ram is about to post a paragraph",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "Mad Max was right about who you guard the pumps from",
+          "mode": 8,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2392420",
+      "title": "Alibaba finishes as China's second-best AI company",
+      "subtitle": "",
+      "payout": 2.44,
+      "tier": "green",
+      "quip": "the Buffalo Bills of the Chinese AI race",
+      "yes_price": "0.4100",
+      "volume": 0,
+      "category": "Science and Technology",
+      "close_time": "2027-01-14T17:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/cmpny-china-2-mnth-2026-12-31?marketSlug=aimrc-cmpny-china-2-mnth-2026-12-31-alibab",
+      "platform": "polymarket_us",
+      "score": 33.0,
+      "quip_alts": [
+        {
+          "quip": "silver medal, nationwide silence",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "i have bought socks and a language model from the same app",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "Taobao now recommends you a model, 4.7 stars, free shipping",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "the Buffalo Bills of the Chinese AI race",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "$2.44 to call somebody the second best anything",
+          "mode": 5,
+          "score": 6.5
+        },
+        {
+          "quip": "DeepSeek people will be insufferable about this through February",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "\"we are very happy with second. we are not happy with second\"",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "a shopping website building a frontier model is genuinely the sickest arc available",
+          "mode": 3,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3084413",
+      "title": "Hormuz traffic averages 10 ships a day this month",
+      "subtitle": "",
+      "payout": 2.7,
+      "tier": "green",
+      "quip": "the Lincoln Tunnel at five o'clock except everything is flammable",
+      "yes_price": "0.3700",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-02-16T14:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/hormuz-highavg-2027-01-31?marketSlug=stsc-hormuz-highavg-2027-01-31-ge10",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "i check tanker counts before i check the weather now and nobody asked me to",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "boats. so many boats",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "ten tankers in a row and one jet ski filming for content",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "the Lincoln Tunnel at five o'clock except everything is flammable",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "enormous metal boxes moving fuel in a line is cinema and i won't argue",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "ten ships, $2.70, diesel still $5.20 somehow",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "\"all clear in the strait, back to you in the studio\"",
+          "mode": 4,
+          "score": 6.5
+        },
+        {
+          "quip": "Insurance underwriters having their best week since the invention of fear",
+          "mode": 7,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3117858",
+      "title": "Bab el-Mandeb shuts down by 2027",
+      "subtitle": "",
+      "payout": 3.03,
+      "tier": "yellow",
+      "quip": "your Shein order takes the long way around Africa and lands in May",
+      "yes_price": "0.3300",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-04-15T03:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/bab-el-mandeb-clsd?marketSlug=stsc-bab-el-mandeb-clsd-2027-03-31",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "your Shein order takes the long way around Africa and lands in May",
+          "mode": 1,
+          "score": 9
+        },
+        {
+          "quip": "i learned to spell this strait purely out of dread",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "the chokepoint guys are back",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "Suez demoted to the world's most expensive cul-de-sac",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "like closing the only exit ramp at MetLife after a Jets game",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "maritime geography is the only sport i watch sober",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "$3.03 to bet on a door. a very large wet door",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "Egypt is going to take this so personally",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXSERIEA1H-26DEC04BFCROM-BFC",
+      "title": "Bologna wins the first half today",
+      "subtitle": "BFC vs ROM (Dec 4)",
+      "yes_sub_title": "Bologna wins 1st Half",
+      "no_sub_title": "Bologna wins 1st Half",
+      "payout": 5.26,
+      "tier": "yellow",
+      "quip": "the NFL team that leads 17-0 and loses by fourteen",
+      "yes_price": "0.1900",
+      "volume": 63.1,
+      "category": "Sports",
+      "close_time": "2026-12-06T19:45:00Z",
+      "url": "https://kalshi.com/markets/KXSERIEA1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 94.0,
+      "_specificity": 5,
+      "quip_alts": [
+        {
+          "quip": "45 minutes of pure joy and then a man named Marco ruins everything",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "i hold exactly one Italian football opinion and it is about Bologna's press",
+          "mode": 2,
+          "score": 6.5
+        },
+        {
+          "quip": "halftime heroes, full-time cowards",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "the NFL team that leads 17-0 and loses by fourteen",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "19 cents for 45 minutes works out to less than half a cent a minute",
+          "mode": 5,
+          "score": 5
+        },
+        {
+          "quip": "you know in Rocky where going the distance is the whole point",
+          "mode": 8,
+          "score": 6.5
+        },
+        {
+          "quip": "\"we scored before the pasta course, mamma\"",
+          "mode": 4,
+          "score": 6.5
+        },
+        {
+          "quip": "Serie A first half: one goal, nine yellows, two guys limping theatrically",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2407753",
+      "title": "Connor Closs wins The Voice",
+      "subtitle": "",
+      "payout": 5.26,
+      "tier": "yellow",
+      "quip": "one single, 4,000 streams, back doing weddings in Scranton by June",
+      "yes_price": "0.1900",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2026-12-29T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/voice-s30-1-2026-12-14?marketSlug=rtc-voice-s30-1-2026-12-14-conclo",
+      "platform": "polymarket_us",
+      "score": 40.0,
+      "quip_alts": [
+        {
+          "quip": "i did not know this show was still running and that's a me problem",
+          "mode": 2,
+          "score": 6.5
+        },
+        {
+          "quip": "one single, 4,000 streams, back doing weddings in Scranton by June",
+          "mode": 1,
+          "score": 9
+        },
+        {
+          "quip": "season thirty. THIRTY",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "the Susan Boyle pipeline remains fully operational",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "winning The Voice is like getting drafted by the Jaguars",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "$5.26 and a chair that turns around",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "sincerely, wholeheartedly rooting for a man named Connor Closs",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "\"i will fight for you, Connor. i will FIGHT for you\"",
+          "mode": 4,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "KXUAPFILES-26NOV23-26DEC15",
+      "title": "Trump drops new UFO files this year",
+      "subtitle": "Before Feb 1, 2027",
+      "yes_sub_title": "Before Dec 15, 2026",
+      "no_sub_title": "Before Dec 15, 2026",
+      "payout": 9.09,
+      "tier": "orange",
+      "quip": "the saucers land and immediately skip Ohio",
+      "yes_price": "0.1100",
+      "volume": 972.42,
+      "category": "Politics",
+      "close_time": "2026-12-15T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXUAPFILES?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 130.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "\"they showed me a craft. beautiful craft. nobody's seen a craft like it\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "i will read all nine hundred pages and understand absolutely none of it",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "redacted, redacted, weather balloon",
+          "mode": 9,
+          "score": 8.5
+        },
+        {
+          "quip": "three cable specials by Friday and a guy in Nevada amending his lawsuit",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "Mulder reads it and quietly deletes his whole basement",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "$9.09 to learn we were never alone out here",
+          "mode": 5,
+          "score": 6.5
+        },
+        {
+          "quip": "the saucers land and immediately skip Ohio",
+          "mode": 7,
+          "score": 9
+        },
+        {
+          "quip": "i want the grainy tic tac footage so bad it's embarrassing",
+          "mode": 3,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "MOON-27DEC31",
+      "title": "NASA puts boots on the Moon before 2028",
+      "subtitle": "Moon landing",
+      "yes_sub_title": "Before 2028",
+      "no_sub_title": "Before 2028",
+      "payout": 14.29,
+      "tier": "orange",
+      "quip": "\"Houston, uh, there's a Waffle House up here\"",
+      "yes_price": "0.0700",
+      "volume": 235935.4,
+      "category": "Science and Technology",
+      "close_time": "2027-12-31T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 124.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "first words on the lunar surface are a thirty second sponsor read",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i will cry watching it and then deny crying to everyone",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "fourteen bucks, one moon",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "the Lions making a Super Bowl but for guys with pocket protectors",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "Kubrick's estate quietly putting a lawyer on retainer",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "\"Houston, uh, there's a Waffle House up here\"",
+          "mode": 4,
+          "score": 9
+        },
+        {
+          "quip": "men on the MOON again and you expect me to be normal",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "Blue Origin watching the livestream in a conference room with the lights off",
+          "mode": 7,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2362032",
+      "title": "Kathy Bates gets a Golden Globe nod for Matlock",
+      "subtitle": "",
+      "payout": 50.0,
+      "tier": "red",
+      "quip": "Misery, except now she bills hourly",
+      "yes_price": "0.0200",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2026-12-22T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/globes-nom-tvactredra-2026-12-07?marketSlug=tac-globes-nom-tvactredra-2026-12-07-katbat",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "Misery, except now she bills hourly",
+          "mode": 8,
+          "score": 9
+        },
+        {
+          "quip": "my mom texted me about Matlock unprompted and she was completely right",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "Kathy Bates does not miss",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "she takes the stage and the orchestra does not DARE play her off",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "50 to 1 on Kathy Bates is frankly disrespectful to Kathy Bates",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "the vet coming off the bench to drop 30 on rookies",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "the CBS grandma procedural renaissance is real and it is glorious",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "four prestige streaming dramas losing to Thursday night television for seniors",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2992896",
+      "title": "XRP dips to 50 cents this week",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "the XRP army responds with a forty tweet thread about Basel III",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Crypto",
+      "close_time": "2026-12-04T22:30:00Z",
+      "_specificity": 10,
+      "url": "https://polymarket.us/event/xrp-hit-l-w-2026-12-04?marketSlug=cpcxrp-xrp-hit-l-w-2026-12-04-0p5",
+      "platform": "polymarket_us",
+      "score": 55.0,
+      "quip_alts": [
+        {
+          "quip": "the XRP army responds with a forty tweet thread about Basel III",
+          "mode": 1,
+          "score": 9
+        },
+        {
+          "quip": "my 2018 self is in the walls and he is laughing at me",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "fifty cent. coin, not rapper",
+          "mode": 9,
+          "score": 8.5
+        },
+        {
+          "quip": "your dollar becomes $100 while XRP becomes two quarters. gorgeous symmetry",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "holders have survived worse and they will absolutely tell you about it",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "it's the iceberg scene but the iceberg is also in your portfolio",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "like watching a guy try to cash out of a slot machine",
+          "mode": 6,
+          "score": 7
+        },
+        {
+          "quip": "\"sir, the lawsuit ended. sir. SIR\"",
+          "mode": 4,
+          "score": 8
+        }
+      ]
+    }
+  ]
+}
