@@ -1,22 +1,18 @@
 {
   "slug": "weird-prediction-markets-report",
-  "format": "explainer",
+  "format": "historical_story",
   "seo": {
-    "title": "Weird Prediction Markets Report: 162 Days of Data | Dollar Bets",
-    "h1": "Weird Prediction Markets Report: 162 Days, 832 Markets, One Robot on Mars",
-    "meta_description": "We archived our own board for 162 days straight. 76.8% of markets lasted one day, the Moon market hit 81, and one odds swing moved 62 points in a week.",
+    "title": "Weird Prediction Markets Report: 192 Days of Data | Dollar Bets",
+    "h1": "The Weird Prediction Markets Report",
+    "meta_description": "We logged 192 days of our own board data: 80.4% of markets lasted one day, six paid $2,000, and one UFO market swung 62 points in a week.",
     "canonical": "/weird-prediction-markets-report/"
   },
-  "summary": "76.8% of the 832 markets that ever hit our board vanished after one day. The survivors are weirdly specific: a Moon landing market at 81 days, a Mars robot at 24, and Taylor Swift's papal audience rumor outlasting most presidencies.",
-  "quick_answer": "Our 162-day archive of the Dollar Bets board shows 639 of 832 unique markets (76.8%) appeared only once, while a stubborn handful — led by the NASA Moon landing market at 81 days — stuck around for months. Volume and payouts swung wildly month to month, peaking in June.",
+  "summary": "80.4% of the 1,058 markets that ever hit our board vanished after one day. Six paid out the full $2,000 — from a Georgia Senate longshot to Bitcoin at 3AM — while a Trump UFO-files market swung 62 points in six days. This is our 192-day first-party dataset.",
+  "quick_answer": "Our 192-day board dataset (April–December 2026, 1,058 unique markets) shows 80.4% of markets appear for exactly one day, six hit the $2,000 payout cap, and the Moon-landing market led persistence at 91 days on board. Science and Technology and Other are the most common categories.",
   "internal_links": [
     {
       "text": "today's board",
       "url": "/"
-    },
-    {
-      "text": "funny Polymarket bets",
-      "url": "/funny-polymarket-bets/"
     },
     {
       "text": "about Dollar Bets",
@@ -26,57 +22,56 @@
   "body": [
     {
       "type": "heading",
-      "content": "the number that stopped us mid-scroll"
+      "content": "the board ate itself, 851 times"
     },
     {
       "type": "text",
-      "content": "76.8% of everything that's ever landed on the Dollar Bets board showed up for exactly one day and then vanished. Six hundred and thirty-nine markets, out of 832 unique ones we've tracked since April 25, got their fifteen minutes and ghosted. The board is a goldfish with excellent taste."
+      "content": "Here's the number that stopped us mid-scroll: 80.4% of every market that ever made our board showed up for exactly one day and was never seen again. That's 851 markets out of 1,058 unique ones we've tracked since April. The board isn't a slow-moving leaderboard — it's a firehose, and most of what comes through it leaves before you can blink."
     },
     {
       "type": "text",
-      "content": "This is our own first-party data — 162 days of daily snapshots of our curated top-10(ish) market board, archived since late April and run back through our own files. 832 unique markets have rotated through 1,608 total board slots."
+      "content": "This is our own first-party dataset — 192 days of daily snapshots, from April 25 to December 3, 2026, covering 1,058 unique markets across 1,908 total board slots. Nobody else has this file. It's not a market encyclopedia; it's a record of what our scanner decided was worth ten slots on a given day, logged every day, and now added up."
+    },
+    {
+      "type": "list",
+      "content": [
+        "The board's biggest single-dollar payouts all cap out at $2,000 — our top tier — and six different markets hit that number this year, from a Georgia GOP Senate longshot to Bitcoin landing on a specific price at 3AM.",
+        "One market — \"Will NASA land a person on the Moon before 2028?\" — outlasted everything else, logging 91 days on the board between April 26 and December 2.",
+        "The single biggest odds swing we recorded was a 62-point move on a Trump UFO-files market, from 3% to 65% in six days.",
+        "Science and Technology (349 slots) and the catch-all Other (345) are neck and neck as the board's most common tags, with World (246) close behind."
+      ]
     },
     {
       "type": "heading",
-      "content": "the headline numbers"
+      "content": "the biggest longshots: $1 chasing $2,000"
     },
     {
       "type": "text",
-      "content": "Over seven full months plus a slice of November, the board swung from a quiet 58 slots in April up to 300-slot months in May, June, and October. Median daily volume on featured markets ranged from a sleepy $2,601 in early November to a muscular $25,285 in June. Average payout per dollar bet drifted between $16.93 and $39.65 depending on the month."
-    },
-    {
-      "type": "heading",
-      "content": "the longshots that made us laugh out loud"
+      "content": "Six markets on our board paid out the full $2,000 on a dollar this year, and the common thread is that none of them lasted more than a single day before the board moved on. A Georgia Senate primary nobody saw coming (\"in other news: a lottery ticket filing for office\"), an eerily specific Elon tweet-count bet (140-164 tweets in three days — \"the odds of this are the same as a controlled demolition landing on one specific tile\"), WTI crude supposedly hitting $175 (\"someone's short-selling the sun\"), and two crypto-timing bets so precise they're basically asking you to guess a coin flip down to the hour: Bitcoin above $65,600 at 3AM on July 24, and Ethereum's direction between 2AM on July 24 and 25."
     },
     {
       "type": "text",
-      "content": "Ten markets hit our board paying out at $500 or more per dollar, and the top tier — six separate markets paying a flat $2,000 — all lasted exactly one day each. Jonathan McColumn's run at Georgia's GOP Senate nomination got filed as \"a lottery ticket filing for office.\" WTI crude hitting $175 became \"someone's short-selling the sun.\" Crypto showed up twice in the $2,000 tier, including Ethereum moving a specific direction in a specific one-hour window — \"a dollar on whether the number goes left or right.\""
+      "content": "Sports got in on it too — Chargers-Seahawks clearing 53.5 combined points drew the line \"crowd noise plus zero tackling and suddenly it's a Big 12 game\" — and so did college football economics, with a market on Primetime opening to $22 million or more (\"22 million in tickets, 21 million of them bought by Colorado boosters\"). Below the $2,000 tier, Lebanon's Taqaddom Party topped the board at $666.67 a dollar, with the caption \"in other news: Hezbollah pivoting to competitive pickleball\" — proof the board's humor travels well outside US politics and sports."
     },
     {
       "type": "heading",
       "content": "the markets that wouldn't leave"
     },
     {
-      "type": "list",
-      "content": [
-        "NASA landing a person on the Moon before 2028 — 81 days, first spotted April 26, still live November 3: \"one small bet for man\"",
-        "Starship carrying humans to Mars before 2030 — 30 days",
-        "A humanoid robot walking on Mars before any human — 24 days, \"the Terminator but make it NASA's problem\"",
-        "California's 8.0 earthquake market — 24 days, \"shaking the liberals to their very core\"",
-        "Taylor Swift getting a papal audience — 22 days, \"Bejeweled, Vatican edit\""
-      ]
+      "type": "text",
+      "content": "Against that one-day churn, a handful of markets just set up camp. The Moon landing question (91 days, April 26 to December 2) is the clear champion, tagged \"one small bet for man.\" Behind it: Starship carrying humans to Mars before 2030 (36 days), a humanoid robot walking on Mars before any human does (25 days, \"the Terminator but make it NASA's problem\"), and Taylor Swift getting a papal audience this year (24 days — \"Bejeweled, Vatican edit\")."
     },
     {
       "type": "text",
-      "content": "Notice the pattern: space, earthquakes, and Taylor Swift are apparently the three load-bearing pillars of this board's longevity. Everything else is a day trip."
+      "content": "Two Iran nuclear deal markets show up separately in our persistence list — one running 23 days from mid-August into December, another running 18 days from August into November — different listings of essentially the same standoff, which tells you something about how long that story has refused to resolve (\"the centrifuges spin, the diplomats fly, nobody signs\"). California's 8.0 earthquake question and its Japan counterpart both logged over 20 days too, which says less about seismology and more about how good \"shaking the liberals to their very core\" and \"predictable as the weather\" are as recurring captions."
     },
     {
       "type": "heading",
-      "content": "one-day wonders, or: the churn problem"
+      "content": "one-day wonders and the churn problem"
     },
     {
       "type": "text",
-      "content": "639 of 832 markets — again, 76.8% — never saw a second sunrise on our board. Prediction markets tied to single games, tweets, or news cycles get scanned, featured, and replaced fast. Rippling IPOing before Deel managed 19 days, which by this board's standards makes it basically a tenured professor."
+      "content": "That 80.4% one-day share isn't a glitch, it's the board's actual metabolism. The scanner surfaces what's interesting today, not what's durable — which is exactly why the persistence list above reads like a highlight reel rather than a typical day. Most markets are one-and-done: a weird news cycle produces a weird market, it gets a slot, a quip, and then real life resolves it or interest evaporates and it's gone. If you're looking for the board's personality, it's less in the 851 one-day blips and more in the roughly 200 markets that managed a second appearance or more."
     },
     {
       "type": "heading",
@@ -84,15 +79,23 @@
     },
     {
       "type": "text",
-      "content": "The single biggest price move belongs to \"Trump drops more UFO files this month\" — yes-price swung 62 points in six tracked days. Sports had its own fireworks: the single-season receiving yards record moved 46 points in three days, and the single-season sack record moved 44 points in three days. Climate markets were the slow burn — \"Will 2026 be the hottest year ever?\" moved 37 points, but stretched over 15 days."
-    },
-    {
-      "type": "heading",
-      "content": "month over month: what the board actually looked like"
+      "content": "Markets don't just churn, they also whipsaw while they're around. The Trump UFO-files market moved from 3% on June 8 up to 65% on May 28 — a 62-point swing in just six days tracked. (Yes, the high came before the low chronologically in our snapshots; markets don't move in straight lines and neither does news.) NFL record-breaking markets were nearly as volatile: the single-season receiving yards record swung 46 points in three days, and the single-season sack record swung 44 points, also in three days — these are markets that move fast once a game actually happens."
     },
     {
       "type": "text",
-      "content": "April was a 58-slot trial run dominated by Science and Technology and Sports. By May and June the board exploded to 300 slots a month, with Other and Science and Technology trading the top category spot almost every month after. Volume peaked in June at a median $25,285 and mean payout of $39.65, with June, July, September, and October all topping out at $2,000 max payouts. November, three days in, is running thin at 30 slots and $2,601 median volume."
+      "content": "Climate markets provided the slower-burn drama. \"Will 2026 be the hottest year ever?\" drifted from 23% to 60% over 15 days, and \"2026 breaks the heat record\" climbed from 22.7% to 52.9% over ten days — both trending the same direction as the calendar got later in the year. The California and Japan earthquake markets each swung over 30 points across their multi-week runs, and Humans on Mars before 2050 moved from 19% to 57.7% over nine days — a reminder that even century-scale questions get repriced on short-term news."
+    },
+    {
+      "type": "heading",
+      "content": "the board, month over month"
+    },
+    {
+      "type": "text",
+      "content": "April was a soft launch — just 58 slots across six days — before the board scaled to a steady 300 slots a month through May, June, October, and November. Volume (the dollar activity behind each market) peaked in June at a median of $25,285.3, nearly double April's $8,108.3, and payouts scaled with it: June's mean payout hit $39.65 with a $2,000 max, the richest month on record. Coverage thinned in August (160 slots, after gaps) and again as the year wound down — November's and December's median volumes both read $0.0, which is a data artifact we flag honestly below, not a claim that nobody traded."
+    },
+    {
+      "type": "text",
+      "content": "Category-wise, Science and Technology led or tied for the top spot in six of nine months, with Other right alongside it most of the year — only November broke the pattern, when Entertainment (52) and Sports (47) briefly took over as the big news cycles of the season shifted. Climate and Weather built steadily through the back half of the year, cracking the top five from June onward and peaking at 50 slots in October."
     },
     {
       "type": "heading",
@@ -100,39 +103,39 @@
     },
     {
       "type": "text",
-      "content": "Our board is a curated daily top-10(ish) selection, not the entire universe of Kalshi and Polymarket markets — this measures what made our board, not \"the market\" writ large. There are snapshot gaps (12 days after July 25, 3 more after August 11, 14 days from late August into September 10), so some markets' true days-on-board could run longer than recorded. Category tags are our scanner's own labels — useful for trends, imperfect in the weeds."
+      "content": "Everything above comes from our own daily board snapshots — not a market-wide census. Dollar Bets curates a top-10 board each day; this report measures what made our board, not the full universe of markets on Kalshi or Polymarket. We also have three known gaps in snapshot coverage: 12 days missing after July 25 (resumed August 7), 3 days missing after August 11 (resumed August 15), and 14 days missing after August 26 (resumed September 10) — all visible in the thinner August/September numbers above. Category labels are the scanner's own tags (Other absorbs a lot), so treat groupings as recorded rather than authoritative."
     }
   ],
   "faqs": [
     {
-      "q": "Is this every prediction market that exists?",
-      "a": "No — it's every market that made our daily curated board across 162 snapshot days. Think of it as a sample of what we found interesting enough to feature, not a full market census."
+      "q": "Is this every prediction market that existed this year?",
+      "a": "No — it's every market that made our curated daily top-10 board, logged across 192 snapshot days. Plenty of markets never crossed our scanner at all."
     },
     {
-      "q": "Why do so many markets only last one day?",
-      "a": "Most of what lands on the board is tied to a specific event, game, or news cycle that resolves fast, so our curation naturally rotates fresh markets in constantly — 76.8% of everything we've tracked only ever showed up once."
+      "q": "Why do November and December show $0.0 median volume?",
+      "a": "That's a known quirk in the underlying snapshot data for those months, not a claim that trading stopped — we're flagging it rather than smoothing it over."
     },
     {
-      "q": "What's the longest-running market on the board?",
-      "a": "\"Will NASA land a person on the Moon before 2028?\" — 81 days on the board and counting as of November 3, making it the board's senior citizen by a wide margin."
+      "q": "What does \"days on board\" actually measure?",
+      "a": "How many separate daily snapshots a given market appeared in, from its first recorded appearance to its last — not necessarily consecutive days, given the coverage gaps above."
     },
     {
-      "q": "Are these payout numbers still accurate?",
-      "a": "No — payouts shown here are historical snapshots from when each market was featured; prices move, and none of this is an indication of what a market pays today. Check the live board for current odds before anything else."
+      "q": "Why do some markets with similar titles show up twice in your lists?",
+      "a": "Our scanner occasionally re-lists a market (like the two Iran nuclear deal entries) as a fresh listing after it drops off and returns — we've kept both as separate records since they were captured as such."
     }
   ],
-  "compliance": "Dollar Bets is an editorial and entertainment site. We do not operate prediction markets, accept wagers, or offer financial advice. Prediction market prices are volatile and can swing sharply on new information; nothing here is a guarantee of future performance.",
+  "compliance": "Dollar Bets is an editorial and entertainment site. We do not operate prediction markets, and nothing here is betting, financial, or legal advice. Listed payouts and odds are illustrative market prices at a point in time, not guarantees — markets move and can move against you entirely.",
   "publish_date": "2026-08-09",
-  "last_updated": "2026-11-03",
+  "last_updated": "2026-12-04",
   "cluster": "Weird Bets",
   "priority": 75,
   "hero_bet": {
-    "title": "NASA lands a person on the Moon before 2028",
-    "payout": 30.3,
-    "quip": "they plant the flag and immediately receive a cease and desist from Elon",
+    "title": "US signs a new Iran nuclear deal this year",
+    "payout": 50.0,
+    "quip": "\"we have a concept of a deal\"",
     "tier": "red",
     "sourcePlatform": "Kalshi",
     "marketType": "prediction_market",
-    "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f"
+    "url": "https://kalshi.com/markets/KXUSAIRANAGREEMENT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f"
   }
 }
