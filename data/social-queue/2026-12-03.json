@@ -80,10 +80,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-05T00:01:20.170717+00:00",
+          "tweet_id": "2129003146982699008",
+          "reply_tweet_id": "2129003149213991047"
         },
         "telegram_channel": {
           "posted": false,
@@ -94,6 +94,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "31050364",
+        "page": "https://www.pexels.com/photo/studio-microphone-on-green-background-for-recording-31050364/",
+        "photographer": "Somogro Bangladesh",
+        "license": "Pexels License",
+        "phrases": [
+          "empty concert stage night",
+          "recording studio console dusk"
+        ],
+        "tokens": {
+          "input_tokens": 4341,
+          "output_tokens": 28
         }
       }
     },
