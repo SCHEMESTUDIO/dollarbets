@@ -1,0 +1,135 @@
+{
+  "slug": "polymarket-alternative",
+  "format": "comparison",
+  "seo": {
+    "title": "Best Polymarket Alternative Options Compared | Dollar Bets",
+    "h1": "Where to Trade Prediction Markets When Polymarket Says No",
+    "meta_description": "Polymarket blocked your IP? Here's how Kalshi, Robinhood, Coinbase, Manifold, and Metaculus compare as prediction market alternatives, ranked.",
+    "canonical": "/polymarket-alternative/"
+  },
+  "summary": "Polymarket's been closing the door on American IPs for over a year, and more countries keep joining the ban list. Kalshi is the closest substitute since it's the original CFTC-regulated exchange, while Robinhood and Coinbase just route through Kalshi's contracts with their own interface bolted on.",
+  "quick_answer": "The main Polymarket alternatives are Kalshi (the original CFTC-regulated exchange, best for US traders), Robinhood and Coinbase (both route trades through Kalshi with their own interface), Manifold (play-money, no restrictions), and Metaculus (reputation-based forecasting, no payouts). Kalshi is the closest match for anyone used to Polymarket's feel.",
+  "internal_links": [
+    {
+      "text": "today's board",
+      "url": "/"
+    },
+    {
+      "text": "about Dollar Bets",
+      "url": "/about/"
+    }
+  ],
+  "body": [
+    {
+      "type": "text",
+      "content": "Polymarket's international site has been closing the door on American IP addresses for over a year now, and more governments keep adding themselves to that list every few months. If you landed on a view-only banner instead of your watchlist, you're not the only one looking for somewhere else to put a dollar on an outcome. Here's how the main alternatives stack up, ranked and compared."
+    },
+    {
+      "type": "heading",
+      "content": "kalshi"
+    },
+    {
+      "type": "text",
+      "content": "Kalshi is the platform most people land on after Polymarket, and for a structural reason: it was the first platform built specifically for this under US federal oversight. The CFTC issued an Order of Designation to KalshiEX LLC, granting it status as a designated contract market, on November 4, 2020. That made Kalshi the first regulated financial exchange dedicated to trading event contracts. Markets run in real US dollars and cover politics, economics, weather, crypto, and culture, settling in cash rather than crypto. Age and access vary slightly by state. Kalshi is US-only, so this is the pick if you're trading from inside the country and want the market that looks and feels most like what you had on Polymarket."
+    },
+    {
+      "type": "heading",
+      "content": "robinhood"
+    },
+    {
+      "type": "text",
+      "content": "If you already have a brokerage account, Robinhood is the lowest-friction entry point of the group, because it isn't running its own exchange. It offers event contracts through Robinhood Derivatives, LLC and partner exchanges including KalshiEX LLC and ForecastEX, LLC. Eligibility requires an approved Robinhood Derivatives account: 18 or older, an individual brokerage account, US residency, and a state that allows event contracts. One limitation: you can browse prediction market pages on desktop, but actual trading requires the Robinhood mobile app."
+    },
+    {
+      "type": "heading",
+      "content": "coinbase prediction markets"
+    },
+    {
+      "type": "text",
+      "content": "If you already have a Coinbase account, this is a convenience layer rather than a separate exchange. Every trade routes through Kalshi, with Coinbase layering on its own interface, adding a broker fee on top of Kalshi's, and handling the trade through Coinbase Financial Markets. You're trading the same contracts as Kalshi users, just through Coinbase's interface. Availability is US-only, minimum age 18."
+    },
+    {
+      "type": "heading",
+      "content": "manifold"
+    },
+    {
+      "type": "text",
+      "content": "Manifold solves a different problem entirely: it's free of money, which means it's free of most of the restrictions that come with money. A play-money currency called Mana is used to buy and sell contracts risk-free, and new users start with a balance to create, subsidize, and bet on markets. Nobody is cashing out a win here. What Manifold offers instead is volume of weird: because anyone can create a market on anything, you'll find questions no regulated exchange would ever list."
+    },
+    {
+      "type": "heading",
+      "content": "metaculus"
+    },
+    {
+      "type": "text",
+      "content": "Metaculus runs on reputation points instead of currency, which puts it even further from a Polymarket substitute than Manifold. Forecasters build a track record over time by predicting outcomes on everything from elections to scientific milestones, and the site's value is in the aggregate forecast, not in any individual payout. If you came from Polymarket for the money side of things, this one will feel thin. If you came for the forecasting itself, it's arguably the most rigorous option on this list."
+    },
+    {
+      "type": "heading",
+      "content": "side by side"
+    },
+    {
+      "type": "list",
+      "content": [
+        "Regulator: Kalshi is CFTC-regulated since Nov. 4, 2020; Robinhood and Coinbase route through CFTC-regulated partners; Polymarket international is crypto-native with no US regulator and is close-only for US users",
+        "US access: Kalshi, Robinhood, and Coinbase all serve the US; Robinhood requires an existing brokerage account",
+        "Settlement currency: USD for Kalshi, Robinhood, and Coinbase; USDC for Polymarket",
+        "Minimum age: 18 across the board, higher in a few states for Kalshi",
+        "Desktop trading: available on Kalshi and Coinbase; Robinhood requires the mobile app for actual trading"
+      ]
+    },
+    {
+      "type": "text",
+      "content": "The practical read: Kalshi and the brokers routing through it (Robinhood, Coinbase) cover nearly the same contract catalog, so the choice between them mostly comes down to whether you want a dedicated app or one bolted onto a brokerage you already use."
+    },
+    {
+      "type": "heading",
+      "content": "sign-up offers compared"
+    },
+    {
+      "type": "list",
+      "content": [
+        "Kalshi: trade $25, get a $55 bonus in trading credit via referral code (per DeFi Rate's November tracking); other trackers list smaller variants, so confirm the live number before signing up",
+        "Robinhood: no prediction-specific bonus; the standard new-account reward is a free stock typically worth $5 to $200",
+        "Coinbase: no dedicated prediction markets promo right now, and the general Coinbase referral of up to $200 in BTC doesn't count prediction trades toward its requirement"
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "quick pick by use case"
+    },
+    {
+      "type": "list",
+      "content": [
+        "Trading from the US, want it to feel like Polymarket: Kalshi",
+        "Already use a brokerage app and don't want another download: Robinhood, keeping in mind trading is app-only",
+        "Already have a Coinbase account: Coinbase prediction markets",
+        "Want the weirdest, most specific markets on the internet: Manifold",
+        "Care more about forecasting accuracy than payouts: Metaculus"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is Polymarket blocked for US users?",
+      "a": "Polymarket's international site has been closing the door on American IP addresses for over a year, and more governments keep adding themselves to that restricted list every few months, leaving US users with a view-only banner instead of trading access."
+    },
+    {
+      "q": "What's the closest alternative to Polymarket for US traders?",
+      "a": "Kalshi is the closest match. It was the first CFTC-regulated designated contract market, built specifically for event contracts, and runs in real US dollars rather than crypto."
+    },
+    {
+      "q": "Do Robinhood and Coinbase run their own prediction markets?",
+      "a": "No. Both route trades through Kalshi's CFTC-regulated exchange and layer their own interface and, in Coinbase's case, an added broker fee on top."
+    },
+    {
+      "q": "Is there a free, no-money alternative?",
+      "a": "Manifold uses a play-money currency called Mana instead of real cash, so there's no payout but also none of the restrictions that come with real money, and it hosts markets no regulated exchange would list."
+    }
+  ],
+  "compliance": "Dollar Bets is an editorial and entertainment site. We do not operate prediction markets, and nothing here is betting or financial advice. Markets move, and prices or offers mentioned are illustrative rather than guaranteed. Availability varies by platform and by state, so confirm eligibility before signing up anywhere. If a prediction market stops being entertainment and starts being a problem, the National Problem Gambling Helpline is 1-800-GAMBLER. Dollar Bets earns a commission when readers sign up through our links, disclosed in full on our affiliate disclosure page; it doesn't change what we cover or how we rank it.",
+  "publish_date": "2026-12-05",
+  "last_updated": "2026-12-05",
+  "cluster": "Prediction Market Platforms",
+  "priority": 7
+}
