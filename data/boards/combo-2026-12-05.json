@@ -1,0 +1,436 @@
+{
+  "generated_at": "2026-12-05T16:55:54.321900+00:00",
+  "board_type": "combo-meal",
+  "board_name": "the combo meal",
+  "market_count": 10,
+  "source": "odds_api",
+  "tier_mix": {
+    "green": 10
+  },
+  "sport_mix": {
+    "Multi": 7,
+    "NCAAB": 3
+  },
+  "board": [
+    {
+      "ticker": "PARLAY-488E5471",
+      "title": "Miami Hurricanes wins + St. John's Red Storm wins",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "water is wet",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:50930-4675544-7745806&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes + Arizona Wildcats @ St. John's Red Storm",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes",
+          "pick": "Miami Hurricanes wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:50930-4675544-7745806&type=Single",
+          "commence_time": "2026-12-05T17:10:00Z"
+        },
+        {
+          "matchup": "Arizona Wildcats @ St. John's Red Storm",
+          "pick": "St. John's Red Storm wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20164728-1584523559-2367206204&type=Single",
+          "commence_time": "2026-12-05T17:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-05T17:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-1AE7DE6A",
+      "title": "Miami Hurricanes wins + East Tennessee St Buccaneers wins",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "the boring middle",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:50930-4675544-7745806&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes + East Tennessee St Buccaneers @ VMI Keydets",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes",
+          "pick": "Miami Hurricanes wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:50930-4675544-7745806&type=Single",
+          "commence_time": "2026-12-05T17:10:00Z"
+        },
+        {
+          "matchup": "East Tennessee St Buccaneers @ VMI Keydets",
+          "pick": "East Tennessee St Buccaneers wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20164736-1584523587-2367206227&type=Single",
+          "commence_time": "2026-12-05T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-05T17:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-F925638C",
+      "title": "Miami Hurricanes wins + Utah Tech Trailblazers wins",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "tuesday energy",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:50930-4675544-7745806&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes + Idaho State Bengals @ Utah Tech Trailblazers",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes",
+          "pick": "Miami Hurricanes wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:50930-4675544-7745806&type=Single",
+          "commence_time": "2026-12-05T17:10:00Z"
+        },
+        {
+          "matchup": "Idaho State Bengals @ Utah Tech Trailblazers",
+          "pick": "Utah Tech Trailblazers wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20164982-1584535814-2367238030&type=Single",
+          "commence_time": "2026-12-06T02:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-05T17:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-EDF9224D",
+      "title": "Miami Hurricanes wins + Washington Capitals wins",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "like taking candy from a vending machine",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:50930-4675544-7745806&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes + Washington Capitals @ Calgary Flames",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes",
+          "pick": "Miami Hurricanes wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:50930-4675544-7745806&type=Single",
+          "commence_time": "2026-12-05T17:10:00Z"
+        },
+        {
+          "matchup": "Washington Capitals @ Calgary Flames",
+          "pick": "Washington Capitals wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20133633-1581958023-2360282173&type=Single",
+          "commence_time": "2026-12-05T20:40:00Z"
+        }
+      ],
+      "close_time": "2026-12-05T17:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-168736C7",
+      "title": "Miami Hurricanes wins + Vegas Golden Knights wins",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "tuesday energy",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:50930-4675544-7745806&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes + Winnipeg Jets @ Vegas Golden Knights",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes",
+          "pick": "Miami Hurricanes wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:50930-4675544-7745806&type=Single",
+          "commence_time": "2026-12-05T17:10:00Z"
+        },
+        {
+          "matchup": "Winnipeg Jets @ Vegas Golden Knights",
+          "pick": "Vegas Golden Knights wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20133637-1581958644-2360284172&type=Single",
+          "commence_time": "2026-12-06T00:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-05T17:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-F30C375D",
+      "title": "St. John's Red Storm wins + East Tennessee St Buccaneers wins",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "the boring middle",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20164728-1584523559-2367206204&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "NCAAB",
+      "matchup": "Arizona Wildcats @ St. John's Red Storm + East Tennessee St Buccaneers @ VMI Keydets",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Arizona Wildcats @ St. John's Red Storm",
+          "pick": "St. John's Red Storm wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20164728-1584523559-2367206204&type=Single",
+          "commence_time": "2026-12-05T17:00:00Z"
+        },
+        {
+          "matchup": "East Tennessee St Buccaneers @ VMI Keydets",
+          "pick": "East Tennessee St Buccaneers wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20164736-1584523587-2367206227&type=Single",
+          "commence_time": "2026-12-05T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-05T17:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-20B4A7F9",
+      "title": "St. John's Red Storm wins + Utah Tech Trailblazers wins",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "routine maintenance",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20164728-1584523559-2367206204&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "NCAAB",
+      "matchup": "Arizona Wildcats @ St. John's Red Storm + Idaho State Bengals @ Utah Tech Trailblazers",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Arizona Wildcats @ St. John's Red Storm",
+          "pick": "St. John's Red Storm wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20164728-1584523559-2367206204&type=Single",
+          "commence_time": "2026-12-05T17:00:00Z"
+        },
+        {
+          "matchup": "Idaho State Bengals @ Utah Tech Trailblazers",
+          "pick": "Utah Tech Trailblazers wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20164982-1584535814-2367238030&type=Single",
+          "commence_time": "2026-12-06T02:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-05T17:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-7EBBE770",
+      "title": "St. John's Red Storm wins + Washington Capitals wins",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "the fundamentals",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20164728-1584523559-2367206204&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Arizona Wildcats @ St. John's Red Storm + Washington Capitals @ Calgary Flames",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Arizona Wildcats @ St. John's Red Storm",
+          "pick": "St. John's Red Storm wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20164728-1584523559-2367206204&type=Single",
+          "commence_time": "2026-12-05T17:00:00Z"
+        },
+        {
+          "matchup": "Washington Capitals @ Calgary Flames",
+          "pick": "Washington Capitals wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20133633-1581958023-2360282173&type=Single",
+          "commence_time": "2026-12-05T20:40:00Z"
+        }
+      ],
+      "close_time": "2026-12-05T17:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-A0039150",
+      "title": "St. John's Red Storm wins + Vegas Golden Knights wins",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "routine maintenance",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20164728-1584523559-2367206204&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Arizona Wildcats @ St. John's Red Storm + Winnipeg Jets @ Vegas Golden Knights",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Arizona Wildcats @ St. John's Red Storm",
+          "pick": "St. John's Red Storm wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20164728-1584523559-2367206204&type=Single",
+          "commence_time": "2026-12-05T17:00:00Z"
+        },
+        {
+          "matchup": "Winnipeg Jets @ Vegas Golden Knights",
+          "pick": "Vegas Golden Knights wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20133637-1581958644-2360284172&type=Single",
+          "commence_time": "2026-12-06T00:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-05T17:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-DB131A58",
+      "title": "East Tennessee St Buccaneers wins + Utah Tech Trailblazers wins",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "like taking candy from a vending machine",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20164736-1584523587-2367206227&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "NCAAB",
+      "matchup": "East Tennessee St Buccaneers @ VMI Keydets + Idaho State Bengals @ Utah Tech Trailblazers",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "East Tennessee St Buccaneers @ VMI Keydets",
+          "pick": "East Tennessee St Buccaneers wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20164736-1584523587-2367206227&type=Single",
+          "commence_time": "2026-12-05T18:00:00Z"
+        },
+        {
+          "matchup": "Idaho State Bengals @ Utah Tech Trailblazers",
+          "pick": "Utah Tech Trailblazers wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20164982-1584535814-2367238030&type=Single",
+          "commence_time": "2026-12-06T02:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-05T18:00:00Z"
+    }
+  ]
+}

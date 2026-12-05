@@ -1,170 +1,186 @@
 {
- "generated_at": "2026-12-04T11:00:27.526363+00:00",
+ "generated_at": "2026-12-05T16:54:57.660511+00:00",
  "markets": {
-  "pmus-3118214": {
-   "title": "Diesel tops $5.20 this month",
+  "pmus-1048267": {
+   "title": "Ryan Gosling gets a Best Actor nod",
    "platform": "polymarket_us",
    "payout": 2.04,
-   "url": "https://polymarket.us/event/usdsl-month-2026-12-31?marketSlug=aaagaspc-usdsl-month-2026-12-31-gt5pt2000",
-   "category": "Other",
+   "url": "https://polymarket.us/event/oscars-nom-bstact-2027-01-21?marketSlug=tac-oscars-nom-bstact-2027-01-21-ryagos",
+   "category": "Science and Technology",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3118214",
-     "title": "Diesel tops $5.20 this month",
-     "url": "https://polymarket.us/event/usdsl-month-2026-12-31?marketSlug=aaagaspc-usdsl-month-2026-12-31-gt5pt2000",
+     "ticker": "pmus-1048267",
+     "title": "Ryan Gosling gets a Best Actor nod",
+     "url": "https://polymarket.us/event/oscars-nom-bstact-2027-01-21?marketSlug=tac-oscars-nom-bstact-2027-01-21-ryagos",
      "payout": 2.04,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-2392420": {
-   "title": "Alibaba finishes as China's second-best AI company",
-   "platform": "polymarket_us",
-   "payout": 2.44,
-   "url": "https://polymarket.us/event/cmpny-china-2-mnth-2026-12-31?marketSlug=aimrc-cmpny-china-2-mnth-2026-12-31-alibab",
-   "category": "Science and Technology",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2392420",
-     "title": "Alibaba finishes as China's second-best AI company",
-     "url": "https://polymarket.us/event/cmpny-china-2-mnth-2026-12-31?marketSlug=aimrc-cmpny-china-2-mnth-2026-12-31-alibab",
-     "payout": 2.44,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3084413": {
-   "title": "Hormuz traffic averages 10 ships a day this month",
-   "platform": "polymarket_us",
-   "payout": 2.7,
-   "url": "https://polymarket.us/event/hormuz-highavg-2027-01-31?marketSlug=stsc-hormuz-highavg-2027-01-31-ge10",
-   "category": "World",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3084413",
-     "title": "Hormuz traffic averages 10 ships a day this month",
-     "url": "https://polymarket.us/event/hormuz-highavg-2027-01-31?marketSlug=stsc-hormuz-highavg-2027-01-31-ge10",
-     "payout": 2.7,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3117858": {
-   "title": "Bab el-Mandeb shuts down by 2027",
-   "platform": "polymarket_us",
-   "payout": 3.03,
-   "url": "https://polymarket.us/event/bab-el-mandeb-clsd?marketSlug=stsc-bab-el-mandeb-clsd-2027-03-31",
-   "category": "World",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3117858",
-     "title": "Bab el-Mandeb shuts down by 2027",
-     "url": "https://polymarket.us/event/bab-el-mandeb-clsd?marketSlug=stsc-bab-el-mandeb-clsd-2027-03-31",
-     "payout": 3.03,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXSERIEA1H-26DEC04BFCROM-BFC": {
-   "title": "Bologna wins the first half today",
+  "KXNEXTOUTCARBUR-26NOV28-MCAR": {
+   "title": "Mark Carney is the first world leader out",
    "platform": "kalshi",
-   "payout": 5.26,
-   "url": "https://kalshi.com/markets/KXSERIEA1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Sports",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXSERIEA1H-26DEC04BFCROM-BFC",
-     "title": "Bologna wins the first half today",
-     "url": "https://kalshi.com/markets/KXSERIEA1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 5.26,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-2407753": {
-   "title": "Connor Closs wins The Voice",
-   "platform": "polymarket_us",
-   "payout": 5.26,
-   "url": "https://polymarket.us/event/voice-s30-1-2026-12-14?marketSlug=rtc-voice-s30-1-2026-12-14-conclo",
-   "category": "Entertainment",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2407753",
-     "title": "Connor Closs wins The Voice",
-     "url": "https://polymarket.us/event/voice-s30-1-2026-12-14?marketSlug=rtc-voice-s30-1-2026-12-14-conclo",
-     "payout": 5.26,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXUAPFILES-26NOV23-26DEC15": {
-   "title": "Trump drops new UFO files this year",
-   "platform": "kalshi",
-   "payout": 9.09,
-   "url": "https://kalshi.com/markets/KXUAPFILES?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "payout": 2.22,
+   "url": "https://kalshi.com/markets/KXNEXTOUTCARBUR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Politics",
    "alts": {
     "kalshi": {
-     "ticker": "KXUAPFILES-26NOV23-26DEC15",
-     "title": "Trump drops new UFO files this year",
-     "url": "https://kalshi.com/markets/KXUAPFILES?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 9.09,
+     "ticker": "KXNEXTOUTCARBUR-26NOV28-MCAR",
+     "title": "Mark Carney is the first world leader out",
+     "url": "https://kalshi.com/markets/KXNEXTOUTCARBUR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 2.22,
      "same": true,
      "sim": 1.0
+    }
+   }
+  },
+  "pmus-2110975": {
+   "title": "AOC announces a presidential run by mid-2027",
+   "platform": "polymarket_us",
+   "payout": 2.33,
+   "url": "https://polymarket.us/event/uspres28-aleoca?marketSlug=cranc-uspres28-aleoca-2027-06-30",
+   "category": "World",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-2110975",
+     "title": "AOC announces a presidential run by mid-2027",
+     "url": "https://polymarket.us/event/uspres28-aleoca?marketSlug=cranc-uspres28-aleoca-2027-06-30",
+     "payout": 2.33,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-1449416": {
+   "title": "Wildwood lands a Best Production Design nod",
+   "platform": "polymarket_us",
+   "payout": 3.57,
+   "url": "https://polymarket.us/event/oscars-nom-bstprod-2027-01-21?marketSlug=tac-oscars-nom-bstprod-2027-01-21-wildwo",
+   "category": "Entertainment",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-1449416",
+     "title": "Wildwood lands a Best Production Design nod",
+     "url": "https://polymarket.us/event/oscars-nom-bstprod-2027-01-21?marketSlug=tac-oscars-nom-bstprod-2027-01-21-wildwo",
+     "payout": 3.57,
+     "same": true,
+     "sim": 1.0
+    },
+    "polymarket": {
+     "ticker": "0x103c6ac0e286d97909afe6b7620b0c09e291980241db4f0e6a5da3265a97e031",
+     "title": "Will \"Wildwood\" be nominated for Best Production Design at the 99th Academy Awards?",
+     "url": "https://polymarket.com/event/oscars-2027-best-production-design-nominations-20261013180153422",
+     "payout": 5.92,
+     "same": false,
+     "sim": 0.44
+    }
+   }
+  },
+  "pmus-2362465": {
+   "title": "Pod Save America gets a Golden Globe nod",
+   "platform": "polymarket_us",
+   "payout": 4.76,
+   "url": "https://polymarket.us/event/globes-nom-pod-2026-12-07?marketSlug=tac-globes-nom-pod-2026-12-07-podsav",
+   "category": "Other",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-2362465",
+     "title": "Pod Save America gets a Golden Globe nod",
+     "url": "https://polymarket.us/event/globes-nom-pod-2026-12-07?marketSlug=tac-globes-nom-pod-2026-12-07-podsav",
+     "payout": 4.76,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-2110993": {
+   "title": "Jared Polis announces a presidential run",
+   "platform": "polymarket_us",
+   "payout": 5.0,
+   "url": "https://polymarket.us/event/uspres28-12-31-2027?marketSlug=cranc-uspres28-12-31-2027-jarpol",
+   "category": "World",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-2110993",
+     "title": "Jared Polis announces a presidential run",
+     "url": "https://polymarket.us/event/uspres28-12-31-2027?marketSlug=cranc-uspres28-12-31-2027-jarpol",
+     "payout": 5.0,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-3161959": {
+   "title": "Elon is out as Tesla CEO by 2027",
+   "platform": "polymarket_us",
+   "payout": 11.11,
+   "url": "https://polymarket.us/event/elonmusk-tsla-ceo?marketSlug=apdc-elonmusk-tsla-ceo-2027-01-31",
+   "category": "Other",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-3161959",
+     "title": "Elon is out as Tesla CEO by 2027",
+     "url": "https://polymarket.us/event/elonmusk-tsla-ceo?marketSlug=apdc-elonmusk-tsla-ceo-2027-01-31",
+     "payout": 11.11,
+     "same": true,
+     "sim": 1.0
+    },
+    "kalshi": {
+     "ticker": "TESLACEOCHANGE-26",
+     "title": "Elon Musk out as Tesla CEO before 2027?",
+     "url": "https://kalshi.com/markets/KXTESLACEOCHANGE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 33.33,
+     "same": false,
+     "sim": 0.71
     }
    }
   },
   "MOON-27DEC31": {
-   "title": "NASA puts boots on the Moon before 2028",
+   "title": "NASA lands a person on the Moon before 2028",
    "platform": "kalshi",
-   "payout": 14.29,
+   "payout": 14.71,
    "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Science and Technology",
    "alts": {
     "kalshi": {
      "ticker": "MOON-27DEC31",
-     "title": "NASA puts boots on the Moon before 2028",
+     "title": "NASA lands a person on the Moon before 2028",
      "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 14.29,
+     "payout": 14.71,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-2362032": {
-   "title": "Kathy Bates gets a Golden Globe nod for Matlock",
-   "platform": "polymarket_us",
-   "payout": 50.0,
-   "url": "https://polymarket.us/event/globes-nom-tvactredra-2026-12-07?marketSlug=tac-globes-nom-tvactredra-2026-12-07-katbat",
+  "KXAUCTIONRECORD-27-CLA-110747000": {
+   "title": "A Monet sells for over $110 million this year",
+   "platform": "kalshi",
+   "payout": 33.33,
+   "url": "https://kalshi.com/markets/KXAUCTIONRECORD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Entertainment",
    "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2362032",
-     "title": "Kathy Bates gets a Golden Globe nod for Matlock",
-     "url": "https://polymarket.us/event/globes-nom-tvactredra-2026-12-07?marketSlug=tac-globes-nom-tvactredra-2026-12-07-katbat",
-     "payout": 50.0,
+    "kalshi": {
+     "ticker": "KXAUCTIONRECORD-27-CLA-110747000",
+     "title": "A Monet sells for over $110 million this year",
+     "url": "https://kalshi.com/markets/KXAUCTIONRECORD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 33.33,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-2992896": {
-   "title": "XRP dips to 50 cents this week",
+  "pmus-3227629": {
+   "title": "Solana hits $95 by Friday",
    "platform": "polymarket_us",
    "payout": 100.0,
-   "url": "https://polymarket.us/event/xrp-hit-l-w-2026-12-04?marketSlug=cpcxrp-xrp-hit-l-w-2026-12-04-0p5",
+   "url": "https://polymarket.us/event/sol-hit-h-w-2026-12-11?marketSlug=cpcsol-sol-hit-h-w-2026-12-11-95",
    "category": "Crypto",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-2992896",
-     "title": "XRP dips to 50 cents this week",
-     "url": "https://polymarket.us/event/xrp-hit-l-w-2026-12-04?marketSlug=cpcxrp-xrp-hit-l-w-2026-12-04-0p5",
+     "ticker": "pmus-3227629",
+     "title": "Solana hits $95 by Friday",
+     "url": "https://polymarket.us/event/sol-hit-h-w-2026-12-11?marketSlug=cpcsol-sol-hit-h-w-2026-12-11-95",
      "payout": 100.0,
      "same": true,
      "sim": 1.0

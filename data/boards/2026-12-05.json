@@ -1,0 +1,596 @@
+{
+  "generated_at": "2026-12-05T16:54:57.661163+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 3,
+    "polymarket_us": 7,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "pmus-1048267",
+      "title": "Ryan Gosling gets a Best Actor nod",
+      "subtitle": "",
+      "payout": 2.04,
+      "tier": "green",
+      "quip": "two dollars and four cents, which is also his line count",
+      "yes_price": "0.4900",
+      "volume": 0,
+      "category": "Science and Technology",
+      "close_time": "2027-02-05T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/oscars-nom-bstact-2027-01-21?marketSlug=tac-oscars-nom-bstact-2027-01-21-ryagos",
+      "platform": "polymarket_us",
+      "score": 33.0,
+      "quip_alts": [
+        {
+          "quip": "he thanks his agent, his wife, and the guy who taught him piano",
+          "mode": 1,
+          "score": 6.5
+        },
+        {
+          "quip": "i have never once left a Gosling movie feeling okay about my own jawline",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "literally me, again",
+          "mode": 9,
+          "score": 8.5
+        },
+        {
+          "quip": "two dollars and four cents, which is also his line count",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "the Drive jacket comes out of the closet and nobody can dry clean a scorpion",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "sincerely, the man can stare at a wall and i'm fully invested",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "\"hey girl. i'd like to thank the Academy\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "Bradley Cooper refreshing his email at 5am for absolutely nothing",
+          "mode": 7,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXNEXTOUTCARBUR-26NOV28-MCAR",
+      "title": "Mark Carney is the first world leader out",
+      "subtitle": "Canada and UK Prime Ministers",
+      "yes_sub_title": "Mark Carney",
+      "no_sub_title": "Mark Carney",
+      "payout": 2.22,
+      "tier": "green",
+      "quip": "first guy voted off the island and the island is the G7",
+      "yes_price": "0.4500",
+      "volume": 0.0,
+      "category": "Politics",
+      "close_time": "2035-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXNEXTOUTCARBUR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 59.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "back at a Bloomberg terminal in Toronto by February, happier than he's been in years",
+          "mode": 1,
+          "score": 6
+        },
+        {
+          "quip": "i did not have Canada in my collapse bracket and that one is on me",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "sorry, says Canada",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "central bankers do politics like a punter running the two minute drill",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "Canada getting its one interesting news cycle of the decade",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "first guy voted off the island and the island is the G7",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "\"inflation targeting was easier,\" he says, packing one banker's box\"",
+          "mode": 4,
+          "score": 6
+        },
+        {
+          "quip": "$2.22 to watch a man resign in the politest language available to humans",
+          "mode": 5,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2110975",
+      "title": "AOC announces a presidential run by mid-2027",
+      "subtitle": "",
+      "payout": 2.33,
+      "tier": "green",
+      "quip": "this is the Avengers assemble shot for everyone who owns a tote bag",
+      "yes_price": "0.4300",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-07-15T03:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/uspres28-aleoca?marketSlug=cranc-uspres28-aleoca-2027-06-30",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "the announcement happens on Instagram live while she assembles an IKEA bookshelf",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "i'm already dreading what this does to my feed for eighteen straight months",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "Joe Manchin starts a podcast",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "like a star sophomore declaring for the draft in October",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "this is the Avengers assemble shot for everyone who owns a tote bag",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "\"i was a bartender,\" she says, to a crowd that has heard this\"",
+          "mode": 4,
+          "score": 6
+        },
+        {
+          "quip": "Chuck Schumer suddenly feeling a cold draft in his Brooklyn kitchen",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "i would watch that primary debate over any playoff game, no notes",
+          "mode": 3,
+          "score": 5.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1449416",
+      "title": "Wildwood lands a Best Production Design nod",
+      "subtitle": "",
+      "payout": 3.57,
+      "tier": "yellow",
+      "quip": "i could not tell you one thing about this movie but the chairs looked expensive",
+      "yes_price": "0.2800",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-05T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/oscars-nom-bstprod-2027-01-21?marketSlug=tac-oscars-nom-bstprod-2027-01-21-wildwo",
+      "platform": "polymarket_us",
+      "score": 43.0,
+      "quip_alts": [
+        {
+          "quip": "i could not tell you one thing about this movie but the chairs looked expensive",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "three guys in Burbank who built a forest out of foam get one good night",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "the set did numbers",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "production design is the offensive line of the Oscars",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "somewhere a Pinterest board has achieved full sentience",
+          "mode": 8,
+          "score": 6.5
+        },
+        {
+          "quip": "i will absolutely cry when the set decorator's mom stands up",
+          "mode": 3,
+          "score": 5.5
+        },
+        {
+          "quip": "$3.57 for a category they read at 8:40 while people are still sitting down",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "the sound mixers watching this with pure undisguised hatred",
+          "mode": 7,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2362465",
+      "title": "Pod Save America gets a Golden Globe nod",
+      "subtitle": "",
+      "payout": 4.76,
+      "tier": "yellow",
+      "quip": "like the Heisman going to a long snapper",
+      "yes_price": "0.2100",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2026-12-22T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/globes-nom-pod-2026-12-07?marketSlug=tac-globes-nom-pod-2026-12-07-podsav",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "i cannot believe podcasts have a red carpet now and i cannot look away",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "four guys in quarter zips walking past Timoth\u00e9e Chalamet like equals",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "the Globes have given up",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "like the Heisman going to a long snapper",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "Ricky Gervais rising from the sea specifically for this",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "\"this episode is brought to you by BetterHelp,\" he says, holding the statue\"",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "i have listened to zero minutes of this and i'm still somehow mad",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "$4.76, roughly what a mattress promo code saves you",
+          "mode": 5,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2110993",
+      "title": "Jared Polis announces a presidential run",
+      "subtitle": "",
+      "payout": 5.0,
+      "tier": "yellow",
+      "quip": "the Mountain West of presidential candidates",
+      "yes_price": "0.2000",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2028-01-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/uspres28-12-31-2027?marketSlug=cranc-uspres28-12-31-2027-jarpol",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "i had to google him and i live two states away from him",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "launches at a Denver brewery, polls at four percent, stays there until Christmas",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "Colorado's finest, after edibles",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "the Mountain West of presidential candidates",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "Polis is the Ocean's Eleven guy whose actual job is never explained",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "\"socially liberal, fiscally normal,\" he tells a barn with eleven people in it\"",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "Iowa diners bracing for another man who has never heard of them",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "a bald governor with a billion dollars is exactly my kind of chaos",
+          "mode": 3,
+          "score": 5.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3161959",
+      "title": "Elon is out as Tesla CEO by 2027",
+      "subtitle": "",
+      "payout": 11.11,
+      "tier": "orange",
+      "quip": "promoted to Mars",
+      "yes_price": "0.0900",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2028-01-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/elonmusk-tsla-ceo?marketSlug=apdc-elonmusk-tsla-ceo-2027-01-31",
+      "platform": "polymarket_us",
+      "score": 51.0,
+      "quip_alts": [
+        {
+          "quip": "stock jumps eleven percent and he posts about it forty times before lunch",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i would simply remain CEO of the car company, personally",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "promoted to Mars",
+          "mode": 9,
+          "score": 8.5
+        },
+        {
+          "quip": "like Jordan leaving the Bulls for baseball except the baseball is rockets",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "Optimus takes the chair and its first act is firing the parking lot",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "$11.11, a number he would absolutely tweet about at 3am",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "my FSD still can't find my own driveway so honestly, good",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "\"i'm stepping back to focus on the thing i was already focused on\"",
+          "mode": 4,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "MOON-27DEC31",
+      "title": "NASA lands a person on the Moon before 2028",
+      "subtitle": "Moon landing",
+      "yes_sub_title": "Before 2028",
+      "no_sub_title": "Before 2028",
+      "payout": 14.71,
+      "tier": "orange",
+      "quip": "like your 2003 Honda winning Le Mans",
+      "yes_price": "0.0680",
+      "volume": 235949.34,
+      "category": "Science and Technology",
+      "close_time": "2027-12-31T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 119.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "first words on the Moon get workshopped by a brand consultant named Tyler",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i was promised this at eight years old and i am still keeping score",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "the Moon again, sure",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "like your 2003 Honda winning Le Mans",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "Kubrick's estate quietly hiring a soundstage manager",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "$14.71, same price as the Space Camp gift shop keychain",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "Russia watching the stream on a laptop at twelve percent battery",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "boots on regolith and i am crying in a Costco parking lot, sincerely",
+          "mode": 3,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXAUCTIONRECORD-27-CLA-110747000",
+      "title": "A Monet sells for over $110 million this year",
+      "subtitle": "Monet",
+      "yes_sub_title": "Above $110,747,000",
+      "no_sub_title": "Above $110,747,000",
+      "payout": 33.33,
+      "tier": "red",
+      "quip": "$110 million for a pond while my landlord wants $2,400 for less light",
+      "yes_price": "0.0300",
+      "volume": 114922.92,
+      "category": "Entertainment",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXAUCTIONRECORD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 124.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "i have a water lilies poster from a college bookstore and it is holding up",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "a man in Geneva lifts a paddle and ruins three other men's evenings",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "haystacks keep eating",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "auction houses are the trade deadline for people who own boats",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "the Thomas Crown Affair guy is currently stretching in a hotel gym",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "$110 million for a pond while my landlord wants $2,400 for less light",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "somewhere a crypto guy learns blurry has been monetized since 1890",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "\"do i hear one eleven,\" says a man who has never once blinked\"",
+          "mode": 4,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3227629",
+      "title": "Solana hits $95 by Friday",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "$95 on Friday means every guy in Miami buys the identical Rolex",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Crypto",
+      "close_time": "2026-12-11T22:30:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/sol-hit-h-w-2026-12-11?marketSlug=cpcsol-sol-hit-h-w-2026-12-11-95",
+      "platform": "polymarket_us",
+      "score": 50.0,
+      "quip_alts": [
+        {
+          "quip": "Solana guys start tweeting the word few at each other again",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "i still have a Phantom wallet with four dollars and a lot of hope in it",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "the chain stays up, somehow",
+          "mode": 9,
+          "score": 8.5
+        },
+        {
+          "quip": "like a 16 seed cutting down nets on a Friday afternoon",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "this is the part where Belfort bangs his chest and the office chants",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "$95 on Friday means every guy in Miami buys the identical Rolex",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "i lost enough in 2021 to know exactly how this ends",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "if this lands i am getting the logo tattooed somewhere forgiving",
+          "mode": 3,
+          "score": 7.5
+        }
+      ]
+    }
+  ]
+}
