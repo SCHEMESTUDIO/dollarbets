@@ -25,10 +25,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-06T07:58:31.873793+00:00",
+          "tweet_id": "2129485625288175914",
+          "reply_tweet_id": "2129485626890469382"
         },
         "telegram_channel": {
           "posted": false,
@@ -39,6 +39,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "40175117",
+        "page": "https://www.pexels.com/photo/abstract-reflection-of-bare-trees-in-rain-puddle-40175117/",
+        "photographer": "Alina Echo",
+        "license": "Pexels License",
+        "phrases": [
+          "empty campaign stage microphone night",
+          "capitol dome dusk rain"
+        ],
+        "tokens": {
+          "input_tokens": 4097,
+          "output_tokens": 34
         }
       }
     },
