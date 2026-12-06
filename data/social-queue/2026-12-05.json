@@ -135,10 +135,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-06T23:31:58.994747+00:00",
+          "tweet_id": "2129720536288883098",
+          "reply_tweet_id": "2129720537652068710"
         },
         "telegram_channel": {
           "posted": false,
@@ -149,6 +149,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "30622410",
+        "page": "https://www.pexels.com/photo/aerial-view-of-boats-on-river-in-kon-tum-vietnam-30622410/",
+        "photographer": "Duy Nguyen",
+        "license": "Pexels License",
+        "phrases": [
+          "empty summit conference room dusk",
+          "shoreline dock fog morning"
+        ],
+        "tokens": {
+          "input_tokens": 4315,
+          "output_tokens": 33
         }
       }
     }
