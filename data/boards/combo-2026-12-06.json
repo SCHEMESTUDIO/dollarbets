@@ -1,0 +1,437 @@
+{
+  "generated_at": "2026-12-06T03:04:13.639925+00:00",
+  "board_type": "combo-meal",
+  "board_name": "the combo meal",
+  "market_count": 10,
+  "source": "odds_api",
+  "tier_mix": {
+    "green": 10
+  },
+  "sport_mix": {
+    "Multi": 8,
+    "NHL": 1,
+    "MLS": 1
+  },
+  "board": [
+    {
+      "ticker": "PARLAY-C535533F",
+      "title": "Buffalo Sabres wins + Under 3.5",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "another day at the office",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20134127-1581985800-2360369561&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Buffalo Sabres @ Seattle Kraken + FC Cincinnati @ Charlotte FC",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Buffalo Sabres @ Seattle Kraken",
+          "pick": "Buffalo Sabres wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20134127-1581985800-2360369561&type=Single",
+          "commence_time": "2026-12-07T01:10:00Z"
+        },
+        {
+          "matchup": "FC Cincinnati @ Charlotte FC",
+          "pick": "Under 3.5",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "soccer_usa_mls",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=2:7923255-208639130-813661594&type=Single",
+          "commence_time": "2026-12-06T17:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-06T17:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-68432BAF",
+      "title": "Utah Jazz wins + Buffalo Sabres wins",
+      "payout": 2.67,
+      "tier": "green",
+      "quip": "water is wet",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:51991-4856577-8141696&type=Single",
+      "sport": "basketball_nba",
+      "sport_display": "Multi",
+      "matchup": "Milwaukee Bucks @ Utah Jazz + Buffalo Sabres @ Seattle Kraken",
+      "market_type": "2-leg parlay",
+      "american_odds": 167,
+      "implied_probability": 0.374,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Milwaukee Bucks @ Utah Jazz",
+          "pick": "Utah Jazz wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:51991-4856577-8141696&type=Single",
+          "commence_time": "2026-12-06T22:10:00Z"
+        },
+        {
+          "matchup": "Buffalo Sabres @ Seattle Kraken",
+          "pick": "Buffalo Sabres wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20134127-1581985800-2360369561&type=Single",
+          "commence_time": "2026-12-07T01:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-06T22:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-E9206395",
+      "title": "Utah Jazz wins + Under 3.5",
+      "payout": 2.67,
+      "tier": "green",
+      "quip": "the sun also rises",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:51991-4856577-8141696&type=Single",
+      "sport": "basketball_nba",
+      "sport_display": "Multi",
+      "matchup": "Milwaukee Bucks @ Utah Jazz + FC Cincinnati @ Charlotte FC",
+      "market_type": "2-leg parlay",
+      "american_odds": 167,
+      "implied_probability": 0.374,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Milwaukee Bucks @ Utah Jazz",
+          "pick": "Utah Jazz wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:51991-4856577-8141696&type=Single",
+          "commence_time": "2026-12-06T22:10:00Z"
+        },
+        {
+          "matchup": "FC Cincinnati @ Charlotte FC",
+          "pick": "Under 3.5",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "soccer_usa_mls",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=2:7923255-208639130-813661594&type=Single",
+          "commence_time": "2026-12-06T17:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-06T17:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-31E690B3",
+      "title": "Jacksonville St Gamecocks wins + Buffalo Sabres wins",
+      "payout": 2.67,
+      "tier": "green",
+      "quip": "autopilot engaged",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20167482-1584781195-2367879453&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Louisiana Tech Bulldogs @ Jacksonville St Gamecocks + Buffalo Sabres @ Seattle Kraken",
+      "market_type": "2-leg parlay",
+      "american_odds": 167,
+      "implied_probability": 0.374,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Louisiana Tech Bulldogs @ Jacksonville St Gamecocks",
+          "pick": "Jacksonville St Gamecocks wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20167482-1584781195-2367879453&type=Single",
+          "commence_time": "2026-12-06T21:00:00Z"
+        },
+        {
+          "matchup": "Buffalo Sabres @ Seattle Kraken",
+          "pick": "Buffalo Sabres wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20134127-1581985800-2360369561&type=Single",
+          "commence_time": "2026-12-07T01:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-06T21:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-58FB7365",
+      "title": "Jacksonville St Gamecocks wins + Under 3.5",
+      "payout": 2.67,
+      "tier": "green",
+      "quip": "clock in, cash out",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20167482-1584781195-2367879453&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Louisiana Tech Bulldogs @ Jacksonville St Gamecocks + FC Cincinnati @ Charlotte FC",
+      "market_type": "2-leg parlay",
+      "american_odds": 167,
+      "implied_probability": 0.374,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Louisiana Tech Bulldogs @ Jacksonville St Gamecocks",
+          "pick": "Jacksonville St Gamecocks wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20167482-1584781195-2367879453&type=Single",
+          "commence_time": "2026-12-06T21:00:00Z"
+        },
+        {
+          "matchup": "FC Cincinnati @ Charlotte FC",
+          "pick": "Under 3.5",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "soccer_usa_mls",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=2:7923255-208639130-813661594&type=Single",
+          "commence_time": "2026-12-06T17:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-06T17:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-3087442D",
+      "title": "Minnesota Wild wins + Buffalo Sabres wins",
+      "payout": 2.67,
+      "tier": "green",
+      "quip": "business as usual",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20133877-1581970266-2360320776&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "NHL",
+      "matchup": "Philadelphia Flyers @ Minnesota Wild + Buffalo Sabres @ Seattle Kraken",
+      "market_type": "2-leg parlay",
+      "american_odds": 167,
+      "implied_probability": 0.374,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Philadelphia Flyers @ Minnesota Wild",
+          "pick": "Minnesota Wild wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20133877-1581970266-2360320776&type=Single",
+          "commence_time": "2026-12-06T01:08:51Z"
+        },
+        {
+          "matchup": "Buffalo Sabres @ Seattle Kraken",
+          "pick": "Buffalo Sabres wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20134127-1581985800-2360369561&type=Single",
+          "commence_time": "2026-12-07T01:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-06T01:08:51Z"
+    },
+    {
+      "ticker": "PARLAY-C4FA2186",
+      "title": "Minnesota Wild wins + Under 3.5",
+      "payout": 2.67,
+      "tier": "green",
+      "quip": "like taking candy from a vending machine",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20133877-1581970266-2360320776&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Philadelphia Flyers @ Minnesota Wild + FC Cincinnati @ Charlotte FC",
+      "market_type": "2-leg parlay",
+      "american_odds": 167,
+      "implied_probability": 0.374,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Philadelphia Flyers @ Minnesota Wild",
+          "pick": "Minnesota Wild wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20133877-1581970266-2360320776&type=Single",
+          "commence_time": "2026-12-06T01:08:51Z"
+        },
+        {
+          "matchup": "FC Cincinnati @ Charlotte FC",
+          "pick": "Under 3.5",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "soccer_usa_mls",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=2:7923255-208639130-813661594&type=Single",
+          "commence_time": "2026-12-06T17:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-06T01:08:51Z"
+    },
+    {
+      "ticker": "PARLAY-AE6AA9A1",
+      "title": "Over 2.5 + Buffalo Sabres wins",
+      "payout": 2.67,
+      "tier": "green",
+      "quip": "bread and butter",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=2:7923853-208696891-814083347&type=Single",
+      "sport": "soccer_usa_mls",
+      "sport_display": "Multi",
+      "matchup": "St. Louis City SC @ FC Dallas + Buffalo Sabres @ Seattle Kraken",
+      "market_type": "2-leg parlay",
+      "american_odds": 167,
+      "implied_probability": 0.374,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "St. Louis City SC @ FC Dallas",
+          "pick": "Over 2.5",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "soccer_usa_mls",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=2:7923853-208696891-814083347&type=Single",
+          "commence_time": "2026-12-06T20:30:00Z"
+        },
+        {
+          "matchup": "Buffalo Sabres @ Seattle Kraken",
+          "pick": "Buffalo Sabres wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20134127-1581985800-2360369561&type=Single",
+          "commence_time": "2026-12-07T01:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-06T20:30:00Z"
+    },
+    {
+      "ticker": "PARLAY-AF85E4D9",
+      "title": "Over 2.5 + Under 3.5",
+      "payout": 2.67,
+      "tier": "green",
+      "quip": "tuesday energy",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=2:7923853-208696891-814083347&type=Single",
+      "sport": "soccer_usa_mls",
+      "sport_display": "MLS",
+      "matchup": "St. Louis City SC @ FC Dallas + FC Cincinnati @ Charlotte FC",
+      "market_type": "2-leg parlay",
+      "american_odds": 167,
+      "implied_probability": 0.374,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "St. Louis City SC @ FC Dallas",
+          "pick": "Over 2.5",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "soccer_usa_mls",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=2:7923853-208696891-814083347&type=Single",
+          "commence_time": "2026-12-06T20:30:00Z"
+        },
+        {
+          "matchup": "FC Cincinnati @ Charlotte FC",
+          "pick": "Under 3.5",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "soccer_usa_mls",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=2:7923255-208639130-813661594&type=Single",
+          "commence_time": "2026-12-06T17:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-06T17:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-00CC2045",
+      "title": "Howard Bison wins + St Louis Blues wins",
+      "payout": 2.71,
+      "tier": "green",
+      "quip": "steady hands",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "draftkings",
+      "platform_display": "DraftKings",
+      "url": "https://sportsbook.draftkings.com/?outcomes=0ML87566248_1",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Hampton Pirates @ Howard Bison + Nashville Predators @ St Louis Blues",
+      "market_type": "2-leg parlay",
+      "american_odds": 171,
+      "implied_probability": 0.368,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Hampton Pirates @ Howard Bison",
+          "pick": "Howard Bison wins",
+          "odds": -154,
+          "implied_prob": "61%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sportsbook.draftkings.com/?outcomes=0ML87566248_1",
+          "commence_time": "2026-12-06T01:34:56Z"
+        },
+        {
+          "matchup": "Nashville Predators @ St Louis Blues",
+          "pick": "St Louis Blues wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sportsbook.draftkings.com/?outcomes=0ML87558301_1",
+          "commence_time": "2026-12-06T22:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-06T01:34:56Z"
+    }
+  ]
+}

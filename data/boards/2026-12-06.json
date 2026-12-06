@@ -1,0 +1,598 @@
+{
+  "generated_at": "2026-12-06T03:03:21.768006+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 5,
+    "polymarket_us": 5,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "KXLALIGA1H-26DEC06GETVCF-TIE",
+      "title": "The first half ends in a tie",
+      "subtitle": "GET vs VCF (Dec 6)",
+      "yes_sub_title": "Tie 1st Half",
+      "no_sub_title": "Tie 1st Half",
+      "payout": 2.0,
+      "tier": "green",
+      "quip": "the Seinfeld of halves",
+      "yes_price": "0.5000",
+      "volume": 686.54,
+      "category": "Sports",
+      "close_time": "2026-12-08T17:30:00Z",
+      "url": "https://kalshi.com/markets/KXLALIGA1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 89.0,
+      "_specificity": 5,
+      "quip_alts": [
+        {
+          "quip": "nothing happened, beautifully",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "i went to get a beer and missed absolutely nothing",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "$2 for 45 minutes of two guys passing it backwards",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "halftime analyst staring into the camera like a hostage",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "a scoreless first quarter in a bowl game nobody chose to attend",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "a level first half is chess and i am a genius for enjoying it",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "the Seinfeld of halves",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "both teams agreeing to waste your Saturday, equally",
+          "mode": 7,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2857636",
+      "title": "Jensen Huang is still worth over $110 billion",
+      "subtitle": "",
+      "payout": 2.04,
+      "tier": "green",
+      "quip": "leather jacket money",
+      "yes_price": "0.4900",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-15T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/jenhua-2026-12-31-above?marketSlug=pnwpc-jenhua-2026-12-31-above-110b",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "leather jacket money",
+          "mode": 9,
+          "score": 8.5
+        },
+        {
+          "quip": "i bought one share as a joke and now he funds my retirement",
+          "mode": 2,
+          "score": 6.5
+        },
+        {
+          "quip": "he buys another jacket and the jacket appreciates faster than my 401k",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "$110 billion and the man still signs chests at a conference",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "\"the more you buy, the more you save,\" he tells a full stadium",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "being Jensen is being Jordan in 1996 except the sneakers are toasters",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "a guy got this rich selling video game cards. respect",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "AMD engineers reading this on their lunch break, saying nothing",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXSNOWXMASCHI-25DEC26-0",
+      "title": "It snows in Chicago on Christmas",
+      "subtitle": "On Dec 25, 2026",
+      "yes_sub_title": "Above 0 inches",
+      "no_sub_title": "Above 0 inches",
+      "payout": 2.56,
+      "tier": "green",
+      "quip": "a white Christmas on Lake Michigan is like a sold out Bears game. happens regardless",
+      "yes_price": "0.3900",
+      "volume": 306.48,
+      "category": "Climate and Weather",
+      "close_time": "2026-12-26T05:59:00Z",
+      "url": "https://kalshi.com/markets/KXSNOWXMASCHI?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 61.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "obviously, it's Chicago",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "i spent a December there once and i'd rather not get into it",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "lake effect wakes up on the 24th like it keeps a calendar",
+          "mode": 1,
+          "score": 6.5
+        },
+        {
+          "quip": "Home Alone was a documentary about weather",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "a white Christmas on Lake Michigan is like a sold out Bears game. happens regardless",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "snow on Christmas is the one undefeated aesthetic and i will hear nothing",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "$2.56 and a face you can no longer feel",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "meanwhile Florida celebrates in cargo shorts, as God intended",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2407786",
+      "title": "Connor Closs finishes third on The Voice",
+      "subtitle": "",
+      "payout": 5.88,
+      "tier": "yellow",
+      "quip": "$5.88 is roughly what Connor clears per month in streaming royalties",
+      "yes_price": "0.1700",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2026-12-29T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/voice-s30-3-2026-12-14?marketSlug=rtc-voice-s30-3-2026-12-14-conclo",
+      "platform": "polymarket_us",
+      "score": 40.0,
+      "quip_alts": [
+        {
+          "quip": "bronze medal, wedding band circuit",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "i have never watched this show and i am now Connor's biggest guy",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the hometown bar livestream has eleven viewers and all of them are crying",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "\"i wanna thank my coach, my mom, and Jesus,\" in that exact order",
+          "mode": 4,
+          "score": 6.5
+        },
+        {
+          "quip": "third on The Voice is the Mountain West of fame",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "$5.88 is roughly what Connor clears per month in streaming royalties",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "third best voice in an entire country is honestly an insane r\u00e9sum\u00e9 line",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "nobody has ever remembered a Voice winner, let alone a Connor",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXPITSNOWM-26DEC-12",
+      "title": "Pittsburgh gets a foot of snow next December",
+      "subtitle": "In Dec 2026",
+      "yes_sub_title": "Above 12 inches",
+      "no_sub_title": "Above 12 inches",
+      "payout": 6.25,
+      "tier": "yellow",
+      "quip": "Steelers playing through it anyway, running it up the middle for two yards",
+      "yes_price": "0.1600",
+      "volume": 3595.13,
+      "category": "Climate and Weather",
+      "close_time": "2027-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXPITSNOWM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 84.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "a whole foot of yinz",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "i took the Fort Pitt tunnel in flurries once and i still flinch",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "lawn chair goes in the shoveled spot and gets defended with a bat",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "twelve inches, and the parking chair comes out around inch three",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "snow in Pittsburgh is rain in Seattle. nobody files a report",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "a foot before New Year's is elite weather performance, no notes",
+          "mode": 3,
+          "score": 4
+        },
+        {
+          "quip": "Steelers playing through it anyway, running it up the middle for two yards",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "\"yinz got salt?\" he asks, holding the shovel like a weapon",
+          "mode": 4,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2885763",
+      "title": "200-plus ships cross Bab el-Mandeb this week",
+      "subtitle": "",
+      "payout": 6.67,
+      "tier": "yellow",
+      "quip": "shipping lanes are the offensive line of the global economy",
+      "yes_price": "0.1500",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2026-12-22T14:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/bab-el-mandeb-week-2026-12-06?marketSlug=stsc-bab-el-mandeb-week-2026-12-06-ge200",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "boats are back, baby",
+          "mode": 9,
+          "score": 3.5
+        },
+        {
+          "quip": "i only learned this strait existed because my couch took nine weeks",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "Maersk guys high fiving over a spreadsheet at four in the morning",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "200 ships and 199 of them carry stuff i ordered and forgot",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "shipping lanes are the offensive line of the global economy",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "the Ever Given story except nothing goes sideways",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "i LOVE when the water has traffic",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "the Houthis apparently taking a long weekend",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "STARSHIPMARS-29DEC31",
+      "title": "Starship puts humans on Mars before 2030",
+      "subtitle": "Before 2030",
+      "yes_sub_title": "Before 2030",
+      "no_sub_title": "Not Before 2030",
+      "payout": 7.14,
+      "tier": "orange",
+      "quip": "2030 in Elon years lands somewhere around 2061",
+      "yes_price": "0.1400",
+      "volume": 55954.52,
+      "category": "Companies",
+      "close_time": "2030-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXSTARSHIPMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 124.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "pack snacks, it's far",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "i'll be 38, still no dining table, and somebody's on Mars",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "first words from the surface are a repost of someone else's joke",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "2030 in Elon years lands somewhere around 2061",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "Interstellar, except the dust was always just Texas",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "this is the Jets announcing a championship window in April",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "humans walking on another planet this decade would be so unbelievably sick",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "\"a full city by 2050,\" he says, standing in a field of rebar",
+          "mode": 4,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1446184",
+      "title": "Antonio Banderas gets a Best Supporting Actor nomination",
+      "subtitle": "",
+      "payout": 8.33,
+      "tier": "orange",
+      "quip": "sorry to whichever Skarsg\u00e5rd just got bumped off the list",
+      "yes_price": "0.1200",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-05T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/oscars-nom-bstsupact-2027-01-21?marketSlug=tac-oscars-nom-bstsupact-2027-01-21-antban",
+      "platform": "polymarket_us",
+      "score": 48.0,
+      "quip_alts": [
+        {
+          "quip": "Puss in Boots, nominated",
+          "mode": 9,
+          "score": 8.5
+        },
+        {
+          "quip": "i cannot say his name out loud without immediately doing the accent",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "Zorro clip rolls, the Dolby crowd loses it, he does a small bow",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "Shrek 2 was the audition tape and the Academy finally watched it",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "the veteran minimum signing who quietly wins you the ring",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "this man has been great for thirty straight years and nobody says it",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "sorry to whichever Skarsg\u00e5rd just got bumped off the list",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "\"I have been here before,\" he says, in the voice, and we all melt",
+          "mode": 4,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "KXUSAIRANAGREEMENT-27-27FEB",
+      "title": "The US signs a new Iran nuclear deal",
+      "subtitle": "Before Jan 20, 2029",
+      "yes_sub_title": "Before Feb 1, 2027",
+      "no_sub_title": "Before Feb 1, 2027",
+      "payout": 20.0,
+      "tier": "red",
+      "quip": "the Fast and Furious franchise of foreign policy, somehow on part nine",
+      "yes_price": "0.0500",
+      "volume": 113776.64,
+      "category": "Politics",
+      "close_time": "2027-02-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXUSAIRANAGREEMENT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 120.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "the pen sits warmed up",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "i keep expired peace deals in the drawer with the takeout menus",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "Witkoff books the flight, airline loses the bag, talks collapse by Tuesday",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "$20 for an agreement that survives until roughly 3am eastern",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "like a band announcing a reunion tour every eighteen months forever",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "the Fast and Furious franchise of foreign policy, somehow on part nine",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "\"people said it couldn't be done. the best one, everybody's saying it\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "honestly i would take one piece of good news from that map",
+          "mode": 3,
+          "score": 5.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3222970",
+      "title": "Trump's approval falls below 37.3 this week",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "\"the only poll that counts is in people's hearts, and that one's 92\"",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2026-12-25T22:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/trmpapprv-wk-2026-12-11?marketSlug=parc-trmpapprv-wk-2026-12-11-lt37pt3",
+      "platform": "polymarket_us",
+      "score": 48.0,
+      "quip_alts": [
+        {
+          "quip": "thirty seven point three",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "i refresh these numbers like a man checking an ex's story",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "$100 riding on one tenth of one point. gorgeous",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "3am post blaming the pollsters, the weather, and somehow Mitt Romney",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "that's Mendoza line territory and they still bat him cleanup",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "somewhere a reporter is already driving to a diner in Ohio",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "i respect a threshold with a decimal. shows real commitment to precision",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "\"the only poll that counts is in people's hearts, and that one's 92\"",
+          "mode": 4,
+          "score": 8.5
+        }
+      ]
+    }
+  ]
+}

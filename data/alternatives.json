@@ -1,189 +1,181 @@
 {
- "generated_at": "2026-12-05T16:54:57.660511+00:00",
+ "generated_at": "2026-12-06T03:03:21.767490+00:00",
  "markets": {
-  "pmus-1048267": {
-   "title": "Ryan Gosling gets a Best Actor nod",
+  "KXLALIGA1H-26DEC06GETVCF-TIE": {
+   "title": "The first half ends in a tie",
+   "platform": "kalshi",
+   "payout": 2.0,
+   "url": "https://kalshi.com/markets/KXLALIGA1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Sports",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXLALIGA1H-26DEC06GETVCF-TIE",
+     "title": "The first half ends in a tie",
+     "url": "https://kalshi.com/markets/KXLALIGA1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 2.0,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-2857636": {
+   "title": "Jensen Huang is still worth over $110 billion",
    "platform": "polymarket_us",
    "payout": 2.04,
-   "url": "https://polymarket.us/event/oscars-nom-bstact-2027-01-21?marketSlug=tac-oscars-nom-bstact-2027-01-21-ryagos",
-   "category": "Science and Technology",
+   "url": "https://polymarket.us/event/jenhua-2026-12-31-above?marketSlug=pnwpc-jenhua-2026-12-31-above-110b",
+   "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1048267",
-     "title": "Ryan Gosling gets a Best Actor nod",
-     "url": "https://polymarket.us/event/oscars-nom-bstact-2027-01-21?marketSlug=tac-oscars-nom-bstact-2027-01-21-ryagos",
+     "ticker": "pmus-2857636",
+     "title": "Jensen Huang is still worth over $110 billion",
+     "url": "https://polymarket.us/event/jenhua-2026-12-31-above?marketSlug=pnwpc-jenhua-2026-12-31-above-110b",
      "payout": 2.04,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXNEXTOUTCARBUR-26NOV28-MCAR": {
-   "title": "Mark Carney is the first world leader out",
+  "KXSNOWXMASCHI-25DEC26-0": {
+   "title": "It snows in Chicago on Christmas",
    "platform": "kalshi",
-   "payout": 2.22,
-   "url": "https://kalshi.com/markets/KXNEXTOUTCARBUR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "payout": 2.56,
+   "url": "https://kalshi.com/markets/KXSNOWXMASCHI?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Climate and Weather",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXSNOWXMASCHI-25DEC26-0",
+     "title": "It snows in Chicago on Christmas",
+     "url": "https://kalshi.com/markets/KXSNOWXMASCHI?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 2.56,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-2407786": {
+   "title": "Connor Closs finishes third on The Voice",
+   "platform": "polymarket_us",
+   "payout": 5.88,
+   "url": "https://polymarket.us/event/voice-s30-3-2026-12-14?marketSlug=rtc-voice-s30-3-2026-12-14-conclo",
+   "category": "Entertainment",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-2407786",
+     "title": "Connor Closs finishes third on The Voice",
+     "url": "https://polymarket.us/event/voice-s30-3-2026-12-14?marketSlug=rtc-voice-s30-3-2026-12-14-conclo",
+     "payout": 5.88,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXPITSNOWM-26DEC-12": {
+   "title": "Pittsburgh gets a foot of snow next December",
+   "platform": "kalshi",
+   "payout": 6.25,
+   "url": "https://kalshi.com/markets/KXPITSNOWM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Climate and Weather",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXPITSNOWM-26DEC-12",
+     "title": "Pittsburgh gets a foot of snow next December",
+     "url": "https://kalshi.com/markets/KXPITSNOWM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 6.25,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-2885763": {
+   "title": "200-plus ships cross Bab el-Mandeb this week",
+   "platform": "polymarket_us",
+   "payout": 6.67,
+   "url": "https://polymarket.us/event/bab-el-mandeb-week-2026-12-06?marketSlug=stsc-bab-el-mandeb-week-2026-12-06-ge200",
+   "category": "World",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-2885763",
+     "title": "200-plus ships cross Bab el-Mandeb this week",
+     "url": "https://polymarket.us/event/bab-el-mandeb-week-2026-12-06?marketSlug=stsc-bab-el-mandeb-week-2026-12-06-ge200",
+     "payout": 6.67,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "STARSHIPMARS-29DEC31": {
+   "title": "Starship puts humans on Mars before 2030",
+   "platform": "kalshi",
+   "payout": 7.14,
+   "url": "https://kalshi.com/markets/KXSTARSHIPMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Companies",
+   "alts": {
+    "kalshi": {
+     "ticker": "STARSHIPMARS-29DEC31",
+     "title": "Starship puts humans on Mars before 2030",
+     "url": "https://kalshi.com/markets/KXSTARSHIPMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 7.14,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-1446184": {
+   "title": "Antonio Banderas gets a Best Supporting Actor nomination",
+   "platform": "polymarket_us",
+   "payout": 8.33,
+   "url": "https://polymarket.us/event/oscars-nom-bstsupact-2027-01-21?marketSlug=tac-oscars-nom-bstsupact-2027-01-21-antban",
+   "category": "Entertainment",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-1446184",
+     "title": "Antonio Banderas gets a Best Supporting Actor nomination",
+     "url": "https://polymarket.us/event/oscars-nom-bstsupact-2027-01-21?marketSlug=tac-oscars-nom-bstsupact-2027-01-21-antban",
+     "payout": 8.33,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXUSAIRANAGREEMENT-27-27FEB": {
+   "title": "The US signs a new Iran nuclear deal",
+   "platform": "kalshi",
+   "payout": 20.0,
+   "url": "https://kalshi.com/markets/KXUSAIRANAGREEMENT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Politics",
    "alts": {
     "kalshi": {
-     "ticker": "KXNEXTOUTCARBUR-26NOV28-MCAR",
-     "title": "Mark Carney is the first world leader out",
-     "url": "https://kalshi.com/markets/KXNEXTOUTCARBUR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 2.22,
+     "ticker": "KXUSAIRANAGREEMENT-27-27FEB",
+     "title": "The US signs a new Iran nuclear deal",
+     "url": "https://kalshi.com/markets/KXUSAIRANAGREEMENT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 20.0,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-2110975": {
-   "title": "AOC announces a presidential run by mid-2027",
-   "platform": "polymarket_us",
-   "payout": 2.33,
-   "url": "https://polymarket.us/event/uspres28-aleoca?marketSlug=cranc-uspres28-aleoca-2027-06-30",
-   "category": "World",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2110975",
-     "title": "AOC announces a presidential run by mid-2027",
-     "url": "https://polymarket.us/event/uspres28-aleoca?marketSlug=cranc-uspres28-aleoca-2027-06-30",
-     "payout": 2.33,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-1449416": {
-   "title": "Wildwood lands a Best Production Design nod",
-   "platform": "polymarket_us",
-   "payout": 3.57,
-   "url": "https://polymarket.us/event/oscars-nom-bstprod-2027-01-21?marketSlug=tac-oscars-nom-bstprod-2027-01-21-wildwo",
-   "category": "Entertainment",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-1449416",
-     "title": "Wildwood lands a Best Production Design nod",
-     "url": "https://polymarket.us/event/oscars-nom-bstprod-2027-01-21?marketSlug=tac-oscars-nom-bstprod-2027-01-21-wildwo",
-     "payout": 3.57,
-     "same": true,
-     "sim": 1.0
-    },
-    "polymarket": {
-     "ticker": "0x103c6ac0e286d97909afe6b7620b0c09e291980241db4f0e6a5da3265a97e031",
-     "title": "Will \"Wildwood\" be nominated for Best Production Design at the 99th Academy Awards?",
-     "url": "https://polymarket.com/event/oscars-2027-best-production-design-nominations-20261013180153422",
-     "payout": 5.92,
-     "same": false,
-     "sim": 0.44
-    }
-   }
-  },
-  "pmus-2362465": {
-   "title": "Pod Save America gets a Golden Globe nod",
-   "platform": "polymarket_us",
-   "payout": 4.76,
-   "url": "https://polymarket.us/event/globes-nom-pod-2026-12-07?marketSlug=tac-globes-nom-pod-2026-12-07-podsav",
-   "category": "Other",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2362465",
-     "title": "Pod Save America gets a Golden Globe nod",
-     "url": "https://polymarket.us/event/globes-nom-pod-2026-12-07?marketSlug=tac-globes-nom-pod-2026-12-07-podsav",
-     "payout": 4.76,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-2110993": {
-   "title": "Jared Polis announces a presidential run",
-   "platform": "polymarket_us",
-   "payout": 5.0,
-   "url": "https://polymarket.us/event/uspres28-12-31-2027?marketSlug=cranc-uspres28-12-31-2027-jarpol",
-   "category": "World",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2110993",
-     "title": "Jared Polis announces a presidential run",
-     "url": "https://polymarket.us/event/uspres28-12-31-2027?marketSlug=cranc-uspres28-12-31-2027-jarpol",
-     "payout": 5.0,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3161959": {
-   "title": "Elon is out as Tesla CEO by 2027",
-   "platform": "polymarket_us",
-   "payout": 11.11,
-   "url": "https://polymarket.us/event/elonmusk-tsla-ceo?marketSlug=apdc-elonmusk-tsla-ceo-2027-01-31",
-   "category": "Other",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3161959",
-     "title": "Elon is out as Tesla CEO by 2027",
-     "url": "https://polymarket.us/event/elonmusk-tsla-ceo?marketSlug=apdc-elonmusk-tsla-ceo-2027-01-31",
-     "payout": 11.11,
-     "same": true,
-     "sim": 1.0
-    },
-    "kalshi": {
-     "ticker": "TESLACEOCHANGE-26",
-     "title": "Elon Musk out as Tesla CEO before 2027?",
-     "url": "https://kalshi.com/markets/KXTESLACEOCHANGE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 33.33,
-     "same": false,
-     "sim": 0.71
-    }
-   }
-  },
-  "MOON-27DEC31": {
-   "title": "NASA lands a person on the Moon before 2028",
-   "platform": "kalshi",
-   "payout": 14.71,
-   "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Science and Technology",
-   "alts": {
-    "kalshi": {
-     "ticker": "MOON-27DEC31",
-     "title": "NASA lands a person on the Moon before 2028",
-     "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 14.71,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXAUCTIONRECORD-27-CLA-110747000": {
-   "title": "A Monet sells for over $110 million this year",
-   "platform": "kalshi",
-   "payout": 33.33,
-   "url": "https://kalshi.com/markets/KXAUCTIONRECORD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Entertainment",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXAUCTIONRECORD-27-CLA-110747000",
-     "title": "A Monet sells for over $110 million this year",
-     "url": "https://kalshi.com/markets/KXAUCTIONRECORD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 33.33,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3227629": {
-   "title": "Solana hits $95 by Friday",
+  "pmus-3222970": {
+   "title": "Trump's approval falls below 37.3 this week",
    "platform": "polymarket_us",
    "payout": 100.0,
-   "url": "https://polymarket.us/event/sol-hit-h-w-2026-12-11?marketSlug=cpcsol-sol-hit-h-w-2026-12-11-95",
-   "category": "Crypto",
+   "url": "https://polymarket.us/event/trmpapprv-wk-2026-12-11?marketSlug=parc-trmpapprv-wk-2026-12-11-lt37pt3",
+   "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3227629",
-     "title": "Solana hits $95 by Friday",
-     "url": "https://polymarket.us/event/sol-hit-h-w-2026-12-11?marketSlug=cpcsol-sol-hit-h-w-2026-12-11-95",
+     "ticker": "pmus-3222970",
+     "title": "Trump's approval falls below 37.3 this week",
+     "url": "https://polymarket.us/event/trmpapprv-wk-2026-12-11?marketSlug=parc-trmpapprv-wk-2026-12-11-lt37pt3",
      "payout": 100.0,
      "same": true,
      "sim": 1.0
+    },
+    "kalshi": {
+     "ticker": "KXAPRPOTUS-26DEC11-37.3",
+     "title": "Trump's approval rating on Dec 11, 2026?",
+     "url": "https://kalshi.com/markets/KXAPRPOTUS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 20.0,
+     "same": false,
+     "sim": 0.4
     }
    }
   }
