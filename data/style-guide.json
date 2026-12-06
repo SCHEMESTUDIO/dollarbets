@@ -8,7 +8,7 @@
         "all categories",
         "all tiers"
       ],
-      "evidence_count": 14
+      "evidence_count": 16
     },
     {
       "id": "specific-cultural-artifact-over-generic-metaphor",
@@ -20,7 +20,7 @@
         "Entertainment",
         "Climate and Weather"
       ],
-      "evidence_count": 18
+      "evidence_count": 20
     },
     {
       "id": "trim-for-rhythm",
@@ -31,7 +31,7 @@
         "Sports",
         "all tiers"
       ],
-      "evidence_count": 16
+      "evidence_count": 18
     },
     {
       "id": "commit-to-a-hot-take",
@@ -43,7 +43,7 @@
         "World",
         "yellow/orange tier"
       ],
-      "evidence_count": 9
+      "evidence_count": 10
     },
     {
       "id": "understate-the-obvious",
@@ -54,7 +54,7 @@
         "Sports",
         "green tier"
       ],
-      "evidence_count": 8
+      "evidence_count": 9
     },
     {
       "id": "concrete-prediction-over-meta-commentary",
@@ -76,7 +76,7 @@
         "Other",
         "red/orange tier"
       ],
-      "evidence_count": 7
+      "evidence_count": 8
     },
     {
       "id": "song-lyric-as-structural-rewrite",
@@ -87,7 +87,7 @@
         "Science and Technology",
         "purple/orange tier"
       ],
-      "evidence_count": 10
+      "evidence_count": 11
     },
     {
       "id": "second-person-implication",
@@ -98,7 +98,7 @@
         "Science and Technology",
         "green/yellow tier"
       ],
-      "evidence_count": 8
+      "evidence_count": 9
     },
     {
       "id": "sports-analogy-for-non-sports-bets",
@@ -109,37 +109,49 @@
         "World",
         "Politics"
       ],
-      "evidence_count": 6
+      "evidence_count": 8
+    },
+    {
+      "id": "absurd-escalation",
+      "principle": "Push a plausible premise one ridiculous step further into chaos rather than stating it flatly",
+      "technique": "Chain the bet's premise into an exaggerated hypothetical consequence ('in other news...', 'what if X but Y')",
+      "examples_for": [
+        "World",
+        "Crypto",
+        "Other",
+        "purple/red tier"
+      ],
+      "evidence_count": 7
     }
   ],
   "avoid": [
     {
-      "id": "generic-filler-metaphor",
-      "pattern": "Vague abstract phrases like 'the planet is running a fever', 'technically possible, spiritually unlikely', 'elon being elon' with no specific referent",
-      "why": "Editors replace these with concrete, named references or sharper dry lines; generic metaphor reads as lazy AI filler"
+      "id": "avoid-generic-vague-metaphor",
+      "pattern": "Vague abstract imagery like 'elon being elon', 'comedy listing', 'number go up technology'",
+      "why": "Editors consistently replace these with something concrete and specific \u2014 a named reference lands harder than a shrug"
     },
     {
-      "id": "redundant-lead-in",
-      "pattern": "Starting with 'and', 'in other news:', 'how about', or restating the subject's name/title already given",
-      "why": "Wastes the limited character budget and dulls the punch; editors consistently trim these"
+      "id": "avoid-redundant-lead-ins",
+      "pattern": "Starting with 'and', 'how about', 'in other news:', 'naming', or restating an already-known subject/honorific",
+      "why": "Wastes the limited character budget and softens the punch; editors always trim to the sharpest clause"
     },
     {
-      "id": "money-printer-overuse",
-      "pattern": "Defaulting to 'money printer go brrrr' for any financial/inflation bet",
-      "why": "Editors swap it for a fresher meme or specific image when it's used reflexively instead of earned"
+      "id": "avoid-hedging-safety",
+      "pattern": "Neutral hedges like 'technically possible, spiritually unlikely' or 'fine, sure, whatever'",
+      "why": "Reads as noncommittal; editors replace with either a hard take or a sharper dry one-liner"
     },
     {
-      "id": "unclear-wordplay-pun",
-      "pattern": "Forced puns or cross-language jokes (e.g. '\u6cf0\u52d2\u7d72 could not be reached for comment') that require too much decoding",
-      "why": "Editors replace with accessible analogies that land faster"
+      "id": "avoid-process-commentary",
+      "pattern": "Quips that comment on the bet/market mechanics itself rather than the underlying event",
+      "why": "Editors prefer quips that land a real-world consequence or character, not meta-observations"
     },
     {
-      "id": "flat-observation-no-stance",
-      "pattern": "Neutral process description ('comedy listing', 'white smoke or cope') without committing to an image or stance",
-      "why": "Editors prefer a definite joke/stance, even a weird one, over hedged commentary"
+      "id": "avoid-overused-crypto-tech-memes",
+      "pattern": "Defaulting to 'money printer go brrrr' or 'number go up/down' for every finance/tech bet",
+      "why": "Overused without a fresh twist; editors swap in a more specific or escalated joke"
     }
   ],
-  "voice_notes": "The Dollar Bets voice is dry, internet-fluent, and allergic to throat-clearing \u2014 every quip should start already mid-joke. It favors a specific named cultural touchstone (song lyric, movie beat, meme format) over invented metaphor, and isn't afraid of a confident, slightly unhinged hot take or personal stake over neutral commentary. When the bet is a foregone conclusion, the humor comes from understatement rather than cleverness.",
+  "voice_notes": "The voice is dry, internet-native, and confident \u2014 it trusts the reader to get a reference without explanation and prefers one sharp image over a hedge. It leans into pop culture (film, music, memes) as shorthand, isn't afraid of a hot take or a personal stake, and treats absurd premises with deadpan commitment rather than nervous qualification.",
   "cluster_review": [
     {
       "editor_quip": "I think it's gonna be a long, long time",
@@ -175,7 +187,7 @@
       "editor_quip": "Toy Story 5 > The Odyssey ",
       "auto_cluster": "general_wit",
       "recommended_cluster": "hot_take",
-      "rationale": "an explicit X > Y comparison, matches hot_take pattern better than general_wit"
+      "rationale": "explicit X > Y comparison is a hot take, not generic wit"
     },
     {
       "editor_quip": "short the club",
@@ -215,8 +227,8 @@
     },
     {
       "editor_quip": "wikipedia page currently under construction",
-      "auto_cluster": "internet_meme",
-      "recommended_cluster": "internet_meme",
+      "auto_cluster": "meme_folder_internet_artifact",
+      "recommended_cluster": "meme_folder_internet_artifact",
       "rationale": "correct"
     },
     {
@@ -256,7 +268,7 @@
       "rationale": "correct"
     },
     {
-      "editor_quip": "in other memecoin news, White House vending machines now accept doge",
+      "editor_quip": "in other White House vending machines now accept doge",
       "auto_cluster": "chaos_energy",
       "recommended_cluster": "chaos_energy",
       "rationale": "correct"
@@ -265,7 +277,7 @@
       "editor_quip": "if geopolitics was Catan, this is like blocking longest road with a port",
       "auto_cluster": "general_wit",
       "recommended_cluster": "sports_analogy_crossover_expanded",
-      "rationale": "board-game analogy used as vehicle for geopolitics bet, matches analogy-crossover pattern"
+      "rationale": "game-analogy crossover similar to sports_analogy_crossover cluster"
     },
     {
       "editor_quip": "just please on the day I bring an umbrella ",
@@ -319,7 +331,7 @@
       "editor_quip": "Crazier thinks have happened, truly",
       "auto_cluster": "general_wit",
       "recommended_cluster": "dry_acceptance",
-      "rationale": "dry understated acceptance of an unlikely sports outcome"
+      "rationale": "matches 'stranger things have happened' dry acceptance pattern"
     },
     {
       "editor_quip": "Could you pick your state rep out of a lineup?",
@@ -358,6 +370,12 @@
       "rationale": "correct"
     },
     {
+      "editor_quip": "redeem the tears of crypto bros at your nearest bank branch",
+      "auto_cluster": "chaos_energy",
+      "recommended_cluster": "chaos_energy",
+      "rationale": "correct"
+    },
+    {
       "editor_quip": "Stranger things have happened at this club",
       "auto_cluster": "dry_acceptance",
       "recommended_cluster": "dry_acceptance",
@@ -366,8 +384,8 @@
     {
       "editor_quip": "a MacBook with opinions about your divorce",
       "auto_cluster": "chaos_energy",
-      "recommended_cluster": "chaos_energy",
-      "rationale": "correct"
+      "recommended_cluster": "person_has_opinion",
+      "rationale": "the joke is about the product having opinions, closer to person_has_opinion pattern"
     },
     {
       "editor_quip": "are Spurs entering their Brat era",
@@ -390,8 +408,8 @@
     {
       "editor_quip": "money ball, but make the ball also money ",
       "auto_cluster": "books_history",
-      "recommended_cluster": "books_history",
-      "rationale": "correct"
+      "recommended_cluster": "sports",
+      "rationale": "moneyball wordplay is sports-flavored, not books/history"
     },
     {
       "editor_quip": "the algorithm is us and we are it ",
@@ -407,15 +425,87 @@
     },
     {
       "editor_quip": "like the S&P 500 hitting ATH every year but ends in human enslavement",
-      "auto_cluster": "sports_analogy_crossover_expanded",
-      "recommended_cluster": "data_nerd",
-      "rationale": "financial/data analogy, not sports; mislabeled cluster"
+      "auto_cluster": "chaos_energy",
+      "recommended_cluster": "chaos_energy",
+      "rationale": "correct"
+    },
+    {
+      "editor_quip": "how long until Trump proposes renaming it to \"Trump Island\"",
+      "auto_cluster": "chaos_energy",
+      "recommended_cluster": "chaos_energy",
+      "rationale": "correct"
+    },
+    {
+      "editor_quip": "what sounds like a Greek sauce but smacks of imperialism ",
+      "auto_cluster": "general_wit",
+      "recommended_cluster": "general_wit",
+      "rationale": "correct"
+    },
+    {
+      "editor_quip": "you see it every day",
+      "auto_cluster": "general_wit",
+      "recommended_cluster": "dry_acceptance",
+      "rationale": "flat acceptance phrasing matches dry_acceptance"
+    },
+    {
+      "editor_quip": "who sends who the Calendly ",
+      "auto_cluster": "general_wit",
+      "recommended_cluster": "general_wit",
+      "rationale": "correct"
+    },
+    {
+      "editor_quip": "something something sweat emoji ",
+      "auto_cluster": "general_wit",
+      "recommended_cluster": "internet_meme",
+      "rationale": "'something something' + emoji is internet-meme shorthand"
+    },
+    {
+      "editor_quip": "googles \"is trump going to win the year in search\"",
+      "auto_cluster": "general_wit",
+      "recommended_cluster": "internet_discourse",
+      "rationale": "describes a googling/search behavior, fits internet_discourse better"
+    },
+    {
+      "editor_quip": "your cousin's micro SaaS hot-girl-ranker.io is now a Berkshire Hathaway company",
+      "auto_cluster": "person_has_opinion",
+      "recommended_cluster": "person_has_opinion",
+      "rationale": "correct"
+    },
+    {
+      "editor_quip": "October's very own",
+      "auto_cluster": "general_wit",
+      "recommended_cluster": "music_reference",
+      "rationale": "OVO/Drake reference, music-adjacent"
+    },
+    {
+      "editor_quip": "approx 7 people in the literal world have a stake in this",
+      "auto_cluster": "general_wit",
+      "recommended_cluster": "understated",
+      "rationale": "understating a niche market's relevance matches understated cluster"
+    },
+    {
+      "editor_quip": "we did start the fire and we're burning refineries and bridges until the world stops turning",
+      "auto_cluster": "music_reference",
+      "recommended_cluster": "music_reference",
+      "rationale": "correct"
+    },
+    {
+      "editor_quip": "she's let me down before, she's probably going to do it again",
+      "auto_cluster": "general_wit",
+      "recommended_cluster": "music_reference",
+      "rationale": "lyric-style phrasing fits music_reference better"
+    },
+    {
+      "editor_quip": "like watching a 5' 2\" middle-schooler sink a deep 3 at the buzzer",
+      "auto_cluster": "sports",
+      "recommended_cluster": "sports",
+      "rationale": "correct"
     },
     {
       "editor_quip": "MyPillow pivoting to campaign finance",
       "auto_cluster": "absurd_escalation_chaos",
       "recommended_cluster": "chaos_energy",
-      "rationale": "fits existing chaos_energy cluster, no need for separate label"
+      "rationale": "fits existing chaos_energy cluster, no need for separate"
     },
     {
       "editor_quip": "Man City offering dedicated little person entertainment stipend ",
@@ -427,7 +517,7 @@
       "editor_quip": "the man needs 2 more and he has one game. Here we go! ",
       "auto_cluster": "sports_idiom_commentary",
       "recommended_cluster": "sports",
-      "rationale": "straightforward sports commentary, merge into sports"
+      "rationale": "fits existing sports cluster"
     },
     {
       "editor_quip": "Baby Lasagna, the newest addition to the kids menu at Olive Garden ",
@@ -451,7 +541,7 @@
       "editor_quip": "The Romantic, Art of Loving, Kiss All The Time... the field is 100% horny.",
       "auto_cluster": "general_wit",
       "recommended_cluster": "music_reference",
-      "rationale": "lists actual album/song titles, fits music_reference better"
+      "rationale": "names actual album/song titles, music-adjacent"
     },
     {
       "editor_quip": "in the grate state uh lu-wheez-ee-ann-nah",
@@ -475,19 +565,13 @@
       "editor_quip": "Ok Go - \"Here It Goes Again\" as performed by the Supreme Court",
       "auto_cluster": "general_wit",
       "recommended_cluster": "music_reference",
-      "rationale": "explicit song reference, belongs in music_reference"
+      "rationale": "explicit song reference"
     },
     {
       "editor_quip": "the Art of the Deal, inshallah ",
       "auto_cluster": "general_wit",
       "recommended_cluster": "general_wit",
       "rationale": "correct"
-    },
-    {
-      "editor_quip": "computer, load file folder titled \"sad memes\"",
-      "auto_cluster": "general_wit",
-      "recommended_cluster": "internet_meme",
-      "rationale": "meme-folder joke fits internet_meme"
     },
     {
       "editor_quip": "Heath Ledger faked his death to stay method until this film ",
@@ -509,27 +593,21 @@
     },
     {
       "editor_quip": "it's like the Olympics 500m freestyle but make it robots burning coal",
-      "auto_cluster": "general_wit",
-      "recommended_cluster": "sports_analogy_crossover_expanded",
-      "rationale": "sports analogy for tech bet"
-    },
-    {
-      "editor_quip": "sell high. buy low. cash. money. baby.",
-      "auto_cluster": "general_wit",
-      "recommended_cluster": "general_wit",
-      "rationale": "correct"
+      "auto_cluster": "sports_analogy_crossover_expanded",
+      "recommended_cluster": "sports",
+      "rationale": "fits existing sports cluster as sports analogy"
     },
     {
       "editor_quip": "it's anybody's ball game",
       "auto_cluster": "sports_idiom_commentary",
       "recommended_cluster": "sports",
-      "rationale": "merge into sports cluster"
+      "rationale": "fits existing sports cluster"
     },
     {
       "editor_quip": "we call this a tennis 10xer ",
       "auto_cluster": "general_wit",
       "recommended_cluster": "sports",
-      "rationale": "sports-specific idiom"
+      "rationale": "tennis/finance crossover, fits sports"
     },
     {
       "editor_quip": "just as the prophecy foretold",
@@ -539,9 +617,9 @@
     },
     {
       "editor_quip": "WWF but make it computers ",
-      "auto_cluster": "general_wit",
-      "recommended_cluster": "sports_analogy_crossover_expanded",
-      "rationale": "sports analogy applied to tech bet"
+      "auto_cluster": "sports_analogy_crossover_expanded",
+      "recommended_cluster": "sports",
+      "rationale": "fits existing sports cluster"
     },
     {
       "editor_quip": "in other news: tide comes in, tide goes out",
@@ -551,9 +629,9 @@
     },
     {
       "editor_quip": "Elon with the come from behind AI victory ",
-      "auto_cluster": "general_wit",
-      "recommended_cluster": "sports_analogy_crossover_expanded",
-      "rationale": "sports comeback framing for AI bet"
+      "auto_cluster": "sports_analogy_crossover_expanded",
+      "recommended_cluster": "sports",
+      "rationale": "fits existing sports cluster"
     },
     {
       "editor_quip": "in other news: the SEC mining bitcoin on their Lenovo Thinkpads",
@@ -565,7 +643,7 @@
       "editor_quip": "here's me suddenly caring about the democratic process",
       "auto_cluster": "general_wit",
       "recommended_cluster": "first-person-stake",
-      "rationale": "first person admission, fits first-person-stake"
+      "rationale": "first-person framing matches first-person-stake cluster"
     },
     {
       "editor_quip": "look let's just call it an insurance policy",
@@ -577,12 +655,6 @@
       "editor_quip": "the extras have waited a long, long time for this",
       "auto_cluster": "music_reference",
       "recommended_cluster": "music_reference",
-      "rationale": "correct"
-    },
-    {
-      "editor_quip": "the crypto bros are beginning a drum circle ",
-      "auto_cluster": "general_wit",
-      "recommended_cluster": "general_wit",
       "rationale": "correct"
     },
     {
@@ -619,7 +691,7 @@
       "editor_quip": "professional french basketball is the indie band of the sports world ",
       "auto_cluster": "general_wit",
       "recommended_cluster": "sports",
-      "rationale": "sports-focused comparison"
+      "rationale": "explicit sports framing"
     },
     {
       "editor_quip": "just please not on the day i wear layers ",
@@ -629,9 +701,9 @@
     },
     {
       "editor_quip": "this is like if John Harbaugh tweeted a starting line up for OKC ",
-      "auto_cluster": "sports_analogy_crossover_expanded",
-      "recommended_cluster": "sports_analogy_crossover_expanded",
-      "rationale": "correct"
+      "auto_cluster": "general_wit",
+      "recommended_cluster": "sports",
+      "rationale": "explicit sports reference"
     },
     {
       "editor_quip": "the democratic process just became more electric ",
@@ -643,19 +715,19 @@
       "editor_quip": "when underdogs go back to being just dogs",
       "auto_cluster": "general_wit",
       "recommended_cluster": "sports",
-      "rationale": "sports idiom about underdogs"
+      "rationale": "underdog sports idiom"
     },
     {
       "editor_quip": "Trump, hot off Greenland fail, decides to invade the moon to save face",
       "auto_cluster": "absurd_escalation_chaos",
       "recommended_cluster": "chaos_energy",
-      "rationale": "merge into chaos_energy"
+      "rationale": "fits existing chaos_energy cluster"
     },
     {
       "editor_quip": "What if Messi transfers and starts hitting FGs from 75 yards",
       "auto_cluster": "general_wit",
-      "recommended_cluster": "sports_analogy_crossover_expanded",
-      "rationale": "cross-sport analogy"
+      "recommended_cluster": "sports",
+      "rationale": "explicit sports crossover"
     },
     {
       "editor_quip": "California primaries: where dreams go to die",
@@ -683,9 +755,9 @@
     },
     {
       "editor_quip": "what if we get the AIs to compete in Rocket League instead",
-      "auto_cluster": "general_wit",
-      "recommended_cluster": "sports_analogy_crossover_expanded",
-      "rationale": "gaming/sports analogy for AI bet"
+      "auto_cluster": "sports_analogy_crossover_expanded",
+      "recommended_cluster": "sports",
+      "rationale": "fits sports crossover cluster"
     },
     {
       "editor_quip": "privacy is so hot right now ",
@@ -709,13 +781,13 @@
       "editor_quip": "my \"gym feel good playlist\" has never seen a greater achievement ",
       "auto_cluster": "general_wit",
       "recommended_cluster": "music_reference",
-      "rationale": "music/playlist reference"
+      "rationale": "playlist/music reference"
     },
     {
       "editor_quip": "let's call it a hedge against my intrusive thoughts ",
       "auto_cluster": "chaos_energy",
-      "recommended_cluster": "chaos_energy",
-      "rationale": "correct"
+      "recommended_cluster": "first-person-stake",
+      "rationale": "first-person framing"
     },
     {
       "editor_quip": "aka your cousin flames you first before going silent til Christmas",
@@ -745,7 +817,7 @@
       "editor_quip": "27 up, 27 down, one pitcher's entire mythos written ",
       "auto_cluster": "general_wit",
       "recommended_cluster": "sports",
-      "rationale": "sports-specific baseball stat reference"
+      "rationale": "explicit baseball reference"
     },
     {
       "editor_quip": "the Scrooge McDuck vault of market calls",
@@ -799,19 +871,19 @@
       "editor_quip": "a bird beating a fish is nature at its most electric. that's Japanese baseball for you.",
       "auto_cluster": "general_wit",
       "recommended_cluster": "sports",
-      "rationale": "sports commentary"
+      "rationale": "baseball reference"
     },
     {
       "editor_quip": "like a Sun Belt team winning an untelevised bowl game",
       "auto_cluster": "sports_analogy_crossover",
-      "recommended_cluster": "sports_analogy_crossover",
-      "rationale": "correct"
+      "recommended_cluster": "sports",
+      "rationale": "fits existing sports cluster"
     },
     {
       "editor_quip": "Angels fans watching from a Denny's parking lot",
       "auto_cluster": "general_wit",
       "recommended_cluster": "sports",
-      "rationale": "sports fan joke"
+      "rationale": "explicit sports fandom reference"
     },
     {
       "editor_quip": "Tampa probably deserves this",
@@ -823,7 +895,7 @@
       "editor_quip": "Begun, the corporate card war has",
       "auto_cluster": "general_wit",
       "recommended_cluster": "film_tv_reference",
-      "rationale": "Yoda syntax reference (Star Wars), film_tv fits better"
+      "rationale": "Yoda-style Star Wars syntax reference"
     },
     {
       "editor_quip": "Matt Damon didn't become the greatest botanist on the planet for this",
@@ -840,8 +912,8 @@
     {
       "editor_quip": "Cancel this and you could give every American $44 which is exactly this payout. coincidence? i think not.",
       "auto_cluster": "payout_mechanics_joke",
-      "recommended_cluster": "payout_mechanics_joke",
-      "rationale": "correct, unique meta joke about payout math"
+      "recommended_cluster": "meta_wager",
+      "rationale": "fits existing meta_wager cluster about the bet mechanics"
     },
     {
       "editor_quip": "like the part of Risk where you stop being friends with people",
@@ -858,8 +930,8 @@
     {
       "editor_quip": "1-550-DEE-NUTZ",
       "auto_cluster": "general_wit",
-      "recommended_cluster": "general_wit",
-      "rationale": "correct"
+      "recommended_cluster": "internet_meme",
+      "rationale": "phone-number joke meme format"
     },
     {
       "editor_quip": "The Park City lift line starts in the Vail parking lot",
@@ -870,8 +942,8 @@
     {
       "editor_quip": "like the Browns announcing a parade route in August",
       "auto_cluster": "sports_analogy_crossover",
-      "recommended_cluster": "sports_analogy_crossover",
-      "rationale": "correct"
+      "recommended_cluster": "sports",
+      "rationale": "fits existing sports cluster"
     },
     {
       "editor_quip": "Helmet comes off and it's Sydney Sweeney and the entire thing was an ad for sports betting.",
@@ -880,41 +952,10 @@
       "rationale": "correct"
     }
   ],
-  "new_clusters": [
-    {
-      "id": "sports_analogy_crossover_expanded",
-      "description": "Non-sports bets (tech, AI, politics, crypto) explained through a sports scenario/idiom, distinct from straight sports-category quips",
-      "keywords": [
-        "olympics",
-        "buzzer",
-        "come from behind",
-        "rocket league",
-        "wwf but make it"
-      ],
-      "evidence_quips": [
-        "it's like the Olympics 500m freestyle but make it robots burning coal",
-        "WWF but make it computers ",
-        "Elon with the come from behind AI victory ",
-        "what if we get the AIs to compete in Rocket League instead"
-      ]
-    },
-    {
-      "id": "meme_folder_internet_artifact",
-      "description": "Jokes structured as a literal internet/computer artifact (file folders, wikipedia pages, screenshots) used as the punchline vehicle",
-      "keywords": [
-        "load file folder titled",
-        "wikipedia page",
-        "screenshot"
-      ],
-      "evidence_quips": [
-        "computer, load file folder titled \"sad memes\"",
-        "wikipedia page currently under construction"
-      ]
-    }
-  ],
+  "new_clusters": [],
   "meta": {
-    "generated_at": "2026-11-29T14:39:00.435977+00:00",
+    "generated_at": "2026-12-06T14:46:33.280557+00:00",
     "override_count": 137,
-    "version": 8
+    "version": 9
   }
 }
