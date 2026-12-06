@@ -80,10 +80,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-06T21:30:10.219604+00:00",
+          "tweet_id": "2129689880951398426",
+          "reply_tweet_id": "2129689882398507476"
         },
         "telegram_channel": {
           "posted": false,
@@ -94,6 +94,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "openverse",
+        "id": "f4f34d20-e2cf-4126-8d44-9a6df1d4931a",
+        "page": "https://commons.wikimedia.org/w/index.php?curid=194380399",
+        "photographer": "PattayaPatrol",
+        "license": "CC BY-SA 4.0",
+        "phrases": [
+          "miami waterfront skyline night",
+          "empty jewelry store window dusk"
+        ],
+        "tokens": {
+          "input_tokens": 8050,
+          "output_tokens": 44
         }
       }
     },
