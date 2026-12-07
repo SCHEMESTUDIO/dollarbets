@@ -38,6 +38,16 @@
       "source": "/weirdest-active-polymarket-markets-august-2026/",
       "destination": "/funny-polymarket-bets/",
       "permanent": true
+    },
+    {
+      "source": "/kalshi-alternative",
+      "destination": "/crazy-kalshi-bets/",
+      "permanent": true
+    },
+    {
+      "source": "/kalshi-alternative/",
+      "destination": "/crazy-kalshi-bets/",
+      "permanent": true
     }
   ],
   "rewrites": [

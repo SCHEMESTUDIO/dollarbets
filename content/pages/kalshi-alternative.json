@@ -107,5 +107,7 @@
   "publish_date": "2026-11-07",
   "last_updated": "2026-11-07",
   "cluster": "Platform Comparisons",
-  "priority": 7
+  "priority": 7,
+  "noindex": true,
+  "noindex_reason": "Commodity comparison page (254 impr/28d, 0 clicks). Redirect to franchise entry point."
 }
