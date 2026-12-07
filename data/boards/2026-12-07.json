@@ -1,0 +1,597 @@
+{
+  "generated_at": "2026-12-07T03:04:56.966357+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 4,
+    "polymarket_us": 6,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "pmus-1048170",
+      "title": "Drake's Iceman wins Album of the Year",
+      "subtitle": "",
+      "payout": 2.08,
+      "tier": "green",
+      "quip": "like the Bills finally winning one. ten good minutes, then dread.",
+      "yes_price": "0.4800",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-22T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/grammys-aoty-2027-02-07?marketSlug=tac-grammys-aoty-2027-02-07-iceman",
+      "platform": "polymarket_us",
+      "score": 31.0,
+      "quip_alts": [
+        {
+          "quip": "I'm going to hear about this from my cousin until Easter",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "Kendrick watching this from a trophy room he built with his own hands",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "the comeback nobody ordered",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "nominated roughly 400 times, converted twice, still texting the Academy",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "honestly if he pulls this off I'm doing a lap around my apartment",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "\"I don't even want it. but I'll take it. but I don't want it.\"",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "this is DiCaprio and The Revenant. everyone's just tired.",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "like the Bills finally winning one. ten good minutes, then dread.",
+          "mode": 6,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3089944",
+      "title": "Red Sea traffic climbs back to 30 ships a day",
+      "subtitle": "",
+      "payout": 2.94,
+      "tier": "green",
+      "quip": "remember the Suez guy with the little excavator. that was our Woodstock.",
+      "yes_price": "0.3400",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-02-16T14:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/bab-el-mandeb-avgm-2027-01-31?marketSlug=stsc-bab-el-mandeb-avgm-2027-01-31-ge30",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "my Shein order has been circling the entire continent of Africa since March",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "insurance underwriters cautiously reopening the Djibouti office",
+          "mode": 1,
+          "score": 6
+        },
+        {
+          "quip": "boats: back",
+          "mode": 9,
+          "score": 3.5
+        },
+        {
+          "quip": "30 ships a day and one guy counting them from a lawn chair",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "I love a strait. narrow water doing enormous work.",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "remember the Suez guy with the little excavator. that was our Woodstock.",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "like MetLife parking finally clearing an hour after the Giants lose",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "the Houthis taking an L in the most boring possible format",
+          "mode": 7,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "KXUCL1H-26DEC08BARMCI-TIE",
+      "title": "The first half ends in a tie tonight",
+      "subtitle": "BAR vs MCI (Dec 8)",
+      "yes_sub_title": "Tie 1st Half",
+      "no_sub_title": "Tie 1st Half",
+      "payout": 3.03,
+      "tier": "yellow",
+      "quip": "33 cents for 45 minutes of two guys passing it backwards",
+      "yes_price": "0.3300",
+      "volume": 0.0,
+      "category": "Sports",
+      "close_time": "2026-12-10T20:00:00Z",
+      "url": "https://kalshi.com/markets/KXUCL1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 64.0,
+      "_specificity": 5,
+      "quip_alts": [
+        {
+          "quip": "I have watched 45 minutes of absolutely nothing before and I'd do it again",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "nil nil, baby",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "halftime orange slices handed out in total silence",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "33 cents for 45 minutes of two guys passing it backwards",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "the soccer version of a punt on second down",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "a stalemate is a result. respect the stalemate.",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "manager at the whiteboard: \"lads. what if we did that again\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "both benches getting booed by people who paid forty bucks to park",
+          "mode": 7,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2360241",
+      "title": "Meta ends the year as the third-best AI company",
+      "subtitle": "",
+      "payout": 3.03,
+      "tier": "yellow",
+      "quip": "Mark going full Jerry Jones. buys everybody, wins nothing.",
+      "yes_price": "0.3300",
+      "volume": 0,
+      "category": "Science and Technology",
+      "close_time": "2027-01-14T17:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/company3-mnth-2026-12-31?marketSlug=aimrc-company3-mnth-2026-12-31-meta",
+      "platform": "polymarket_us",
+      "score": 48.0,
+      "quip_alts": [
+        {
+          "quip": "bronze medal and Llama still can't write my cover letter",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "Zuck announces the bronze at a press conference in a $900 t-shirt",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "participation trophy, but expensive",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "$3.03 payout for a company that spent roughly 300 billion getting here",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "third in AI, first in asking if you know this person",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "Mark going full Jerry Jones. buys everybody, wins nothing.",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "say what you want about the guy, open weights SLAP",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "\"we are, candidly, the third best. and that was sort of always the plan.\"",
+          "mode": 4,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "KXVETOOVERRIDE-29JAN20-27",
+      "title": "Congress overrides a Trump veto before 2027",
+      "subtitle": "Before Jan 20, 2029",
+      "yes_sub_title": "Before Jan 1, 2027",
+      "no_sub_title": "Before 2027",
+      "payout": 6.67,
+      "tier": "yellow",
+      "quip": "has happened 112 times in history and never once while I was paying attention",
+      "yes_price": "0.1500",
+      "volume": 16252.79,
+      "category": "Politics",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXVETOOVERRIDE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 111.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "here's me suddenly knowing what two thirds of the Senate looks like",
+          "mode": 2,
+          "score": 6.5
+        },
+        {
+          "quip": "eleven Republicans locate a spine in a supply closet off the rotunda",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "Schoolhouse Rock stays undefeated",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "like a 16 seed winning. happens once, we talk about it forever.",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "has happened 112 times in history and never once while I was paying attention",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "\"I vetoed it. they un-vetoed it. nobody's ever seen anything like it.\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "Congress briefly remembering it is technically a branch of government",
+          "mode": 7,
+          "score": 7
+        },
+        {
+          "quip": "two thirds of both chambers. that is a LOT of guys agreeing on something.",
+          "mode": 3,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2895724",
+      "title": "ADELA's 'Nicole Kidman' is Billboard #1 this month",
+      "subtitle": "",
+      "payout": 11.11,
+      "tier": "orange",
+      "quip": "like a Group of Five team crashing the top ten in November",
+      "yes_price": "0.0900",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-01-06T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/bilbrd-1song-any-12-22-2026?marketSlug=ccpc-bilbrd-1song-any-12-22-2026-nickid",
+      "platform": "polymarket_us",
+      "score": 55.0,
+      "quip_alts": [
+        {
+          "quip": "we come to this place for magic",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "I will play this in the car and pretend I found it first",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "actual Nicole Kidman hears it in a CVS and says nothing to anybody",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "song of the summer, in December",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "eleven dollar payout and I don't know one human who has heard this",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "naming your single after an actress is the hottest move in music right now",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "like a Group of Five team crashing the top ten in November",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "three label execs googling ADELA at 2am with real fear",
+          "mode": 7,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2110955",
+      "title": "Oprah announces a presidential run before 2028",
+      "subtitle": "",
+      "payout": 14.29,
+      "tier": "orange",
+      "quip": "Dr. Phil files for Senate within the hour",
+      "yes_price": "0.0700",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2028-01-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/uspres28-12-31-2027?marketSlug=cranc-uspres28-12-31-2027-oprwin",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "\"YOU get a cabinet position. YOU get a cabinet position.\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "my mother would vote for her twice and then call to tell me",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "the 2018 timeline returns",
+          "mode": 9,
+          "score": 4.5
+        },
+        {
+          "quip": "first debate ends with everyone under their seat getting a car",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "Dr. Phil files for Senate within the hour",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "I'd watch that convention speech, I'm not going to lie to you",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "like Brady unretiring, except this one is America's fault",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "this is how Idiocracy opens, but with better book recommendations",
+          "mode": 8,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXBTCPRICE-40000-26DEC06",
+      "title": "Bitcoin drops below $40,000 next year",
+      "subtitle": "When will Bitcoin cross $40k?",
+      "yes_sub_title": "By Dec 6, 2026",
+      "no_sub_title": "By Dec 6, 2026",
+      "payout": 20.0,
+      "tier": "red",
+      "quip": "the Lambo dealership in Miami quietly becomes a Carvana",
+      "yes_price": "0.0500",
+      "volume": 12334.3,
+      "category": "Crypto",
+      "close_time": "2026-12-07T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXBTCPRICE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 141.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "I could finally afford one, which is somehow the worst part",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the Lambo dealership in Miami quietly becomes a Carvana",
+          "mode": 1,
+          "score": 9
+        },
+        {
+          "quip": "laser eyes, dimmed",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "twenty bucks for the end of an entire religion",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "four hundred podcasts go dark in a single weekend",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "honestly at 40 I'd buy. that is exactly how they get me.",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "like the Mets in September except it lasts the whole calendar year",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "\"we're still early,\" he said, from inside the ditch",
+          "mode": 4,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "TESLACEOCHANGE-26",
+      "title": "Elon is out as Tesla CEO before 2027",
+      "subtitle": "Before 2027",
+      "yes_sub_title": "Before 2027",
+      "no_sub_title": "Not Before 2027",
+      "payout": 33.33,
+      "tier": "red",
+      "quip": "the Cybertruck finally claims the victim it deserved",
+      "yes_price": "0.0300",
+      "volume": 107500.27,
+      "category": "Companies",
+      "close_time": "2027-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXTESLACEOCHANGE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 127.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "Optimus named interim CEO, immediately falls down the stairs",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "I'd have to find a whole new thing to read about at 1am",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the board, waking up",
+          "mode": 9,
+          "score": 4.5
+        },
+        {
+          "quip": "$33 payout, 300 posts a day, one actual job",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "the Cybertruck finally claims the victim it deserved",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "\"I'm not leaving. I'm just going to be chief engineer of everything.\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "you know in Succession when Logan says he's stepping back",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "imagine the goodbye post. forty paragraphs and one rocket emoji.",
+          "mode": 3,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1446315",
+      "title": "Project Hail Mary wins Best Casting",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "\"we saw four thousand rocks. this rock had something.\"",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Science and Technology",
+      "close_time": "2027-03-29T03:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/oscars-03-14-2027-bestcast?marketSlug=tac-oscars-03-14-2027-bestcast-prohai",
+      "platform": "polymarket_us",
+      "score": 43.0,
+      "quip_alts": [
+        {
+          "quip": "a casting award for a movie whose best performance is a rock with arms",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "I read this book on a plane and cried, so yeah, give it everything",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "fist my bump",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "a hundred dollar payout for Ryan Gosling and one sentient boulder",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "casting director thanks the alien first and loses the entire room",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "brand new Oscar category and they are already doing the absolute most",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "the Academy inventing categories faster than Marvel invents phases",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "\"we saw four thousand rocks. this rock had something.\"",
+          "mode": 4,
+          "score": 8.5
+        }
+      ]
+    }
+  ]
+}

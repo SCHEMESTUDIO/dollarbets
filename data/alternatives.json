@@ -1,181 +1,181 @@
 {
- "generated_at": "2026-12-06T03:03:21.767490+00:00",
+ "generated_at": "2026-12-07T03:04:56.965699+00:00",
  "markets": {
-  "KXLALIGA1H-26DEC06GETVCF-TIE": {
-   "title": "The first half ends in a tie",
-   "platform": "kalshi",
-   "payout": 2.0,
-   "url": "https://kalshi.com/markets/KXLALIGA1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Sports",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXLALIGA1H-26DEC06GETVCF-TIE",
-     "title": "The first half ends in a tie",
-     "url": "https://kalshi.com/markets/KXLALIGA1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 2.0,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-2857636": {
-   "title": "Jensen Huang is still worth over $110 billion",
+  "pmus-1048170": {
+   "title": "Drake's Iceman wins Album of the Year",
    "platform": "polymarket_us",
-   "payout": 2.04,
-   "url": "https://polymarket.us/event/jenhua-2026-12-31-above?marketSlug=pnwpc-jenhua-2026-12-31-above-110b",
-   "category": "Other",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2857636",
-     "title": "Jensen Huang is still worth over $110 billion",
-     "url": "https://polymarket.us/event/jenhua-2026-12-31-above?marketSlug=pnwpc-jenhua-2026-12-31-above-110b",
-     "payout": 2.04,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXSNOWXMASCHI-25DEC26-0": {
-   "title": "It snows in Chicago on Christmas",
-   "platform": "kalshi",
-   "payout": 2.56,
-   "url": "https://kalshi.com/markets/KXSNOWXMASCHI?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Climate and Weather",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXSNOWXMASCHI-25DEC26-0",
-     "title": "It snows in Chicago on Christmas",
-     "url": "https://kalshi.com/markets/KXSNOWXMASCHI?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 2.56,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-2407786": {
-   "title": "Connor Closs finishes third on The Voice",
-   "platform": "polymarket_us",
-   "payout": 5.88,
-   "url": "https://polymarket.us/event/voice-s30-3-2026-12-14?marketSlug=rtc-voice-s30-3-2026-12-14-conclo",
+   "payout": 2.08,
+   "url": "https://polymarket.us/event/grammys-aoty-2027-02-07?marketSlug=tac-grammys-aoty-2027-02-07-iceman",
    "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-2407786",
-     "title": "Connor Closs finishes third on The Voice",
-     "url": "https://polymarket.us/event/voice-s30-3-2026-12-14?marketSlug=rtc-voice-s30-3-2026-12-14-conclo",
-     "payout": 5.88,
+     "ticker": "pmus-1048170",
+     "title": "Drake's Iceman wins Album of the Year",
+     "url": "https://polymarket.us/event/grammys-aoty-2027-02-07?marketSlug=tac-grammys-aoty-2027-02-07-iceman",
+     "payout": 2.08,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXPITSNOWM-26DEC-12": {
-   "title": "Pittsburgh gets a foot of snow next December",
-   "platform": "kalshi",
-   "payout": 6.25,
-   "url": "https://kalshi.com/markets/KXPITSNOWM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Climate and Weather",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXPITSNOWM-26DEC-12",
-     "title": "Pittsburgh gets a foot of snow next December",
-     "url": "https://kalshi.com/markets/KXPITSNOWM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 6.25,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-2885763": {
-   "title": "200-plus ships cross Bab el-Mandeb this week",
+  "pmus-3089944": {
+   "title": "Red Sea traffic climbs back to 30 ships a day",
    "platform": "polymarket_us",
-   "payout": 6.67,
-   "url": "https://polymarket.us/event/bab-el-mandeb-week-2026-12-06?marketSlug=stsc-bab-el-mandeb-week-2026-12-06-ge200",
+   "payout": 2.94,
+   "url": "https://polymarket.us/event/bab-el-mandeb-avgm-2027-01-31?marketSlug=stsc-bab-el-mandeb-avgm-2027-01-31-ge30",
    "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-2885763",
-     "title": "200-plus ships cross Bab el-Mandeb this week",
-     "url": "https://polymarket.us/event/bab-el-mandeb-week-2026-12-06?marketSlug=stsc-bab-el-mandeb-week-2026-12-06-ge200",
+     "ticker": "pmus-3089944",
+     "title": "Red Sea traffic climbs back to 30 ships a day",
+     "url": "https://polymarket.us/event/bab-el-mandeb-avgm-2027-01-31?marketSlug=stsc-bab-el-mandeb-avgm-2027-01-31-ge30",
+     "payout": 2.94,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXUCL1H-26DEC08BARMCI-TIE": {
+   "title": "The first half ends in a tie tonight",
+   "platform": "kalshi",
+   "payout": 3.03,
+   "url": "https://kalshi.com/markets/KXUCL1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Sports",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXUCL1H-26DEC08BARMCI-TIE",
+     "title": "The first half ends in a tie tonight",
+     "url": "https://kalshi.com/markets/KXUCL1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 3.03,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-2360241": {
+   "title": "Meta ends the year as the third-best AI company",
+   "platform": "polymarket_us",
+   "payout": 3.03,
+   "url": "https://polymarket.us/event/company3-mnth-2026-12-31?marketSlug=aimrc-company3-mnth-2026-12-31-meta",
+   "category": "Science and Technology",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-2360241",
+     "title": "Meta ends the year as the third-best AI company",
+     "url": "https://polymarket.us/event/company3-mnth-2026-12-31?marketSlug=aimrc-company3-mnth-2026-12-31-meta",
+     "payout": 3.03,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXVETOOVERRIDE-29JAN20-27": {
+   "title": "Congress overrides a Trump veto before 2027",
+   "platform": "kalshi",
+   "payout": 6.67,
+   "url": "https://kalshi.com/markets/KXVETOOVERRIDE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Politics",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXVETOOVERRIDE-29JAN20-27",
+     "title": "Congress overrides a Trump veto before 2027",
+     "url": "https://kalshi.com/markets/KXVETOOVERRIDE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
      "payout": 6.67,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "STARSHIPMARS-29DEC31": {
-   "title": "Starship puts humans on Mars before 2030",
-   "platform": "kalshi",
-   "payout": 7.14,
-   "url": "https://kalshi.com/markets/KXSTARSHIPMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Companies",
-   "alts": {
-    "kalshi": {
-     "ticker": "STARSHIPMARS-29DEC31",
-     "title": "Starship puts humans on Mars before 2030",
-     "url": "https://kalshi.com/markets/KXSTARSHIPMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 7.14,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-1446184": {
-   "title": "Antonio Banderas gets a Best Supporting Actor nomination",
+  "pmus-2895724": {
+   "title": "ADELA's 'Nicole Kidman' is Billboard #1 this month",
    "platform": "polymarket_us",
-   "payout": 8.33,
-   "url": "https://polymarket.us/event/oscars-nom-bstsupact-2027-01-21?marketSlug=tac-oscars-nom-bstsupact-2027-01-21-antban",
+   "payout": 11.11,
+   "url": "https://polymarket.us/event/bilbrd-1song-any-12-22-2026?marketSlug=ccpc-bilbrd-1song-any-12-22-2026-nickid",
    "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1446184",
-     "title": "Antonio Banderas gets a Best Supporting Actor nomination",
-     "url": "https://polymarket.us/event/oscars-nom-bstsupact-2027-01-21?marketSlug=tac-oscars-nom-bstsupact-2027-01-21-antban",
-     "payout": 8.33,
+     "ticker": "pmus-2895724",
+     "title": "ADELA's 'Nicole Kidman' is Billboard #1 this month",
+     "url": "https://polymarket.us/event/bilbrd-1song-any-12-22-2026?marketSlug=ccpc-bilbrd-1song-any-12-22-2026-nickid",
+     "payout": 11.11,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXUSAIRANAGREEMENT-27-27FEB": {
-   "title": "The US signs a new Iran nuclear deal",
-   "platform": "kalshi",
-   "payout": 20.0,
-   "url": "https://kalshi.com/markets/KXUSAIRANAGREEMENT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Politics",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXUSAIRANAGREEMENT-27-27FEB",
-     "title": "The US signs a new Iran nuclear deal",
-     "url": "https://kalshi.com/markets/KXUSAIRANAGREEMENT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 20.0,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3222970": {
-   "title": "Trump's approval falls below 37.3 this week",
+  "pmus-2110955": {
+   "title": "Oprah announces a presidential run before 2028",
    "platform": "polymarket_us",
-   "payout": 100.0,
-   "url": "https://polymarket.us/event/trmpapprv-wk-2026-12-11?marketSlug=parc-trmpapprv-wk-2026-12-11-lt37pt3",
+   "payout": 14.29,
+   "url": "https://polymarket.us/event/uspres28-12-31-2027?marketSlug=cranc-uspres28-12-31-2027-oprwin",
    "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3222970",
-     "title": "Trump's approval falls below 37.3 this week",
-     "url": "https://polymarket.us/event/trmpapprv-wk-2026-12-11?marketSlug=parc-trmpapprv-wk-2026-12-11-lt37pt3",
-     "payout": 100.0,
+     "ticker": "pmus-2110955",
+     "title": "Oprah announces a presidential run before 2028",
+     "url": "https://polymarket.us/event/uspres28-12-31-2027?marketSlug=cranc-uspres28-12-31-2027-oprwin",
+     "payout": 14.29,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXBTCPRICE-40000-26DEC06": {
+   "title": "Bitcoin drops below $40,000 next year",
+   "platform": "kalshi",
+   "payout": 20.0,
+   "url": "https://kalshi.com/markets/KXBTCPRICE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Crypto",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXBTCPRICE-40000-26DEC06",
+     "title": "Bitcoin drops below $40,000 next year",
+     "url": "https://kalshi.com/markets/KXBTCPRICE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 20.0,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "TESLACEOCHANGE-26": {
+   "title": "Elon is out as Tesla CEO before 2027",
+   "platform": "kalshi",
+   "payout": 33.33,
+   "url": "https://kalshi.com/markets/KXTESLACEOCHANGE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Companies",
+   "alts": {
+    "kalshi": {
+     "ticker": "TESLACEOCHANGE-26",
+     "title": "Elon is out as Tesla CEO before 2027",
+     "url": "https://kalshi.com/markets/KXTESLACEOCHANGE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 33.33,
      "same": true,
      "sim": 1.0
     },
-    "kalshi": {
-     "ticker": "KXAPRPOTUS-26DEC11-37.3",
-     "title": "Trump's approval rating on Dec 11, 2026?",
-     "url": "https://kalshi.com/markets/KXAPRPOTUS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 20.0,
+    "polymarket_us": {
+     "ticker": "pmus-3161961",
+     "title": "Elon Musk Announced Out As Tesla CEO?: By December 31, 2027",
+     "url": "https://polymarket.us/event/elonmusk-tsla-ceo?marketSlug=apdc-elonmusk-tsla-ceo-2027-12-31",
+     "payout": 3.23,
      "same": false,
-     "sim": 0.4
+     "sim": 0.62
+    }
+   }
+  },
+  "pmus-1446315": {
+   "title": "Project Hail Mary wins Best Casting",
+   "platform": "polymarket_us",
+   "payout": 100.0,
+   "url": "https://polymarket.us/event/oscars-03-14-2027-bestcast?marketSlug=tac-oscars-03-14-2027-bestcast-prohai",
+   "category": "Science and Technology",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-1446315",
+     "title": "Project Hail Mary wins Best Casting",
+     "url": "https://polymarket.us/event/oscars-03-14-2027-bestcast?marketSlug=tac-oscars-03-14-2027-bestcast-prohai",
+     "payout": 100.0,
+     "same": true,
+     "sim": 1.0
     }
    }
   }
