@@ -80,10 +80,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-08T03:10:49.693601+00:00",
+          "tweet_id": "2130137998301999324",
+          "reply_tweet_id": "2130137999635796152"
         },
         "telegram_channel": {
           "posted": false,
@@ -94,6 +94,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "35504190",
+        "page": "https://www.pexels.com/photo/industrial-cranes-in-hamburg-harbour-35504190/",
+        "photographer": "Wolfgang Weiser",
+        "license": "Pexels License",
+        "phrases": [
+          "cargo ship strait dusk",
+          "harbor crane night rain"
+        ],
+        "tokens": {
+          "input_tokens": 3160,
+          "output_tokens": 31
         }
       }
     },
