@@ -1,178 +1,170 @@
 {
- "generated_at": "2026-12-07T03:04:56.965699+00:00",
+ "generated_at": "2026-12-08T07:31:05.232019+00:00",
  "markets": {
-  "pmus-1048170": {
-   "title": "Drake's Iceman wins Album of the Year",
+  "pmus-3095589": {
+   "title": "Glen Powell hosts SNL next January",
    "platform": "polymarket_us",
-   "payout": 2.08,
-   "url": "https://polymarket.us/event/grammys-aoty-2027-02-07?marketSlug=tac-grammys-aoty-2027-02-07-iceman",
+   "payout": 2.04,
+   "url": "https://polymarket.us/event/snlhost-2027-01?marketSlug=phc-snlhost-2027-01-glepow",
    "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1048170",
-     "title": "Drake's Iceman wins Album of the Year",
-     "url": "https://polymarket.us/event/grammys-aoty-2027-02-07?marketSlug=tac-grammys-aoty-2027-02-07-iceman",
-     "payout": 2.08,
+     "ticker": "pmus-3095589",
+     "title": "Glen Powell hosts SNL next January",
+     "url": "https://polymarket.us/event/snlhost-2027-01?marketSlug=phc-snlhost-2027-01-glepow",
+     "payout": 2.04,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3089944": {
-   "title": "Red Sea traffic climbs back to 30 ships a day",
+  "pmus-3168361": {
+   "title": "Snoop Dogg shows up to The Game Awards",
    "platform": "polymarket_us",
-   "payout": 2.94,
-   "url": "https://polymarket.us/event/bab-el-mandeb-avgm-2027-01-31?marketSlug=stsc-bab-el-mandeb-avgm-2027-01-31-ge30",
-   "category": "World",
+   "payout": 2.04,
+   "url": "https://polymarket.us/event/tga-attend-2026-12-10?marketSlug=patc-tga-attend-2026-12-10-snodog",
+   "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3089944",
-     "title": "Red Sea traffic climbs back to 30 ships a day",
-     "url": "https://polymarket.us/event/bab-el-mandeb-avgm-2027-01-31?marketSlug=stsc-bab-el-mandeb-avgm-2027-01-31-ge30",
-     "payout": 2.94,
+     "ticker": "pmus-3168361",
+     "title": "Snoop Dogg shows up to The Game Awards",
+     "url": "https://polymarket.us/event/tga-attend-2026-12-10?marketSlug=patc-tga-attend-2026-12-10-snodog",
+     "payout": 2.04,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXUCL1H-26DEC08BARMCI-TIE": {
-   "title": "The first half ends in a tie tonight",
+  "KXUCL1H-26DEC09ASKFEN-ASK": {
+   "title": "LASK leads at halftime today",
    "platform": "kalshi",
-   "payout": 3.03,
+   "payout": 3.33,
    "url": "https://kalshi.com/markets/KXUCL1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Sports",
    "alts": {
     "kalshi": {
-     "ticker": "KXUCL1H-26DEC08BARMCI-TIE",
-     "title": "The first half ends in a tie tonight",
+     "ticker": "KXUCL1H-26DEC09ASKFEN-ASK",
+     "title": "LASK leads at halftime today",
      "url": "https://kalshi.com/markets/KXUCL1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 3.03,
+     "payout": 3.33,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-2360241": {
-   "title": "Meta ends the year as the third-best AI company",
+  "pmus-3104926": {
+   "title": "ETH dips to $1,100 this month",
    "platform": "polymarket_us",
-   "payout": 3.03,
-   "url": "https://polymarket.us/event/company3-mnth-2026-12-31?marketSlug=aimrc-company3-mnth-2026-12-31-meta",
-   "category": "Science and Technology",
+   "payout": 4.17,
+   "url": "https://polymarket.us/event/eth-hit-l-m-2026-12?marketSlug=cpceth-eth-hit-l-m-2026-12-1100",
+   "category": "Crypto",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-2360241",
-     "title": "Meta ends the year as the third-best AI company",
-     "url": "https://polymarket.us/event/company3-mnth-2026-12-31?marketSlug=aimrc-company3-mnth-2026-12-31-meta",
-     "payout": 3.03,
+     "ticker": "pmus-3104926",
+     "title": "ETH dips to $1,100 this month",
+     "url": "https://polymarket.us/event/eth-hit-l-m-2026-12?marketSlug=cpceth-eth-hit-l-m-2026-12-1100",
+     "payout": 4.17,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXVETOOVERRIDE-29JAN20-27": {
-   "title": "Congress overrides a Trump veto before 2027",
-   "platform": "kalshi",
-   "payout": 6.67,
-   "url": "https://kalshi.com/markets/KXVETOOVERRIDE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Politics",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXVETOOVERRIDE-29JAN20-27",
-     "title": "Congress overrides a Trump veto before 2027",
-     "url": "https://kalshi.com/markets/KXVETOOVERRIDE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 6.67,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-2895724": {
-   "title": "ADELA's 'Nicole Kidman' is Billboard #1 this month",
+  "pmus-3322644": {
+   "title": "Samantha Nazish wins the Denver mayor race",
    "platform": "polymarket_us",
-   "payout": 11.11,
-   "url": "https://polymarket.us/event/bilbrd-1song-any-12-22-2026?marketSlug=ccpc-bilbrd-1song-any-12-22-2026-nickid",
-   "category": "Entertainment",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2895724",
-     "title": "ADELA's 'Nicole Kidman' is Billboard #1 this month",
-     "url": "https://polymarket.us/event/bilbrd-1song-any-12-22-2026?marketSlug=ccpc-bilbrd-1song-any-12-22-2026-nickid",
-     "payout": 11.11,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-2110955": {
-   "title": "Oprah announces a presidential run before 2028",
-   "platform": "polymarket_us",
-   "payout": 14.29,
-   "url": "https://polymarket.us/event/uspres28-12-31-2027?marketSlug=cranc-uspres28-12-31-2027-oprwin",
+   "payout": 5.26,
+   "url": "https://polymarket.us/event/usmayor-denver-2027-04-06?marketSlug=usmayewc-usmayor-denver-2027-04-06-samnaz",
    "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-2110955",
-     "title": "Oprah announces a presidential run before 2028",
-     "url": "https://polymarket.us/event/uspres28-12-31-2027?marketSlug=cranc-uspres28-12-31-2027-oprwin",
-     "payout": 14.29,
+     "ticker": "pmus-3322644",
+     "title": "Samantha Nazish wins the Denver mayor race",
+     "url": "https://polymarket.us/event/usmayor-denver-2027-04-06?marketSlug=usmayewc-usmayor-denver-2027-04-06-samnaz",
+     "payout": 5.26,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXBTCPRICE-40000-26DEC06": {
-   "title": "Bitcoin drops below $40,000 next year",
-   "platform": "kalshi",
-   "payout": 20.0,
-   "url": "https://kalshi.com/markets/KXBTCPRICE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Crypto",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXBTCPRICE-40000-26DEC06",
-     "title": "Bitcoin drops below $40,000 next year",
-     "url": "https://kalshi.com/markets/KXBTCPRICE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 20.0,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "TESLACEOCHANGE-26": {
-   "title": "Elon is out as Tesla CEO before 2027",
-   "platform": "kalshi",
-   "payout": 33.33,
-   "url": "https://kalshi.com/markets/KXTESLACEOCHANGE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Companies",
-   "alts": {
-    "kalshi": {
-     "ticker": "TESLACEOCHANGE-26",
-     "title": "Elon is out as Tesla CEO before 2027",
-     "url": "https://kalshi.com/markets/KXTESLACEOCHANGE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 33.33,
-     "same": true,
-     "sim": 1.0
-    },
-    "polymarket_us": {
-     "ticker": "pmus-3161961",
-     "title": "Elon Musk Announced Out As Tesla CEO?: By December 31, 2027",
-     "url": "https://polymarket.us/event/elonmusk-tsla-ceo?marketSlug=apdc-elonmusk-tsla-ceo-2027-12-31",
-     "payout": 3.23,
-     "same": false,
-     "sim": 0.62
-    }
-   }
-  },
-  "pmus-1446315": {
-   "title": "Project Hail Mary wins Best Casting",
+  "pmus-2709053": {
+   "title": "Tate McRae's Housewife is the top global song of 2027",
    "platform": "polymarket_us",
-   "payout": 100.0,
-   "url": "https://polymarket.us/event/oscars-03-14-2027-bestcast?marketSlug=tac-oscars-03-14-2027-bestcast-prohai",
+   "payout": 10.0,
+   "url": "https://polymarket.us/event/sptfy-1-song-glbl-yr-2027?marketSlug=ccrc-sptfy-1-song-glbl-yr-2027-houwif",
+   "category": "Entertainment",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-2709053",
+     "title": "Tate McRae's Housewife is the top global song of 2027",
+     "url": "https://polymarket.us/event/sptfy-1-song-glbl-yr-2027?marketSlug=ccrc-sptfy-1-song-glbl-yr-2027-houwif",
+     "payout": 10.0,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-3322602": {
+   "title": "Julie Magill wins the Tampa mayor race",
+   "platform": "polymarket_us",
+   "payout": 12.5,
+   "url": "https://polymarket.us/event/usmayor-tampa-2027-03-02?marketSlug=usmayewc-usmayor-tampa-2027-03-02-julmag",
+   "category": "World",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-3322602",
+     "title": "Julie Magill wins the Tampa mayor race",
+     "url": "https://polymarket.us/event/usmayor-tampa-2027-03-02?marketSlug=usmayewc-usmayor-tampa-2027-03-02-julmag",
+     "payout": 12.5,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXMODELHIGH-27-1550-CLAU": {
+   "title": "Claude is first to hit 1550 on Text Arena",
+   "platform": "kalshi",
+   "payout": 25.0,
+   "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Science and Technology",
    "alts": {
+    "kalshi": {
+     "ticker": "KXMODELHIGH-27-1550-CLAU",
+     "title": "Claude is first to hit 1550 on Text Arena",
+     "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 25.0,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "MOON-27DEC31": {
+   "title": "NASA puts a person on the Moon before 2028",
+   "platform": "kalshi",
+   "payout": 34.48,
+   "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Science and Technology",
+   "alts": {
+    "kalshi": {
+     "ticker": "MOON-27DEC31",
+     "title": "NASA puts a person on the Moon before 2028",
+     "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 34.48,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-1885742": {
+   "title": "California gas tops $7.20 a gallon this year",
+   "platform": "polymarket_us",
+   "payout": 100.0,
+   "url": "https://polymarket.us/event/cagas-highc-20261027-20261231?marketSlug=aaagaspc-cagas-highc-20261027-20261231-gt7pt2000",
+   "category": "Other",
+   "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1446315",
-     "title": "Project Hail Mary wins Best Casting",
-     "url": "https://polymarket.us/event/oscars-03-14-2027-bestcast?marketSlug=tac-oscars-03-14-2027-bestcast-prohai",
+     "ticker": "pmus-1885742",
+     "title": "California gas tops $7.20 a gallon this year",
+     "url": "https://polymarket.us/event/cagas-highc-20261027-20261231?marketSlug=aaagaspc-cagas-highc-20261027-20261231-gt7pt2000",
      "payout": 100.0,
      "same": true,
      "sim": 1.0

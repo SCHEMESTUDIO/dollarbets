@@ -1,0 +1,596 @@
+{
+  "generated_at": "2026-12-08T07:31:05.232677+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 3,
+    "polymarket_us": 7,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "pmus-3095589",
+      "title": "Glen Powell hosts SNL next January",
+      "subtitle": "",
+      "payout": 2.04,
+      "tier": "green",
+      "quip": "i have seen Twisters four times and i am not proud of a single one",
+      "yes_price": "0.4900",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-14T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/snlhost-2027-01?marketSlug=phc-snlhost-2027-01-glepow",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "cold open is him shirtless, monologue is him shirtless, everybody goes home happy",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "i have seen Twisters four times and i am not proud of a single one",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "finally a host who can read a cue card and also look like that",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "hollywood's last functioning man",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "he'll do 2 sketches, 4 cameos, and one Please Don't Destroy",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "\"Studio 8H. wow. my mom's here. she's in the balcony. hi mom.\"",
+          "mode": 4,
+          "score": 6.5
+        },
+        {
+          "quip": "Lorne saw a jawline and cleared the entire January calendar",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "i'll say i'm watching live and then watch clips Sunday morning in bed",
+          "mode": 2,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3168361",
+      "title": "Snoop Dogg shows up to The Game Awards",
+      "subtitle": "",
+      "payout": 2.04,
+      "tier": "green",
+      "quip": "Geoff Keighley will introduce him for nine uninterrupted minutes",
+      "yes_price": "0.4900",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2026-12-18T04:59:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/tga-attend-2026-12-10?marketSlug=patc-tga-attend-2026-12-10-snodog",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "he presents an award, keeps the trophy, and nobody says a word about it",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "my whole relationship with gaming is watching Snoop lose at Madden on stream",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "Snoop attending a thing makes the thing 40% better, that's just physics",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "the man attends everything",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "\"shout out to the uh. the indie developers. y'all nasty. good nasty.\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "the Shaq of appearing at events that did not invite him",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "Geoff Keighley will introduce him for nine uninterrupted minutes",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "i would watch a four hour show where Snoop presents every single category",
+          "mode": 2,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXUCL1H-26DEC09ASKFEN-ASK",
+      "title": "LASK leads at halftime today",
+      "subtitle": "ASK vs FEN (Dec 9)",
+      "yes_sub_title": "LASK wins 1st Half",
+      "no_sub_title": "LASK wins 1st Half",
+      "payout": 3.33,
+      "tier": "yellow",
+      "quip": "Sturm Graz fans pretending they did not just check the score",
+      "yes_price": "0.3000",
+      "volume": 0.0,
+      "category": "Sports",
+      "close_time": "2026-12-11T20:00:00Z",
+      "url": "https://kalshi.com/markets/KXUCL1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 61.0,
+      "_specificity": 5,
+      "quip_alts": [
+        {
+          "quip": "Austrian football is the dollar store Bundesliga and i love it there",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "i have never said LASK out loud and today i will, repeatedly",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "Linz goes feral for 45 minutes then remembers the second half exists",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "halftime heroes, fulltime problems",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "up one at the break, down three at the whistle, a classic genre",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "winning exactly half a soccer game is the most honest thing in sports",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "\"and LASK go in ahead, surprising everyone in Linz, including LASK\"",
+          "mode": 4,
+          "score": 6.5
+        },
+        {
+          "quip": "Sturm Graz fans pretending they did not just check the score",
+          "mode": 7,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3104926",
+      "title": "ETH dips to $1,100 this month",
+      "subtitle": "",
+      "payout": 4.17,
+      "tier": "yellow",
+      "quip": "eleven hundred bucks. i survived 2018. i can survive a Tuesday",
+      "yes_price": "0.2400",
+      "volume": 0,
+      "category": "Crypto",
+      "close_time": "2027-01-01T05:30:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/eth-hit-l-m-2026-12?marketSlug=cpceth-eth-hit-l-m-2026-12-1100",
+      "platform": "polymarket_us",
+      "score": 50.0,
+      "quip_alts": [
+        {
+          "quip": "the crypto bros are quietly taking up running and calling it a reset",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "my cost basis is a crime scene and i still open the app at 3am",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "vitalik buys his own dip",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "eleven hundred bucks. i survived 2018. i can survive a Tuesday",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "like your buddy's band breaking up two weeks before the tour",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "ethereum: technically correct, perpetually losing, the Mensa club of money",
+          "mode": 7,
+          "score": 7.5
+        },
+        {
+          "quip": "cheap internet money is good actually, i'm buying one whole coin",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "\"we're still early,\" he says, sitting calmly in the burning room",
+          "mode": 8,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3322644",
+      "title": "Samantha Nazish wins the Denver mayor race",
+      "subtitle": "",
+      "payout": 5.26,
+      "tier": "yellow",
+      "quip": "Denver earned whatever happens next the day they installed that demon horse",
+      "yes_price": "0.1900",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-04-21T03:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/usmayor-denver-2027-04-06?marketSlug=usmayewc-usmayor-denver-2027-04-06-samnaz",
+      "platform": "polymarket_us",
+      "score": 40.0,
+      "quip_alts": [
+        {
+          "quip": "i have been to Denver exactly once and it was the airport",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "first act in office is a bike lane nobody asked for and i stand with her",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "mile high, low turnout",
+          "mode": 9,
+          "score": 4.5
+        },
+        {
+          "quip": "Denver earned whatever happens next the day they installed that demon horse",
+          "mode": 7,
+          "score": 9
+        },
+        {
+          "quip": "19 people in Denver can name the mayor and twelve of them are staff",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "city elections are the best sport nobody has ever watched",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "a mid major walking into Allen Fieldhouse and winning on a Tuesday",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "\"day one, we are finally doing something about the geese\"",
+          "mode": 4,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2709053",
+      "title": "Tate McRae's Housewife is the top global song of 2027",
+      "subtitle": "",
+      "payout": 10.0,
+      "tier": "orange",
+      "quip": "this is her Thunderstruck. it follows you into buildings",
+      "yes_price": "0.1000",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-12-16T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/sptfy-1-song-glbl-yr-2027?marketSlug=ccrc-sptfy-1-song-glbl-yr-2027-houwif",
+      "platform": "polymarket_us",
+      "score": 40.0,
+      "quip_alts": [
+        {
+          "quip": "my algorithm decided i'm a 19 year old girl and frankly it read me correctly",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "this plays in every Target, every gym, every Uber, until we beg for mercy",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "Canada keeps quietly running pop music and we just let it happen",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "sorry, song of the decade",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "10 streams a second and 9 of them are me at the squat rack",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "named a song Housewife and the actual Housewives see zero royalties, brutal",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "every guy who only listens to vinyl is about to have a rough year",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "this is her Thunderstruck. it follows you into buildings",
+          "mode": 6,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3322602",
+      "title": "Julie Magill wins the Tampa mayor race",
+      "subtitle": "",
+      "payout": 12.5,
+      "tier": "orange",
+      "quip": "inauguration at the Hard Rock, catered by a boat dealership, open bar",
+      "yes_price": "0.0800",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-03-17T03:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/usmayor-tampa-2027-03-02?marketSlug=usmayewc-usmayor-tampa-2027-03-02-julmag",
+      "platform": "polymarket_us",
+      "score": 50.0,
+      "quip_alts": [
+        {
+          "quip": "a city that is 40% parking lot and 60% humidity picks a leader",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "i've been to Tampa and i came back with notes and a sunburn",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "inauguration at the Hard Rock, catered by a boat dealership, open bar",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "Florida man, meet Florida mayor",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "8 percent of Tampa voted and 100 percent of Tampa complains by March",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "\"my first priority, honestly, is the Lightning parade route\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "a 12 seed winning in Dayton while nobody across the bridge notices",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "Florida local government is the most entertaining theater in this country",
+          "mode": 3,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "ticker": "KXMODELHIGH-27-1550-CLAU",
+      "title": "Claude is first to hit 1550 on Text Arena",
+      "subtitle": "Before 2027",
+      "yes_sub_title": "Claude",
+      "no_sub_title": "Claude",
+      "payout": 25.0,
+      "tier": "red",
+      "quip": "1550 was my SAT score too. we both peaked on a Saturday morning",
+      "yes_price": "0.0400",
+      "volume": 134706.12,
+      "category": "Science and Technology",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 127.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "i apologize to Claude every time i close the tab and i will not stop",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "Anthropic posts a safety blog and quietly dunks on everyone in paragraph nine",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "the polite one wins",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "1550 was my SAT score too. we both peaked on a Saturday morning",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "the Spurs of chatbots. no drama, no leaks, somehow sixty wins",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "\"You're absolutely right to push back. Anyway, i'm the best model alive now.\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "somewhere a Gemini engineer is face down on an office couch",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "rooting for the model that says sorry like it actually means it",
+          "mode": 3,
+          "score": 5.5
+        }
+      ]
+    },
+    {
+      "ticker": "MOON-27DEC31",
+      "title": "NASA puts a person on the Moon before 2028",
+      "subtitle": "Moon landing",
+      "yes_sub_title": "Before 2028",
+      "no_sub_title": "Before 2028",
+      "payout": 34.48,
+      "tier": "red",
+      "quip": "$34.48 is also what NASA pays for one bolt, so this all tracks",
+      "yes_price": "0.0290",
+      "volume": 236120.46,
+      "category": "Science and Technology",
+      "close_time": "2027-12-31T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 129.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "$34.48 is also what NASA pays for one bolt, so this all tracks",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "i am calling out of work that day and i'm warning my boss now",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "first words on the surface are a sponsor read and we clap anyway",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "Kubrick is dead so this time they have to actually go",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "we did this already, legends",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "Boeing has requested one additional extension and also more money",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "\"houston, be advised, there is already a Cybertruck parked up here\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "people standing on another rock is still the best thing we do",
+          "mode": 3,
+          "score": 5.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1885742",
+      "title": "California gas tops $7.20 a gallon this year",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "Mad Max opens exactly like this, at a Shell station outside Bakersfield",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-08T04:59:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/cagas-highc-20261027-20261231?marketSlug=aaagaspc-cagas-highc-20261027-20261231-gt7pt2000",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "$7.20 a gallon, $104 to fill a 2011 Civic that deserves none of it",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "i'm moving somewhere the gas is stupid cheap and the people are worse",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "Texans driving to the border just to photograph the sign and leave",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "bike lobby's finest hour",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "Californians will pay it, then post about gratitude and a morning routine",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "Whole Foods pricing on a liquid that smells like a lawnmower",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "the Prius guys have trained their entire lives for this moment",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "Mad Max opens exactly like this, at a Shell station outside Bakersfield",
+          "mode": 8,
+          "score": 9
+        }
+      ]
+    }
+  ]
+}
