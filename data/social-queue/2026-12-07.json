@@ -122,10 +122,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-09T02:51:36.669623+00:00",
+          "tweet_id": "2130495548956246299",
+          "reply_tweet_id": "2130495551846101113"
         },
         "telegram_channel": {
           "posted": false,
@@ -136,6 +136,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "38954087",
+        "page": "https://www.pexels.com/photo/wadi-rum-desert-landscape-with-sandstone-mountains-38954087/",
+        "photographer": "Lincoli Xavier",
+        "license": "Pexels License",
+        "phrases": [
+          "empty theater seats dusk",
+          "desert rocks night sky"
+        ],
+        "tokens": {
+          "input_tokens": 3854,
+          "output_tokens": 30
         }
       }
     }
