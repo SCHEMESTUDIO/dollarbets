@@ -1,170 +1,178 @@
 {
- "generated_at": "2026-12-08T07:31:05.232019+00:00",
+ "generated_at": "2026-12-09T06:31:36.452514+00:00",
  "markets": {
-  "pmus-3095589": {
-   "title": "Glen Powell hosts SNL next January",
+  "pmus-3319000": {
+   "title": "Solana closes green today",
    "platform": "polymarket_us",
-   "payout": 2.04,
-   "url": "https://polymarket.us/event/snlhost-2027-01?marketSlug=phc-snlhost-2027-01-glepow",
-   "category": "Entertainment",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3095589",
-     "title": "Glen Powell hosts SNL next January",
-     "url": "https://polymarket.us/event/snlhost-2027-01?marketSlug=phc-snlhost-2027-01-glepow",
-     "payout": 2.04,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3168361": {
-   "title": "Snoop Dogg shows up to The Game Awards",
-   "platform": "polymarket_us",
-   "payout": 2.04,
-   "url": "https://polymarket.us/event/tga-attend-2026-12-10?marketSlug=patc-tga-attend-2026-12-10-snodog",
-   "category": "Other",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3168361",
-     "title": "Snoop Dogg shows up to The Game Awards",
-     "url": "https://polymarket.us/event/tga-attend-2026-12-10?marketSlug=patc-tga-attend-2026-12-10-snodog",
-     "payout": 2.04,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXUCL1H-26DEC09ASKFEN-ASK": {
-   "title": "LASK leads at halftime today",
-   "platform": "kalshi",
-   "payout": 3.33,
-   "url": "https://kalshi.com/markets/KXUCL1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Sports",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXUCL1H-26DEC09ASKFEN-ASK",
-     "title": "LASK leads at halftime today",
-     "url": "https://kalshi.com/markets/KXUCL1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 3.33,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3104926": {
-   "title": "ETH dips to $1,100 this month",
-   "platform": "polymarket_us",
-   "payout": 4.17,
-   "url": "https://polymarket.us/event/eth-hit-l-m-2026-12?marketSlug=cpceth-eth-hit-l-m-2026-12-1100",
+   "payout": 2.22,
+   "url": "https://polymarket.us/event/sol-updown-1d-2026-12-08-2200z?marketSlug=cpcsol-sol-updown-1d-2026-12-08-2200z",
    "category": "Crypto",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3104926",
-     "title": "ETH dips to $1,100 this month",
-     "url": "https://polymarket.us/event/eth-hit-l-m-2026-12?marketSlug=cpceth-eth-hit-l-m-2026-12-1100",
+     "ticker": "pmus-3319000",
+     "title": "Solana closes green today",
+     "url": "https://polymarket.us/event/sol-updown-1d-2026-12-08-2200z?marketSlug=cpcsol-sol-updown-1d-2026-12-08-2200z",
+     "payout": 2.22,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-1446883": {
+   "title": "Dune: Part Three wins Best Sound",
+   "platform": "polymarket_us",
+   "payout": 2.33,
+   "url": "https://polymarket.us/event/oscars-03-14-2027-bestsound?marketSlug=tac-oscars-03-14-2027-bestsound-dunpar",
+   "category": "Entertainment",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-1446883",
+     "title": "Dune: Part Three wins Best Sound",
+     "url": "https://polymarket.us/event/oscars-03-14-2027-bestsound?marketSlug=tac-oscars-03-14-2027-bestsound-dunpar",
+     "payout": 2.33,
+     "same": true,
+     "sim": 1.0
+    },
+    "kalshi": {
+     "ticker": "KXMOVIEDELAYDUNEPT3-26DEC18",
+     "title": "Will Dune: Part Three be delayed?",
+     "url": "https://kalshi.com/markets/KXMOVIEDELAYDUNEPT3?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 100.0,
+     "same": false,
+     "sim": 0.43
+    }
+   }
+  },
+  "pmus-1131748": {
+   "title": "Tesla launches its own stablecoin by next year",
+   "platform": "polymarket_us",
+   "payout": 2.7,
+   "url": "https://polymarket.us/event/mag7-stablecoin-2026-12-31?marketSlug=tklc-mag7-stablecoin-2026-12-31-tesla",
+   "category": "Crypto",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-1131748",
+     "title": "Tesla launches its own stablecoin by next year",
+     "url": "https://polymarket.us/event/mag7-stablecoin-2026-12-31?marketSlug=tklc-mag7-stablecoin-2026-12-31-tesla",
+     "payout": 2.7,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-3089949": {
+   "title": "Hormuz ship traffic averages three plus this month",
+   "platform": "polymarket_us",
+   "payout": 4.17,
+   "url": "https://polymarket.us/event/hormuz-avgm-2027-01-31?marketSlug=stsc-hormuz-avgm-2027-01-31-ge3",
+   "category": "World",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-3089949",
+     "title": "Hormuz ship traffic averages three plus this month",
+     "url": "https://polymarket.us/event/hormuz-avgm-2027-01-31?marketSlug=stsc-hormuz-avgm-2027-01-31-ge3",
      "payout": 4.17,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3322644": {
-   "title": "Samantha Nazish wins the Denver mayor race",
-   "platform": "polymarket_us",
-   "payout": 5.26,
-   "url": "https://polymarket.us/event/usmayor-denver-2027-04-06?marketSlug=usmayewc-usmayor-denver-2027-04-06-samnaz",
-   "category": "World",
+  "KXUCL1HBTTS-26DEC09LFCFCP-BTTS": {
+   "title": "Liverpool and Porto both score in the first half",
+   "platform": "kalshi",
+   "payout": 4.35,
+   "url": "https://kalshi.com/markets/KXUCL1HBTTS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Sports",
    "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3322644",
-     "title": "Samantha Nazish wins the Denver mayor race",
-     "url": "https://polymarket.us/event/usmayor-denver-2027-04-06?marketSlug=usmayewc-usmayor-denver-2027-04-06-samnaz",
-     "payout": 5.26,
+    "kalshi": {
+     "ticker": "KXUCL1HBTTS-26DEC09LFCFCP-BTTS",
+     "title": "Liverpool and Porto both score in the first half",
+     "url": "https://kalshi.com/markets/KXUCL1HBTTS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 4.35,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-2709053": {
-   "title": "Tate McRae's Housewife is the top global song of 2027",
+  "pmus-2362218": {
+   "title": "Matthew Rhys wins a Golden Globe for Widows Bay",
    "platform": "polymarket_us",
-   "payout": 10.0,
-   "url": "https://polymarket.us/event/sptfy-1-song-glbl-yr-2027?marketSlug=ccrc-sptfy-1-song-glbl-yr-2027-houwif",
+   "payout": 4.76,
+   "url": "https://polymarket.us/event/globes-tvactmc-2027-01-10?marketSlug=tac-globes-tvactmc-2027-01-10-matrhy",
    "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-2709053",
-     "title": "Tate McRae's Housewife is the top global song of 2027",
-     "url": "https://polymarket.us/event/sptfy-1-song-glbl-yr-2027?marketSlug=ccrc-sptfy-1-song-glbl-yr-2027-houwif",
-     "payout": 10.0,
+     "ticker": "pmus-2362218",
+     "title": "Matthew Rhys wins a Golden Globe for Widows Bay",
+     "url": "https://polymarket.us/event/globes-tvactmc-2027-01-10?marketSlug=tac-globes-tvactmc-2027-01-10-matrhy",
+     "payout": 4.76,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3322602": {
-   "title": "Julie Magill wins the Tampa mayor race",
-   "platform": "polymarket_us",
-   "payout": 12.5,
-   "url": "https://polymarket.us/event/usmayor-tampa-2027-03-02?marketSlug=usmayewc-usmayor-tampa-2027-03-02-julmag",
-   "category": "World",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3322602",
-     "title": "Julie Magill wins the Tampa mayor race",
-     "url": "https://polymarket.us/event/usmayor-tampa-2027-03-02?marketSlug=usmayewc-usmayor-tampa-2027-03-02-julmag",
-     "payout": 12.5,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXMODELHIGH-27-1550-CLAU": {
-   "title": "Claude is first to hit 1550 on Text Arena",
+  "STARSHIPMARS-29DEC31": {
+   "title": "Starship puts humans on Mars before 2030",
    "platform": "kalshi",
-   "payout": 25.0,
-   "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Science and Technology",
+   "payout": 7.14,
+   "url": "https://kalshi.com/markets/KXSTARSHIPMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Companies",
    "alts": {
     "kalshi": {
-     "ticker": "KXMODELHIGH-27-1550-CLAU",
-     "title": "Claude is first to hit 1550 on Text Arena",
-     "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "ticker": "STARSHIPMARS-29DEC31",
+     "title": "Starship puts humans on Mars before 2030",
+     "url": "https://kalshi.com/markets/KXSTARSHIPMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 7.14,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXUAPFILES-26NOV23-26DEC15": {
+   "title": "Trump releases new UFO files this year",
+   "platform": "kalshi",
+   "payout": 7.14,
+   "url": "https://kalshi.com/markets/KXUAPFILES?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Politics",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXUAPFILES-26NOV23-26DEC15",
+     "title": "Trump releases new UFO files this year",
+     "url": "https://kalshi.com/markets/KXUAPFILES?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 7.14,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-3321011": {
+   "title": "Diesel tops $5.56 this week",
+   "platform": "polymarket_us",
+   "payout": 25.0,
+   "url": "https://polymarket.us/event/usdsl-week-2026-12-14?marketSlug=aaagaspc-usdsl-week-2026-12-14-gt5pt5600",
+   "category": "Other",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-3321011",
+     "title": "Diesel tops $5.56 this week",
+     "url": "https://polymarket.us/event/usdsl-week-2026-12-14?marketSlug=aaagaspc-usdsl-week-2026-12-14-gt5pt5600",
      "payout": 25.0,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "MOON-27DEC31": {
-   "title": "NASA puts a person on the Moon before 2028",
-   "platform": "kalshi",
-   "payout": 34.48,
-   "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Science and Technology",
-   "alts": {
-    "kalshi": {
-     "ticker": "MOON-27DEC31",
-     "title": "NASA puts a person on the Moon before 2028",
-     "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 34.48,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-1885742": {
-   "title": "California gas tops $7.20 a gallon this year",
+  "pmus-166129": {
+   "title": "Shehbaz Sharif is TIME Person of the Year",
    "platform": "polymarket_us",
    "payout": 100.0,
-   "url": "https://polymarket.us/event/cagas-highc-20261027-20261231?marketSlug=aaagaspc-cagas-highc-20261027-20261231-gt7pt2000",
+   "url": "https://polymarket.us/event/2026?marketSlug=tpoyc-2026-shesha",
    "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1885742",
-     "title": "California gas tops $7.20 a gallon this year",
-     "url": "https://polymarket.us/event/cagas-highc-20261027-20261231?marketSlug=aaagaspc-cagas-highc-20261027-20261231-gt7pt2000",
+     "ticker": "pmus-166129",
+     "title": "Shehbaz Sharif is TIME Person of the Year",
+     "url": "https://polymarket.us/event/2026?marketSlug=tpoyc-2026-shesha",
      "payout": 100.0,
      "same": true,
      "sim": 1.0

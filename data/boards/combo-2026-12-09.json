@@ -1,0 +1,435 @@
+{
+  "generated_at": "2026-12-09T06:32:30.021943+00:00",
+  "board_type": "combo-meal",
+  "board_name": "the combo meal",
+  "market_count": 10,
+  "source": "odds_api",
+  "tier_mix": {
+    "green": 10
+  },
+  "sport_mix": {
+    "Multi": 10
+  },
+  "board": [
+    {
+      "ticker": "PARLAY-5EDC7D98",
+      "title": "Michelle Montague wins + Vancouver Whitecaps FC wins",
+      "payout": 2.5,
+      "tier": "green",
+      "quip": "water is wet",
+      "yes_price": "0.40",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20086325-1576504721-2345720419&type=Single",
+      "sport": "mma_mixed_martial_arts",
+      "sport_display": "Multi",
+      "matchup": "Michelle Montague @ Jacqueline Cavalcanti + St. Louis City SC @ Vancouver Whitecaps FC",
+      "market_type": "2-leg parlay",
+      "american_odds": 150,
+      "implied_probability": 0.401,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Michelle Montague @ Jacqueline Cavalcanti",
+          "pick": "Michelle Montague wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "mma_mixed_martial_arts",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20086325-1576504721-2345720419&type=Single",
+          "commence_time": "2026-12-12T23:45:00Z"
+        },
+        {
+          "matchup": "St. Louis City SC @ Vancouver Whitecaps FC",
+          "pick": "Vancouver Whitecaps FC wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "soccer_usa_mls",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=2:7925411-208847009-815008540&type=Single",
+          "commence_time": "2026-12-13T02:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-12T23:45:00Z"
+    },
+    {
+      "ticker": "PARLAY-FCC3DE08",
+      "title": "Appalachian State Mountaineers wins + Vancouver Whitecaps FC wins",
+      "payout": 2.52,
+      "tier": "green",
+      "quip": "the fundamentals",
+      "yes_price": "0.40",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52330-4926896-8291260&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Appalachian State Mountaineers @ Middle Tennessee Blue Raiders + St. Louis City SC @ Vancouver Whitecaps FC",
+      "market_type": "2-leg parlay",
+      "american_odds": 152,
+      "implied_probability": 0.396,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Appalachian State Mountaineers @ Middle Tennessee Blue Raiders",
+          "pick": "Appalachian State Mountaineers wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52330-4926896-8291260&type=Single",
+          "commence_time": "2026-12-21T16:00:00Z"
+        },
+        {
+          "matchup": "St. Louis City SC @ Vancouver Whitecaps FC",
+          "pick": "Vancouver Whitecaps FC wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "soccer_usa_mls",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=2:7925411-208847009-815008540&type=Single",
+          "commence_time": "2026-12-13T02:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-13T02:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-AE5F25DC",
+      "title": "Liberty Flames wins + Vancouver Whitecaps FC wins",
+      "payout": 2.55,
+      "tier": "green",
+      "quip": "the safe bet",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Liberty Flames @ New Mexico Lobos + St. Louis City SC @ Vancouver Whitecaps FC",
+      "market_type": "2-leg parlay",
+      "american_odds": 155,
+      "implied_probability": 0.391,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Liberty Flames @ New Mexico Lobos",
+          "pick": "Liberty Flames wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+          "commence_time": "2026-12-24T02:00:00Z"
+        },
+        {
+          "matchup": "St. Louis City SC @ Vancouver Whitecaps FC",
+          "pick": "Vancouver Whitecaps FC wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "soccer_usa_mls",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=2:7925411-208847009-815008540&type=Single",
+          "commence_time": "2026-12-13T02:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-13T02:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-EAF89A1B",
+      "title": "Toledo Rockets wins + Vancouver Whitecaps FC wins",
+      "payout": 2.55,
+      "tier": "green",
+      "quip": "paint drying, but profitable",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20174728-1585480001-2369641979&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Eastern Michigan Eagles @ Toledo Rockets + St. Louis City SC @ Vancouver Whitecaps FC",
+      "market_type": "2-leg parlay",
+      "american_odds": 155,
+      "implied_probability": 0.391,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Eastern Michigan Eagles @ Toledo Rockets",
+          "pick": "Toledo Rockets wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20174728-1585480001-2369641979&type=Single",
+          "commence_time": "2026-12-10T00:00:00Z"
+        },
+        {
+          "matchup": "St. Louis City SC @ Vancouver Whitecaps FC",
+          "pick": "Vancouver Whitecaps FC wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "soccer_usa_mls",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=2:7925411-208847009-815008540&type=Single",
+          "commence_time": "2026-12-13T02:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-10T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-43736D42",
+      "title": "Toronto Maple Leafs +1.5 + Vancouver Whitecaps FC wins",
+      "payout": 2.55,
+      "tier": "green",
+      "quip": "tuesday energy",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20134222-1581994620-2360396896&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Toronto Maple Leafs @ Dallas Stars + St. Louis City SC @ Vancouver Whitecaps FC",
+      "market_type": "2-leg parlay",
+      "american_odds": 155,
+      "implied_probability": 0.391,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Toronto Maple Leafs @ Dallas Stars",
+          "pick": "Toronto Maple Leafs +1.5",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20134222-1581994620-2360396896&type=Single",
+          "commence_time": "2026-12-10T00:40:00Z"
+        },
+        {
+          "matchup": "St. Louis City SC @ Vancouver Whitecaps FC",
+          "pick": "Vancouver Whitecaps FC wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "soccer_usa_mls",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=2:7925411-208847009-815008540&type=Single",
+          "commence_time": "2026-12-13T02:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-10T00:40:00Z"
+    },
+    {
+      "ticker": "PARLAY-268ADD85",
+      "title": "Appalachian State Mountaineers wins + Michelle Montague wins",
+      "payout": 2.55,
+      "tier": "green",
+      "quip": "the fundamentals",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52330-4926896-8291260&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Appalachian State Mountaineers @ Middle Tennessee Blue Raiders + Michelle Montague @ Jacqueline Cavalcanti",
+      "market_type": "2-leg parlay",
+      "american_odds": 155,
+      "implied_probability": 0.392,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Appalachian State Mountaineers @ Middle Tennessee Blue Raiders",
+          "pick": "Appalachian State Mountaineers wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52330-4926896-8291260&type=Single",
+          "commence_time": "2026-12-21T16:00:00Z"
+        },
+        {
+          "matchup": "Michelle Montague @ Jacqueline Cavalcanti",
+          "pick": "Michelle Montague wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "mma_mixed_martial_arts",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20086325-1576504721-2345720419&type=Single",
+          "commence_time": "2026-12-12T23:45:00Z"
+        }
+      ],
+      "close_time": "2026-12-12T23:45:00Z"
+    },
+    {
+      "ticker": "PARLAY-CBF3ADBF",
+      "title": "Liberty Flames wins + Michelle Montague wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "steady hands",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Liberty Flames @ New Mexico Lobos + Michelle Montague @ Jacqueline Cavalcanti",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.387,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Liberty Flames @ New Mexico Lobos",
+          "pick": "Liberty Flames wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+          "commence_time": "2026-12-24T02:00:00Z"
+        },
+        {
+          "matchup": "Michelle Montague @ Jacqueline Cavalcanti",
+          "pick": "Michelle Montague wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "mma_mixed_martial_arts",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20086325-1576504721-2345720419&type=Single",
+          "commence_time": "2026-12-12T23:45:00Z"
+        }
+      ],
+      "close_time": "2026-12-12T23:45:00Z"
+    },
+    {
+      "ticker": "PARLAY-17B66E86",
+      "title": "Toledo Rockets wins + Michelle Montague wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "business as usual",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20174728-1585480001-2369641979&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Eastern Michigan Eagles @ Toledo Rockets + Michelle Montague @ Jacqueline Cavalcanti",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.387,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Eastern Michigan Eagles @ Toledo Rockets",
+          "pick": "Toledo Rockets wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20174728-1585480001-2369641979&type=Single",
+          "commence_time": "2026-12-10T00:00:00Z"
+        },
+        {
+          "matchup": "Michelle Montague @ Jacqueline Cavalcanti",
+          "pick": "Michelle Montague wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "mma_mixed_martial_arts",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20086325-1576504721-2345720419&type=Single",
+          "commence_time": "2026-12-12T23:45:00Z"
+        }
+      ],
+      "close_time": "2026-12-10T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-82851E4C",
+      "title": "Toronto Maple Leafs +1.5 + Michelle Montague wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "tuesday energy",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20134222-1581994620-2360396896&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Toronto Maple Leafs @ Dallas Stars + Michelle Montague @ Jacqueline Cavalcanti",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.387,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Toronto Maple Leafs @ Dallas Stars",
+          "pick": "Toronto Maple Leafs +1.5",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20134222-1581994620-2360396896&type=Single",
+          "commence_time": "2026-12-10T00:40:00Z"
+        },
+        {
+          "matchup": "Michelle Montague @ Jacqueline Cavalcanti",
+          "pick": "Michelle Montague wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "mma_mixed_martial_arts",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20086325-1576504721-2345720419&type=Single",
+          "commence_time": "2026-12-12T23:45:00Z"
+        }
+      ],
+      "close_time": "2026-12-10T00:40:00Z"
+    },
+    {
+      "ticker": "PARLAY-8BF8242E",
+      "title": "UCF Knights wins + Vancouver Whitecaps FC wins",
+      "payout": 2.59,
+      "tier": "green",
+      "quip": "paint drying, but profitable",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Minnesota Golden Gophers @ UCF Knights + St. Louis City SC @ Vancouver Whitecaps FC",
+      "market_type": "2-leg parlay",
+      "american_odds": 159,
+      "implied_probability": 0.387,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Minnesota Golden Gophers @ UCF Knights",
+          "pick": "UCF Knights wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+          "commence_time": "2026-12-27T00:30:00Z"
+        },
+        {
+          "matchup": "St. Louis City SC @ Vancouver Whitecaps FC",
+          "pick": "Vancouver Whitecaps FC wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "soccer_usa_mls",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=2:7925411-208847009-815008540&type=Single",
+          "commence_time": "2026-12-13T02:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-13T02:00:00Z"
+    }
+  ]
+}
