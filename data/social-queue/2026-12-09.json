@@ -25,10 +25,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-10T14:43:30.180573+00:00",
+          "tweet_id": "2131037091153039733",
+          "reply_tweet_id": "2131037092826481127"
         },
         "telegram_channel": {
           "posted": false,
@@ -39,6 +39,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "19984928",
+        "page": "https://www.pexels.com/photo/viaduct-over-roads-in-birds-eye-view-19984928/",
+        "photographer": "Joem Castillo",
+        "license": "Pexels License",
+        "phrases": [
+          "empty charging station night",
+          "desert highway dusk"
+        ],
+        "tokens": {
+          "input_tokens": 4091,
+          "output_tokens": 26
         }
       }
     },
