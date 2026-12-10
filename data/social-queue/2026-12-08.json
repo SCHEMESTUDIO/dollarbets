@@ -135,10 +135,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-10T07:04:20.345578+00:00",
+          "tweet_id": "2130921538870211039",
+          "reply_tweet_id": "2130921540426354730"
         },
         "telegram_channel": {
           "posted": false,
@@ -149,6 +149,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "openverse",
+        "id": "8a9d26ee-407d-458d-831f-3693fbafed53",
+        "page": "https://wordpress.org/photos/photo/306290c3e9/",
+        "photographer": "Bharat Kambariya",
+        "license": "CC0 1.0",
+        "phrases": [
+          "empty gas station night",
+          "desert highway dusk"
+        ],
+        "tokens": {
+          "input_tokens": 8296,
+          "output_tokens": 36
         }
       }
     }
