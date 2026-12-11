@@ -80,10 +80,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-11T08:37:56.495027+00:00",
+          "tweet_id": "2131307482521739432",
+          "reply_tweet_id": "2131307484174324029"
         },
         "telegram_channel": {
           "posted": false,
@@ -94,6 +94,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "12147942",
+        "page": "https://www.pexels.com/photo/dramatic-view-of-shipwreck-in-shallows-12147942/",
+        "photographer": "chris clark",
+        "license": "Pexels License",
+        "phrases": [
+          "coastal highway cliffs dusk",
+          "empty freeway overpass night"
+        ],
+        "tokens": {
+          "input_tokens": 3629,
+          "output_tokens": 34
         }
       }
     },
