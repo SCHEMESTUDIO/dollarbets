@@ -1,0 +1,597 @@
+{
+  "generated_at": "2026-12-11T01:09:54.292401+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 4,
+    "polymarket_us": 6,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "pmus-3226424",
+      "title": "Meta guides 2027 capex above $235 billion",
+      "subtitle": "",
+      "payout": 2.04,
+      "tier": "green",
+      "quip": "$235 billion to show me the same mattress ad nine times in a row",
+      "yes_price": "0.4900",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-02-11T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/meta-fy27capexg-2027-01-27-above?marketSlug=kpic-meta-fy27capexg-2027-01-27-above-235b",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "Zuck buys every GPU on earth and a few still on the boat",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "my 401k and i have quietly agreed to stop discussing this",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "$235 billion to show me the same mattress ad nine times in a row",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "capex go brrr",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "he's building the Death Star and filing it under server costs",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "genuinely love a guy whose shopping list now includes nuclear plants",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "\"we are going to need more electricity. all of it. the electricity\"",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "like a Dodgers payroll if the Dodgers also owned the sun",
+          "mode": 6,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3095600",
+      "title": "Jason Momoa hosts SNL next January",
+      "subtitle": "",
+      "payout": 2.04,
+      "tier": "green",
+      "quip": "hosting SNL is the Pro Bowl of being famous",
+      "yes_price": "0.4900",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-14T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/snlhost-2027-01?marketSlug=phc-snlhost-2027-01-jasmom",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "three sketches where the shirt comes off and one where he plays a lamp",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "i watch the monologue, i fall asleep, i see the clips Monday",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "Aquaman in a Lorne Michaels suit is honestly all i've ever wanted",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "shirtless by sketch two",
+          "mode": 9,
+          "score": 8.5
+        },
+        {
+          "quip": "he has hosted before and i remember zero jokes and all of the hair",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "hosting SNL is the Pro Bowl of being famous",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "\"ALOHA, i'm Jason Momoa and we have a great show tonight\"",
+          "mode": 4,
+          "score": 6
+        },
+        {
+          "quip": "Khal Drogo doing a Please Don't Destroy bit about an office printer",
+          "mode": 8,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1450159",
+      "title": "What We Leave Behind lands an Oscar nomination",
+      "subtitle": "",
+      "payout": 2.33,
+      "tier": "green",
+      "quip": "47 people have seen this film and 12 of them made it",
+      "yes_price": "0.4300",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-05T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/oscars-nom-bstanimshort-2027-01-21?marketSlug=tac-oscars-nom-bstanimshort-2027-01-21-whawe",
+      "platform": "polymarket_us",
+      "score": 33.0,
+      "quip_alts": [
+        {
+          "quip": "i have never seen an animated short and i'm about to be insufferable",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "eleven minutes of watercolor grief and i'm crying into a Tuesday burrito",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "animated shorts are the mid-major conference of the entire ceremony",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "the bathroom break category",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "47 people have seen this film and 12 of them made it",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "the Pixar lamp at home, not nominated, seething into its cord",
+          "mode": 8,
+          "score": 6.5
+        },
+        {
+          "quip": "\"it's about memory, and loss, and a bird\". it is always a bird",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "the losing four shorts go back to teaching at CalArts on Monday",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2110993",
+      "title": "Jared Polis announces a presidential run",
+      "subtitle": "",
+      "payout": 3.23,
+      "tier": "yellow",
+      "quip": "Denver airport conspiracy guys already have the chart drawn up",
+      "yes_price": "0.3100",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2028-01-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/uspres28-12-31-2027?marketSlug=cranc-uspres28-12-31-2027-jarpol",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "i had to look up which state and i'm not proud of that",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "launches in a fleece vest with a mountain behind him, obviously",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "every governor gets one news cycle of thinking he's the main character",
+          "mode": 6,
+          "score": 7
+        },
+        {
+          "quip": "the fleece vest primary",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "Veep had this exact man and he polled at two percent",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "that's a $3.23 payout, roughly what Colorado will spend covering it",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "pro any president who already legalized everything in one state first",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "Denver airport conspiracy guys already have the chart drawn up",
+          "mode": 7,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXLIGUE11H-26DEC12ANGRCS-ANG",
+      "title": "Angers wins the first half today",
+      "subtitle": "ANG vs RCS (Dec 12)",
+      "yes_sub_title": "Angers wins 1st Half",
+      "no_sub_title": "Angers wins 1st Half",
+      "payout": 4.17,
+      "tier": "yellow",
+      "quip": "Ligue 1 before noon is the purest substance available in this country",
+      "yes_price": "0.2400",
+      "volume": 0.0,
+      "category": "Sports",
+      "close_time": "2026-12-14T19:45:00Z",
+      "url": "https://kalshi.com/markets/KXLIGUE11H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 64.0,
+      "_specificity": 5,
+      "quip_alts": [
+        {
+          "quip": "a French side up at the break is a kicker going five for five in warmups",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "i cannot name one Angers player and i am yelling at my phone",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "45 minutes of joy",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "goal in the 12th, then everybody sits in the box until the whistle",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "Ligue 1 before noon is the purest substance available in this country",
+          "mode": 3,
+          "score": 8.5
+        },
+        {
+          "quip": "halftime lead, BELIEVE sign, the whole Ted Lasso starter kit",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "one goal, 31 fouls, zero shots after the 20th minute",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "somewhere the other fanbase is already blaming a linesman by name",
+          "mode": 7,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXEARTHQUAKECALIFORNIA-28DEC",
+      "title": "California gets an 8.0 earthquake in 2028",
+      "subtitle": "In 2028",
+      "yes_sub_title": "8.0+ in 2028",
+      "no_sub_title": "8.0+ in 2028",
+      "payout": 5.0,
+      "tier": "yellow",
+      "quip": "Malibu finally becomes affordable for the rest of us",
+      "yes_price": "0.2000",
+      "volume": 1.93,
+      "category": "Climate and Weather",
+      "close_time": "2029-01-08T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXEARTHQUAKECALIFORNIA?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 59.0,
+      "_specificity": 10,
+      "quip_alts": [
+        {
+          "quip": "my go-bag has three granola bars from 2019 and a dead flashlight",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "ground splits open and a guy immediately films it vertically",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "Malibu finally becomes affordable for the rest of us",
+          "mode": 7,
+          "score": 9
+        },
+        {
+          "quip": "San Andreas finally commits",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "The Rock flying a helicopter through a skyline for no stated reason",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "those plates have been sitting on this since 1857 and they are patient",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "geology is the last thing on earth still running its own schedule",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "like a Lakers fire sale except it's the actual crust of the planet",
+          "mode": 6,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXTRDBAN-25DEC31-27",
+      "title": "Congress bans its own stock trading by next year",
+      "subtitle": "Before Jan 21, 2029",
+      "yes_sub_title": "Before Jan 1, 2027",
+      "no_sub_title": "Before 2027",
+      "payout": 13.33,
+      "tier": "orange",
+      "quip": "\"we have to pass it to find out what's in my portfolio\"",
+      "yes_price": "0.0750",
+      "volume": 261895.74,
+      "category": "Politics",
+      "close_time": "2027-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXTRDBAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 134.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "a lot of congressional spouses are about to get very interested in trading",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i would like to formally apologize to the institution i've been dragging",
+          "mode": 2,
+          "score": 6
+        },
+        {
+          "quip": "\"we have to pass it to find out what's in my portfolio\"",
+          "mode": 4,
+          "score": 9
+        },
+        {
+          "quip": "turkeys voting for Thanksgiving",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "a 13 dollar payout says the semiconductor positions survive the markup",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "like asking the NCAA to pay players, which took them a hundred years",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "if this actually happens i'm buying a flag for my porch, sincerely",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "Office Space energy except the printer they beat up is a Nvidia position",
+          "mode": 8,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "KXMODELHIGH-27-1550-CLAU",
+      "title": "Claude is first to hit 1550 on Text Arena",
+      "subtitle": "Before 2027",
+      "yes_sub_title": "Claude",
+      "no_sub_title": "Claude",
+      "payout": 14.29,
+      "tier": "orange",
+      "quip": "1550 is also my credit score after the year i just had",
+      "yes_price": "0.0700",
+      "volume": 138915.06,
+      "category": "Science and Technology",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 122.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "my unlicensed therapist finally gets some institutional recognition",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "wins the belt and immediately writes a careful apology for winning it",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "the polite one taking the title is actually a lovely story",
+          "mode": 3,
+          "score": 5.5
+        },
+        {
+          "quip": "the nerd wins one",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "this is the Spurs going 62-20 while everybody watches the Lakers",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "\"i want to be thoughtful here. i am number one\"",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "1550 is also my credit score after the year i just had",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "Ned Flanders beating Homer at arm wrestling and feeling bad about it",
+          "mode": 8,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1323219",
+      "title": "Wages beat inflation next year",
+      "subtitle": "",
+      "payout": 33.33,
+      "tier": "red",
+      "quip": "this is the Jets making the playoffs, but for your direct deposit",
+      "yes_price": "0.0300",
+      "volume": 0,
+      "category": "Sports",
+      "close_time": "2027-01-28T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/usrealwage-v-infl-2026?marketSlug=rahec-usrealwage-v-infl-2026-yes",
+      "platform": "polymarket_us",
+      "score": 55.0,
+      "quip_alts": [
+        {
+          "quip": "i'll believe it when my grocery receipt stops resembling a car payment",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "guy gets a 4% raise and buys a boat he has nowhere to dock",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "raise lands, rent follows",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "my raise was 3% and my landlord somehow knew within the hour",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "this is the Jets making the playoffs, but for your direct deposit",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "boomers typing just work harder from a house that cost forty grand",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "fully rooting for the American worker here, pom poms out, voice gone",
+          "mode": 3,
+          "score": 5.5
+        },
+        {
+          "quip": "Michael Scott declaring bankruptcy at it, loudly, changing nothing",
+          "mode": 8,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3118267",
+      "title": "Alaska diesel tops $5.90 this month",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "like resort fees for a place actively trying to kill you",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-08T04:59:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/akdsl-month-2026-12-31?marketSlug=aaagaspc-akdsl-month-2026-12-31-gt5pt9000",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "i do not own a diesel and i am personally furious about this",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "a guy in Fairbanks starts a podcast about it and i subscribe instantly",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "$5.90 a gallon and the gallon arrives partially frozen",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "trucks idling all winter",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "like resort fees for a place actively trying to kill you",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "Ice Road Truckers except the twist at the end is an invoice",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "diesel up there isn't fuel, it's a currency with a wind chill",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "the Lower 48 forgets Alaska exists until a pipeline sneezes",
+          "mode": 7,
+          "score": 7.5
+        }
+      ]
+    }
+  ]
+}

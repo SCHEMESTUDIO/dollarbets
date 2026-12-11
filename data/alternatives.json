@@ -1,181 +1,189 @@
 {
- "generated_at": "2026-12-09T06:31:36.452514+00:00",
+ "generated_at": "2026-12-11T01:09:54.291651+00:00",
  "markets": {
-  "pmus-3319000": {
-   "title": "Solana closes green today",
+  "pmus-3226424": {
+   "title": "Meta guides 2027 capex above $235 billion",
    "platform": "polymarket_us",
-   "payout": 2.22,
-   "url": "https://polymarket.us/event/sol-updown-1d-2026-12-08-2200z?marketSlug=cpcsol-sol-updown-1d-2026-12-08-2200z",
-   "category": "Crypto",
+   "payout": 2.04,
+   "url": "https://polymarket.us/event/meta-fy27capexg-2027-01-27-above?marketSlug=kpic-meta-fy27capexg-2027-01-27-above-235b",
+   "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3319000",
-     "title": "Solana closes green today",
-     "url": "https://polymarket.us/event/sol-updown-1d-2026-12-08-2200z?marketSlug=cpcsol-sol-updown-1d-2026-12-08-2200z",
-     "payout": 2.22,
+     "ticker": "pmus-3226424",
+     "title": "Meta guides 2027 capex above $235 billion",
+     "url": "https://polymarket.us/event/meta-fy27capexg-2027-01-27-above?marketSlug=kpic-meta-fy27capexg-2027-01-27-above-235b",
+     "payout": 2.04,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-1446883": {
-   "title": "Dune: Part Three wins Best Sound",
+  "pmus-3095600": {
+   "title": "Jason Momoa hosts SNL next January",
    "platform": "polymarket_us",
-   "payout": 2.33,
-   "url": "https://polymarket.us/event/oscars-03-14-2027-bestsound?marketSlug=tac-oscars-03-14-2027-bestsound-dunpar",
+   "payout": 2.04,
+   "url": "https://polymarket.us/event/snlhost-2027-01?marketSlug=phc-snlhost-2027-01-jasmom",
    "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1446883",
-     "title": "Dune: Part Three wins Best Sound",
-     "url": "https://polymarket.us/event/oscars-03-14-2027-bestsound?marketSlug=tac-oscars-03-14-2027-bestsound-dunpar",
+     "ticker": "pmus-3095600",
+     "title": "Jason Momoa hosts SNL next January",
+     "url": "https://polymarket.us/event/snlhost-2027-01?marketSlug=phc-snlhost-2027-01-jasmom",
+     "payout": 2.04,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-1450159": {
+   "title": "What We Leave Behind lands an Oscar nomination",
+   "platform": "polymarket_us",
+   "payout": 2.33,
+   "url": "https://polymarket.us/event/oscars-nom-bstanimshort-2027-01-21?marketSlug=tac-oscars-nom-bstanimshort-2027-01-21-whawe",
+   "category": "Entertainment",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-1450159",
+     "title": "What We Leave Behind lands an Oscar nomination",
+     "url": "https://polymarket.us/event/oscars-nom-bstanimshort-2027-01-21?marketSlug=tac-oscars-nom-bstanimshort-2027-01-21-whawe",
      "payout": 2.33,
      "same": true,
      "sim": 1.0
-    },
-    "kalshi": {
-     "ticker": "KXMOVIEDELAYDUNEPT3-26DEC18",
-     "title": "Will Dune: Part Three be delayed?",
-     "url": "https://kalshi.com/markets/KXMOVIEDELAYDUNEPT3?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 100.0,
-     "same": false,
-     "sim": 0.43
     }
    }
   },
-  "pmus-1131748": {
-   "title": "Tesla launches its own stablecoin by next year",
+  "pmus-2110993": {
+   "title": "Jared Polis announces a presidential run",
    "platform": "polymarket_us",
-   "payout": 2.7,
-   "url": "https://polymarket.us/event/mag7-stablecoin-2026-12-31?marketSlug=tklc-mag7-stablecoin-2026-12-31-tesla",
-   "category": "Crypto",
+   "payout": 3.23,
+   "url": "https://polymarket.us/event/uspres28-12-31-2027?marketSlug=cranc-uspres28-12-31-2027-jarpol",
+   "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1131748",
-     "title": "Tesla launches its own stablecoin by next year",
-     "url": "https://polymarket.us/event/mag7-stablecoin-2026-12-31?marketSlug=tklc-mag7-stablecoin-2026-12-31-tesla",
-     "payout": 2.7,
+     "ticker": "pmus-2110993",
+     "title": "Jared Polis announces a presidential run",
+     "url": "https://polymarket.us/event/uspres28-12-31-2027?marketSlug=cranc-uspres28-12-31-2027-jarpol",
+     "payout": 3.23,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3089949": {
-   "title": "Hormuz ship traffic averages three plus this month",
-   "platform": "polymarket_us",
+  "KXLIGUE11H-26DEC12ANGRCS-ANG": {
+   "title": "Angers wins the first half today",
+   "platform": "kalshi",
    "payout": 4.17,
-   "url": "https://polymarket.us/event/hormuz-avgm-2027-01-31?marketSlug=stsc-hormuz-avgm-2027-01-31-ge3",
-   "category": "World",
+   "url": "https://kalshi.com/markets/KXLIGUE11H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Sports",
    "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3089949",
-     "title": "Hormuz ship traffic averages three plus this month",
-     "url": "https://polymarket.us/event/hormuz-avgm-2027-01-31?marketSlug=stsc-hormuz-avgm-2027-01-31-ge3",
+    "kalshi": {
+     "ticker": "KXLIGUE11H-26DEC12ANGRCS-ANG",
+     "title": "Angers wins the first half today",
+     "url": "https://kalshi.com/markets/KXLIGUE11H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
      "payout": 4.17,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXUCL1HBTTS-26DEC09LFCFCP-BTTS": {
-   "title": "Liverpool and Porto both score in the first half",
+  "KXEARTHQUAKECALIFORNIA-28DEC": {
+   "title": "California gets an 8.0 earthquake in 2028",
    "platform": "kalshi",
-   "payout": 4.35,
-   "url": "https://kalshi.com/markets/KXUCL1HBTTS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Sports",
+   "payout": 5.0,
+   "url": "https://kalshi.com/markets/KXEARTHQUAKECALIFORNIA?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Climate and Weather",
    "alts": {
     "kalshi": {
-     "ticker": "KXUCL1HBTTS-26DEC09LFCFCP-BTTS",
-     "title": "Liverpool and Porto both score in the first half",
-     "url": "https://kalshi.com/markets/KXUCL1HBTTS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 4.35,
+     "ticker": "KXEARTHQUAKECALIFORNIA-28DEC",
+     "title": "California gets an 8.0 earthquake in 2028",
+     "url": "https://kalshi.com/markets/KXEARTHQUAKECALIFORNIA?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 5.0,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-2362218": {
-   "title": "Matthew Rhys wins a Golden Globe for Widows Bay",
-   "platform": "polymarket_us",
-   "payout": 4.76,
-   "url": "https://polymarket.us/event/globes-tvactmc-2027-01-10?marketSlug=tac-globes-tvactmc-2027-01-10-matrhy",
-   "category": "Entertainment",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2362218",
-     "title": "Matthew Rhys wins a Golden Globe for Widows Bay",
-     "url": "https://polymarket.us/event/globes-tvactmc-2027-01-10?marketSlug=tac-globes-tvactmc-2027-01-10-matrhy",
-     "payout": 4.76,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "STARSHIPMARS-29DEC31": {
-   "title": "Starship puts humans on Mars before 2030",
+  "KXTRDBAN-25DEC31-27": {
+   "title": "Congress bans its own stock trading by next year",
    "platform": "kalshi",
-   "payout": 7.14,
-   "url": "https://kalshi.com/markets/KXSTARSHIPMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Companies",
-   "alts": {
-    "kalshi": {
-     "ticker": "STARSHIPMARS-29DEC31",
-     "title": "Starship puts humans on Mars before 2030",
-     "url": "https://kalshi.com/markets/KXSTARSHIPMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 7.14,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXUAPFILES-26NOV23-26DEC15": {
-   "title": "Trump releases new UFO files this year",
-   "platform": "kalshi",
-   "payout": 7.14,
-   "url": "https://kalshi.com/markets/KXUAPFILES?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "payout": 13.33,
+   "url": "https://kalshi.com/markets/KXTRDBAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Politics",
    "alts": {
     "kalshi": {
-     "ticker": "KXUAPFILES-26NOV23-26DEC15",
-     "title": "Trump releases new UFO files this year",
-     "url": "https://kalshi.com/markets/KXUAPFILES?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 7.14,
+     "ticker": "KXTRDBAN-25DEC31-27",
+     "title": "Congress bans its own stock trading by next year",
+     "url": "https://kalshi.com/markets/KXTRDBAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 13.33,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3321011": {
-   "title": "Diesel tops $5.56 this week",
+  "KXMODELHIGH-27-1550-CLAU": {
+   "title": "Claude is first to hit 1550 on Text Arena",
+   "platform": "kalshi",
+   "payout": 14.29,
+   "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Science and Technology",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXMODELHIGH-27-1550-CLAU",
+     "title": "Claude is first to hit 1550 on Text Arena",
+     "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 14.29,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-1323219": {
+   "title": "Wages beat inflation next year",
    "platform": "polymarket_us",
-   "payout": 25.0,
-   "url": "https://polymarket.us/event/usdsl-week-2026-12-14?marketSlug=aaagaspc-usdsl-week-2026-12-14-gt5pt5600",
-   "category": "Other",
+   "payout": 33.33,
+   "url": "https://polymarket.us/event/usrealwage-v-infl-2026?marketSlug=rahec-usrealwage-v-infl-2026-yes",
+   "category": "Sports",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3321011",
-     "title": "Diesel tops $5.56 this week",
-     "url": "https://polymarket.us/event/usdsl-week-2026-12-14?marketSlug=aaagaspc-usdsl-week-2026-12-14-gt5pt5600",
-     "payout": 25.0,
+     "ticker": "pmus-1323219",
+     "title": "Wages beat inflation next year",
+     "url": "https://polymarket.us/event/usrealwage-v-infl-2026?marketSlug=rahec-usrealwage-v-infl-2026-yes",
+     "payout": 33.33,
      "same": true,
      "sim": 1.0
+    },
+    "kalshi": {
+     "ticker": "KXWAGESBEAT-27JAN13-T0.0",
+     "title": "Will wages beat inflation in 2026?",
+     "url": "https://kalshi.com/markets/KXWAGESBEAT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 12.5,
+     "same": false,
+     "sim": 0.75
     }
    }
   },
-  "pmus-166129": {
-   "title": "Shehbaz Sharif is TIME Person of the Year",
+  "pmus-3118267": {
+   "title": "Alaska diesel tops $5.90 this month",
    "platform": "polymarket_us",
    "payout": 100.0,
-   "url": "https://polymarket.us/event/2026?marketSlug=tpoyc-2026-shesha",
+   "url": "https://polymarket.us/event/akdsl-month-2026-12-31?marketSlug=aaagaspc-akdsl-month-2026-12-31-gt5pt9000",
    "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-166129",
-     "title": "Shehbaz Sharif is TIME Person of the Year",
-     "url": "https://polymarket.us/event/2026?marketSlug=tpoyc-2026-shesha",
+     "ticker": "pmus-3118267",
+     "title": "Alaska diesel tops $5.90 this month",
+     "url": "https://polymarket.us/event/akdsl-month-2026-12-31?marketSlug=aaagaspc-akdsl-month-2026-12-31-gt5pt9000",
      "payout": 100.0,
      "same": true,
      "sim": 1.0
+    },
+    "kalshi": {
+     "ticker": "KXDIESELMONAK-26DEC31-T6.5000",
+     "title": "Alaska diesel prices in Dec 2026",
+     "url": "https://kalshi.com/markets/KXDIESELMONAK?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 10.0,
+     "same": false,
+     "sim": 0.5
     }
    }
   }
