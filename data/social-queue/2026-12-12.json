@@ -80,10 +80,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-12T08:55:27.983245+00:00",
+          "tweet_id": "2131674280697962633",
+          "reply_tweet_id": "2131674282262417656"
         },
         "telegram_channel": {
           "posted": false,
@@ -94,6 +94,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "15110829",
+        "page": "https://www.pexels.com/photo/silhouette-of-birds-flying-around-a-cargo-ship-15110829/",
+        "photographer": "Yi\u011fit  KARAAL\u0130O\u011eLU",
+        "license": "Pexels License",
+        "phrases": [
+          "cargo ship strait dusk",
+          "shipping containers port night"
+        ],
+        "tokens": {
+          "input_tokens": 2694,
+          "output_tokens": 30
         }
       }
     },
