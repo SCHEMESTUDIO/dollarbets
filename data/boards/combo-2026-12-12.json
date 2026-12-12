@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:15:37.598608+00:00",
+  "generated_at": "2026-12-12T23:41:39.918009+00:00",
   "board_type": "combo-meal",
   "board_name": "the combo meal",
   "market_count": 10,
@@ -8,24 +8,24 @@
     "green": 10
   },
   "sport_mix": {
-    "NCAAF": 6,
-    "Multi": 4
+    "NCAAF": 3,
+    "Multi": 7
   },
   "board": [
     {
-      "ticker": "PARLAY-1B0D8B05",
-      "title": "Navy Midshipmen wins + Delaware Blue Hens wins",
+      "ticker": "PARLAY-21BE750D",
+      "title": "UConn Huskies wins + Delaware Blue Hens wins",
       "payout": 2.85,
       "tier": "green",
-      "quip": "the fundamentals",
+      "quip": "as sure as gravity",
       "yes_price": "0.35",
       "category": "sports-parlay",
       "platform": "betmgm",
       "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:51526-4789278-7994396&type=Single",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52205-4912779-8257487&type=Single",
       "sport": "americanfootball_ncaaf",
       "sport_display": "NCAAF",
-      "matchup": "Army Black Knights @ Navy Midshipmen + Delaware Blue Hens @ Miami (OH) RedHawks",
+      "matchup": "UConn Huskies @ Florida Atlantic Owls + Delaware Blue Hens @ Miami (OH) RedHawks",
       "market_type": "2-leg parlay",
       "american_odds": 185,
       "implied_probability": 0.35,
@@ -34,13 +34,13 @@
       "num_legs": 2,
       "legs": [
         {
-          "matchup": "Army Black Knights @ Navy Midshipmen",
-          "pick": "Navy Midshipmen wins",
+          "matchup": "UConn Huskies @ Florida Atlantic Owls",
+          "pick": "UConn Huskies wins",
           "odds": -145,
           "implied_prob": "59%",
           "sport": "americanfootball_ncaaf",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:51526-4789278-7994396&type=Single",
-          "commence_time": "2026-12-12T20:00:00Z"
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52205-4912779-8257487&type=Single",
+          "commence_time": "2026-12-18T16:00:00Z"
         },
         {
           "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks",
@@ -52,22 +52,22 @@
           "commence_time": "2026-12-22T18:30:00Z"
         }
       ],
-      "close_time": "2026-12-12T20:00:00Z"
+      "close_time": "2026-12-18T16:00:00Z"
     },
     {
-      "ticker": "PARLAY-2BFA3036",
-      "title": "Navy Midshipmen wins + Kentucky Wildcats wins",
+      "ticker": "PARLAY-BC3D5719",
+      "title": "UConn Huskies wins + Kentucky Wildcats wins",
       "payout": 2.85,
       "tier": "green",
-      "quip": "as sure as gravity",
+      "quip": "bread and butter",
       "yes_price": "0.35",
       "category": "sports-parlay",
       "platform": "betmgm",
       "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:51526-4789278-7994396&type=Single",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52205-4912779-8257487&type=Single",
       "sport": "americanfootball_ncaaf",
       "sport_display": "NCAAF",
-      "matchup": "Army Black Knights @ Navy Midshipmen + Penn State Nittany Lions @ Kentucky Wildcats",
+      "matchup": "UConn Huskies @ Florida Atlantic Owls + Penn State Nittany Lions @ Kentucky Wildcats",
       "market_type": "2-leg parlay",
       "american_odds": 185,
       "implied_probability": 0.35,
@@ -76,13 +76,13 @@
       "num_legs": 2,
       "legs": [
         {
-          "matchup": "Army Black Knights @ Navy Midshipmen",
-          "pick": "Navy Midshipmen wins",
+          "matchup": "UConn Huskies @ Florida Atlantic Owls",
+          "pick": "UConn Huskies wins",
           "odds": -145,
           "implied_prob": "59%",
           "sport": "americanfootball_ncaaf",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:51526-4789278-7994396&type=Single",
-          "commence_time": "2026-12-12T20:00:00Z"
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52205-4912779-8257487&type=Single",
+          "commence_time": "2026-12-18T16:00:00Z"
         },
         {
           "matchup": "Penn State Nittany Lions @ Kentucky Wildcats",
@@ -94,64 +94,22 @@
           "commence_time": "2026-12-30T20:00:00Z"
         }
       ],
-      "close_time": "2026-12-12T20:00:00Z"
+      "close_time": "2026-12-18T16:00:00Z"
     },
     {
-      "ticker": "PARLAY-4DBD5E58",
-      "title": "Navy Midshipmen wins + Memphis Tigers wins",
+      "ticker": "PARLAY-B459D0A9",
+      "title": "UConn Huskies wins + Kansas City Chiefs wins",
       "payout": 2.85,
       "tier": "green",
-      "quip": "business as usual",
+      "quip": "autopilot engaged",
       "yes_price": "0.35",
       "category": "sports-parlay",
       "platform": "betmgm",
       "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:51526-4789278-7994396&type=Single",
-      "sport": "americanfootball_ncaaf",
-      "sport_display": "NCAAF",
-      "matchup": "Army Black Knights @ Navy Midshipmen + Memphis Tigers @ Louisiana Tech Bulldogs",
-      "market_type": "2-leg parlay",
-      "american_odds": 185,
-      "implied_probability": 0.35,
-      "has_deep_link": true,
-      "type": "parlay",
-      "num_legs": 2,
-      "legs": [
-        {
-          "matchup": "Army Black Knights @ Navy Midshipmen",
-          "pick": "Navy Midshipmen wins",
-          "odds": -145,
-          "implied_prob": "59%",
-          "sport": "americanfootball_ncaaf",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:51526-4789278-7994396&type=Single",
-          "commence_time": "2026-12-12T20:00:00Z"
-        },
-        {
-          "matchup": "Memphis Tigers @ Louisiana Tech Bulldogs",
-          "pick": "Memphis Tigers wins",
-          "odds": -145,
-          "implied_prob": "59%",
-          "sport": "americanfootball_ncaaf",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52392-4929057-8296739&type=Single",
-          "commence_time": "2027-01-02T20:30:00Z"
-        }
-      ],
-      "close_time": "2026-12-12T20:00:00Z"
-    },
-    {
-      "ticker": "PARLAY-38BC1B27",
-      "title": "Navy Midshipmen wins + Kansas City Chiefs wins",
-      "payout": 2.85,
-      "tier": "green",
-      "quip": "as sure as gravity",
-      "yes_price": "0.35",
-      "category": "sports-parlay",
-      "platform": "betmgm",
-      "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:51526-4789278-7994396&type=Single",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52205-4912779-8257487&type=Single",
       "sport": "americanfootball_ncaaf",
       "sport_display": "Multi",
-      "matchup": "Army Black Knights @ Navy Midshipmen + Kansas City Chiefs @ Cincinnati Bengals",
+      "matchup": "UConn Huskies @ Florida Atlantic Owls + Kansas City Chiefs @ Cincinnati Bengals",
       "market_type": "2-leg parlay",
       "american_odds": 185,
       "implied_probability": 0.35,
@@ -160,13 +118,13 @@
       "num_legs": 2,
       "legs": [
         {
-          "matchup": "Army Black Knights @ Navy Midshipmen",
-          "pick": "Navy Midshipmen wins",
+          "matchup": "UConn Huskies @ Florida Atlantic Owls",
+          "pick": "UConn Huskies wins",
           "odds": -145,
           "implied_prob": "59%",
           "sport": "americanfootball_ncaaf",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:51526-4789278-7994396&type=Single",
-          "commence_time": "2026-12-12T20:00:00Z"
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52205-4912779-8257487&type=Single",
+          "commence_time": "2026-12-18T16:00:00Z"
         },
         {
           "matchup": "Kansas City Chiefs @ Cincinnati Bengals",
@@ -178,22 +136,22 @@
           "commence_time": "2026-12-13T18:00:00Z"
         }
       ],
-      "close_time": "2026-12-12T20:00:00Z"
+      "close_time": "2026-12-13T18:00:00Z"
     },
     {
-      "ticker": "PARLAY-486DB61F",
-      "title": "Navy Midshipmen wins + Buffalo Bills wins",
+      "ticker": "PARLAY-E2056175",
+      "title": "UConn Huskies wins + Philadelphia Eagles wins",
       "payout": 2.85,
       "tier": "green",
-      "quip": "bread and butter",
+      "quip": "like taking candy from a vending machine",
       "yes_price": "0.35",
       "category": "sports-parlay",
       "platform": "betmgm",
       "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:51526-4789278-7994396&type=Single",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52205-4912779-8257487&type=Single",
       "sport": "americanfootball_ncaaf",
       "sport_display": "Multi",
-      "matchup": "Army Black Knights @ Navy Midshipmen + Buffalo Bills @ Green Bay Packers",
+      "matchup": "UConn Huskies @ Florida Atlantic Owls + Indianapolis Colts @ Philadelphia Eagles",
       "market_type": "2-leg parlay",
       "american_odds": 185,
       "implied_probability": 0.35,
@@ -202,13 +160,55 @@
       "num_legs": 2,
       "legs": [
         {
-          "matchup": "Army Black Knights @ Navy Midshipmen",
-          "pick": "Navy Midshipmen wins",
+          "matchup": "UConn Huskies @ Florida Atlantic Owls",
+          "pick": "UConn Huskies wins",
           "odds": -145,
           "implied_prob": "59%",
           "sport": "americanfootball_ncaaf",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:51526-4789278-7994396&type=Single",
-          "commence_time": "2026-12-12T20:00:00Z"
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52205-4912779-8257487&type=Single",
+          "commence_time": "2026-12-18T16:00:00Z"
+        },
+        {
+          "matchup": "Indianapolis Colts @ Philadelphia Eagles",
+          "pick": "Philadelphia Eagles wins",
+          "odds": -145,
+          "implied_prob": "59%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44093-3451363-5411406&type=Single",
+          "commence_time": "2026-12-13T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-13T18:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-EA5FB784",
+      "title": "UConn Huskies wins + Buffalo Bills wins",
+      "payout": 2.85,
+      "tier": "green",
+      "quip": "just showing up",
+      "yes_price": "0.35",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52205-4912779-8257487&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "UConn Huskies @ Florida Atlantic Owls + Buffalo Bills @ Green Bay Packers",
+      "market_type": "2-leg parlay",
+      "american_odds": 185,
+      "implied_probability": 0.35,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "UConn Huskies @ Florida Atlantic Owls",
+          "pick": "UConn Huskies wins",
+          "odds": -145,
+          "implied_prob": "59%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52205-4912779-8257487&type=Single",
+          "commence_time": "2026-12-18T16:00:00Z"
         },
         {
           "matchup": "Buffalo Bills @ Green Bay Packers",
@@ -220,7 +220,175 @@
           "commence_time": "2026-12-14T01:20:00Z"
         }
       ],
-      "close_time": "2026-12-12T20:00:00Z"
+      "close_time": "2026-12-14T01:20:00Z"
+    },
+    {
+      "ticker": "PARLAY-E90C7C9E",
+      "title": "UConn Huskies wins + Cleveland Cavaliers wins",
+      "payout": 2.85,
+      "tier": "green",
+      "quip": "the fundamentals",
+      "yes_price": "0.35",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52205-4912779-8257487&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "UConn Huskies @ Florida Atlantic Owls + Golden State Warriors @ Cleveland Cavaliers",
+      "market_type": "2-leg parlay",
+      "american_odds": 185,
+      "implied_probability": 0.35,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "UConn Huskies @ Florida Atlantic Owls",
+          "pick": "UConn Huskies wins",
+          "odds": -145,
+          "implied_prob": "59%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52205-4912779-8257487&type=Single",
+          "commence_time": "2026-12-18T16:00:00Z"
+        },
+        {
+          "matchup": "Golden State Warriors @ Cleveland Cavaliers",
+          "pick": "Cleveland Cavaliers wins",
+          "odds": -145,
+          "implied_prob": "59%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52467-4939474-8318696&type=Single",
+          "commence_time": "2026-12-13T01:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-13T01:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-FAD127FB",
+      "title": "UConn Huskies wins + Chicago Blackhawks +1.5",
+      "payout": 2.85,
+      "tier": "green",
+      "quip": "no surprises here",
+      "yes_price": "0.35",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52205-4912779-8257487&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "UConn Huskies @ Florida Atlantic Owls + Utah Mammoth @ Chicago Blackhawks",
+      "market_type": "2-leg parlay",
+      "american_odds": 185,
+      "implied_probability": 0.35,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "UConn Huskies @ Florida Atlantic Owls",
+          "pick": "UConn Huskies wins",
+          "odds": -145,
+          "implied_prob": "59%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52205-4912779-8257487&type=Single",
+          "commence_time": "2026-12-18T16:00:00Z"
+        },
+        {
+          "matchup": "Utah Mammoth @ Chicago Blackhawks",
+          "pick": "Chicago Blackhawks +1.5",
+          "odds": -145,
+          "implied_prob": "59%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20134255-1581998561-2360409607&type=Single",
+          "commence_time": "2026-12-13T00:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-13T00:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-0B079616",
+      "title": "UConn Huskies wins + Vegas Golden Knights wins",
+      "payout": 2.85,
+      "tier": "green",
+      "quip": "like taking candy from a vending machine",
+      "yes_price": "0.35",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52205-4912779-8257487&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "UConn Huskies @ Florida Atlantic Owls + Vegas Golden Knights @ Toronto Maple Leafs",
+      "market_type": "2-leg parlay",
+      "american_odds": 185,
+      "implied_probability": 0.35,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "UConn Huskies @ Florida Atlantic Owls",
+          "pick": "UConn Huskies wins",
+          "odds": -145,
+          "implied_prob": "59%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52205-4912779-8257487&type=Single",
+          "commence_time": "2026-12-18T16:00:00Z"
+        },
+        {
+          "matchup": "Vegas Golden Knights @ Toronto Maple Leafs",
+          "pick": "Vegas Golden Knights wins",
+          "odds": -145,
+          "implied_prob": "59%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20134252-1581998100-2360408125&type=Single",
+          "commence_time": "2026-12-13T00:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-13T00:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-CD37DB51",
+      "title": "UConn Huskies wins + New York Rangers wins",
+      "payout": 2.85,
+      "tier": "green",
+      "quip": "paint drying, but profitable",
+      "yes_price": "0.35",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52205-4912779-8257487&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "UConn Huskies @ Florida Atlantic Owls + Columbus Blue Jackets @ New York Rangers",
+      "market_type": "2-leg parlay",
+      "american_odds": 185,
+      "implied_probability": 0.35,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "UConn Huskies @ Florida Atlantic Owls",
+          "pick": "UConn Huskies wins",
+          "odds": -145,
+          "implied_prob": "59%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52205-4912779-8257487&type=Single",
+          "commence_time": "2026-12-18T16:00:00Z"
+        },
+        {
+          "matchup": "Columbus Blue Jackets @ New York Rangers",
+          "pick": "New York Rangers wins",
+          "odds": -145,
+          "implied_prob": "59%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20179447-1585914448-2370767173&type=Single",
+          "commence_time": "2026-12-13T23:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-13T23:10:00Z"
     },
     {
       "ticker": "PARLAY-4620A855",
@@ -263,174 +431,6 @@
         }
       ],
       "close_time": "2026-12-22T18:30:00Z"
-    },
-    {
-      "ticker": "PARLAY-9C467102",
-      "title": "Delaware Blue Hens wins + Memphis Tigers wins",
-      "payout": 2.85,
-      "tier": "green",
-      "quip": "checking all the boxes",
-      "yes_price": "0.35",
-      "category": "sports-parlay",
-      "platform": "betmgm",
-      "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52373-4929035-8296698&type=Single",
-      "sport": "americanfootball_ncaaf",
-      "sport_display": "NCAAF",
-      "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks + Memphis Tigers @ Louisiana Tech Bulldogs",
-      "market_type": "2-leg parlay",
-      "american_odds": 185,
-      "implied_probability": 0.35,
-      "has_deep_link": true,
-      "type": "parlay",
-      "num_legs": 2,
-      "legs": [
-        {
-          "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks",
-          "pick": "Delaware Blue Hens wins",
-          "odds": -145,
-          "implied_prob": "59%",
-          "sport": "americanfootball_ncaaf",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52373-4929035-8296698&type=Single",
-          "commence_time": "2026-12-22T18:30:00Z"
-        },
-        {
-          "matchup": "Memphis Tigers @ Louisiana Tech Bulldogs",
-          "pick": "Memphis Tigers wins",
-          "odds": -145,
-          "implied_prob": "59%",
-          "sport": "americanfootball_ncaaf",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52392-4929057-8296739&type=Single",
-          "commence_time": "2027-01-02T20:30:00Z"
-        }
-      ],
-      "close_time": "2026-12-22T18:30:00Z"
-    },
-    {
-      "ticker": "PARLAY-22CE5FB0",
-      "title": "Delaware Blue Hens wins + Kansas City Chiefs wins",
-      "payout": 2.85,
-      "tier": "green",
-      "quip": "the sun also rises",
-      "yes_price": "0.35",
-      "category": "sports-parlay",
-      "platform": "betmgm",
-      "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52373-4929035-8296698&type=Single",
-      "sport": "americanfootball_ncaaf",
-      "sport_display": "Multi",
-      "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks + Kansas City Chiefs @ Cincinnati Bengals",
-      "market_type": "2-leg parlay",
-      "american_odds": 185,
-      "implied_probability": 0.35,
-      "has_deep_link": true,
-      "type": "parlay",
-      "num_legs": 2,
-      "legs": [
-        {
-          "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks",
-          "pick": "Delaware Blue Hens wins",
-          "odds": -145,
-          "implied_prob": "59%",
-          "sport": "americanfootball_ncaaf",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52373-4929035-8296698&type=Single",
-          "commence_time": "2026-12-22T18:30:00Z"
-        },
-        {
-          "matchup": "Kansas City Chiefs @ Cincinnati Bengals",
-          "pick": "Kansas City Chiefs wins",
-          "odds": -145,
-          "implied_prob": "59%",
-          "sport": "americanfootball_nfl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44096-3451366-5411411&type=Single",
-          "commence_time": "2026-12-13T18:00:00Z"
-        }
-      ],
-      "close_time": "2026-12-13T18:00:00Z"
-    },
-    {
-      "ticker": "PARLAY-03EEA10A",
-      "title": "Delaware Blue Hens wins + Buffalo Bills wins",
-      "payout": 2.85,
-      "tier": "green",
-      "quip": "autopilot engaged",
-      "yes_price": "0.35",
-      "category": "sports-parlay",
-      "platform": "betmgm",
-      "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52373-4929035-8296698&type=Single",
-      "sport": "americanfootball_ncaaf",
-      "sport_display": "Multi",
-      "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks + Buffalo Bills @ Green Bay Packers",
-      "market_type": "2-leg parlay",
-      "american_odds": 185,
-      "implied_probability": 0.35,
-      "has_deep_link": true,
-      "type": "parlay",
-      "num_legs": 2,
-      "legs": [
-        {
-          "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks",
-          "pick": "Delaware Blue Hens wins",
-          "odds": -145,
-          "implied_prob": "59%",
-          "sport": "americanfootball_ncaaf",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52373-4929035-8296698&type=Single",
-          "commence_time": "2026-12-22T18:30:00Z"
-        },
-        {
-          "matchup": "Buffalo Bills @ Green Bay Packers",
-          "pick": "Buffalo Bills wins",
-          "odds": -145,
-          "implied_prob": "59%",
-          "sport": "americanfootball_nfl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44097-3451367-5411413&type=Single",
-          "commence_time": "2026-12-14T01:20:00Z"
-        }
-      ],
-      "close_time": "2026-12-14T01:20:00Z"
-    },
-    {
-      "ticker": "PARLAY-98434AC8",
-      "title": "Kentucky Wildcats wins + Memphis Tigers wins",
-      "payout": 2.85,
-      "tier": "green",
-      "quip": "water is wet",
-      "yes_price": "0.35",
-      "category": "sports-parlay",
-      "platform": "betmgm",
-      "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52396-4929063-8296750&type=Single",
-      "sport": "americanfootball_ncaaf",
-      "sport_display": "NCAAF",
-      "matchup": "Penn State Nittany Lions @ Kentucky Wildcats + Memphis Tigers @ Louisiana Tech Bulldogs",
-      "market_type": "2-leg parlay",
-      "american_odds": 185,
-      "implied_probability": 0.35,
-      "has_deep_link": true,
-      "type": "parlay",
-      "num_legs": 2,
-      "legs": [
-        {
-          "matchup": "Penn State Nittany Lions @ Kentucky Wildcats",
-          "pick": "Kentucky Wildcats wins",
-          "odds": -145,
-          "implied_prob": "59%",
-          "sport": "americanfootball_ncaaf",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52396-4929063-8296750&type=Single",
-          "commence_time": "2026-12-30T20:00:00Z"
-        },
-        {
-          "matchup": "Memphis Tigers @ Louisiana Tech Bulldogs",
-          "pick": "Memphis Tigers wins",
-          "odds": -145,
-          "implied_prob": "59%",
-          "sport": "americanfootball_ncaaf",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52392-4929057-8296739&type=Single",
-          "commence_time": "2027-01-02T20:30:00Z"
-        }
-      ],
-      "close_time": "2026-12-30T20:00:00Z"
     }
   ]
 }
