@@ -1,189 +1,173 @@
 {
- "generated_at": "2026-12-11T01:09:54.291651+00:00",
+ "generated_at": "2026-12-12T01:14:49.089022+00:00",
  "markets": {
-  "pmus-3226424": {
-   "title": "Meta guides 2027 capex above $235 billion",
-   "platform": "polymarket_us",
-   "payout": 2.04,
-   "url": "https://polymarket.us/event/meta-fy27capexg-2027-01-27-above?marketSlug=kpic-meta-fy27capexg-2027-01-27-above-235b",
-   "category": "Other",
+  "KXNHLF10G-26DEC12VGKTOR-Y": {
+   "title": "Someone scores in the first 10 minutes tonight",
+   "platform": "kalshi",
+   "payout": 1.69,
+   "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Sports",
    "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3226424",
-     "title": "Meta guides 2027 capex above $235 billion",
-     "url": "https://polymarket.us/event/meta-fy27capexg-2027-01-27-above?marketSlug=kpic-meta-fy27capexg-2027-01-27-above-235b",
-     "payout": 2.04,
+    "kalshi": {
+     "ticker": "KXNHLF10G-26DEC12VGKTOR-Y",
+     "title": "Someone scores in the first 10 minutes tonight",
+     "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 1.69,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3095600": {
-   "title": "Jason Momoa hosts SNL next January",
-   "platform": "polymarket_us",
-   "payout": 2.04,
-   "url": "https://polymarket.us/event/snlhost-2027-01?marketSlug=phc-snlhost-2027-01-jasmom",
-   "category": "Entertainment",
+  "KXDEELRIP-40-RIPP": {
+   "title": "Rippling IPOs before Deel",
+   "platform": "kalshi",
+   "payout": 2.7,
+   "url": "https://kalshi.com/markets/KXDEELRIP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Financials",
    "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3095600",
-     "title": "Jason Momoa hosts SNL next January",
-     "url": "https://polymarket.us/event/snlhost-2027-01?marketSlug=phc-snlhost-2027-01-jasmom",
-     "payout": 2.04,
+    "kalshi": {
+     "ticker": "KXDEELRIP-40-RIPP",
+     "title": "Rippling IPOs before Deel",
+     "url": "https://kalshi.com/markets/KXDEELRIP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 2.7,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-1450159": {
-   "title": "What We Leave Behind lands an Oscar nomination",
+  "pmus-2506418": {
+   "title": "Bab el-Mandeb ship traffic climbs back to 28",
    "platform": "polymarket_us",
-   "payout": 2.33,
-   "url": "https://polymarket.us/event/oscars-nom-bstanimshort-2027-01-21?marketSlug=tac-oscars-nom-bstanimshort-2027-01-21-whawe",
-   "category": "Entertainment",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-1450159",
-     "title": "What We Leave Behind lands an Oscar nomination",
-     "url": "https://polymarket.us/event/oscars-nom-bstanimshort-2027-01-21?marketSlug=tac-oscars-nom-bstanimshort-2027-01-21-whawe",
-     "payout": 2.33,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-2110993": {
-   "title": "Jared Polis announces a presidential run",
-   "platform": "polymarket_us",
-   "payout": 3.23,
-   "url": "https://polymarket.us/event/uspres28-12-31-2027?marketSlug=cranc-uspres28-12-31-2027-jarpol",
+   "payout": 2.86,
+   "url": "https://polymarket.us/event/bab-el-mandeb-avgm-2026-12-31?marketSlug=stsc-bab-el-mandeb-avgm-2026-12-31-ge28",
    "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-2110993",
-     "title": "Jared Polis announces a presidential run",
-     "url": "https://polymarket.us/event/uspres28-12-31-2027?marketSlug=cranc-uspres28-12-31-2027-jarpol",
-     "payout": 3.23,
+     "ticker": "pmus-2506418",
+     "title": "Bab el-Mandeb ship traffic climbs back to 28",
+     "url": "https://polymarket.us/event/bab-el-mandeb-avgm-2026-12-31?marketSlug=stsc-bab-el-mandeb-avgm-2026-12-31-ge28",
+     "payout": 2.86,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXLIGUE11H-26DEC12ANGRCS-ANG": {
-   "title": "Angers wins the first half today",
+  "pmus-205118": {
+   "title": "David Lisnard wins the French presidency in 2027",
+   "platform": "polymarket_us",
+   "payout": 3.12,
+   "url": "https://polymarket.us/event/pres-fra-2027-04-11?marketSlug=ewc-pres-fra-2027-04-11-davlis",
+   "category": "World",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-205118",
+     "title": "David Lisnard wins the French presidency in 2027",
+     "url": "https://polymarket.us/event/pres-fra-2027-04-11?marketSlug=ewc-pres-fra-2027-04-11-davlis",
+     "payout": 3.12,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXLIGUE11HBTTS-26DEC13FCLLIL-BTTS": {
+   "title": "Lorient and Lille both score in the first half",
    "platform": "kalshi",
-   "payout": 4.17,
-   "url": "https://kalshi.com/markets/KXLIGUE11H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "payout": 6.25,
+   "url": "https://kalshi.com/markets/KXLIGUE11HBTTS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Sports",
    "alts": {
     "kalshi": {
-     "ticker": "KXLIGUE11H-26DEC12ANGRCS-ANG",
-     "title": "Angers wins the first half today",
-     "url": "https://kalshi.com/markets/KXLIGUE11H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 4.17,
+     "ticker": "KXLIGUE11HBTTS-26DEC13FCLLIL-BTTS",
+     "title": "Lorient and Lille both score in the first half",
+     "url": "https://kalshi.com/markets/KXLIGUE11HBTTS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 6.25,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXEARTHQUAKECALIFORNIA-28DEC": {
-   "title": "California gets an 8.0 earthquake in 2028",
-   "platform": "kalshi",
-   "payout": 5.0,
-   "url": "https://kalshi.com/markets/KXEARTHQUAKECALIFORNIA?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Climate and Weather",
+  "pmus-2709006": {
+   "title": "Lady Gaga is the #2 artist in America in 2027",
+   "platform": "polymarket_us",
+   "payout": 6.67,
+   "url": "https://polymarket.us/event/sptfy-2-artst-us-yr-2027?marketSlug=ccrc-sptfy-2-artst-us-yr-2027-ladgag",
+   "category": "Entertainment",
    "alts": {
-    "kalshi": {
-     "ticker": "KXEARTHQUAKECALIFORNIA-28DEC",
-     "title": "California gets an 8.0 earthquake in 2028",
-     "url": "https://kalshi.com/markets/KXEARTHQUAKECALIFORNIA?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 5.0,
+    "polymarket_us": {
+     "ticker": "pmus-2709006",
+     "title": "Lady Gaga is the #2 artist in America in 2027",
+     "url": "https://polymarket.us/event/sptfy-2-artst-us-yr-2027?marketSlug=ccrc-sptfy-2-artst-us-yr-2027-ladgag",
+     "payout": 6.67,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXTRDBAN-25DEC31-27": {
-   "title": "Congress bans its own stock trading by next year",
+  "MOON-27DEC31": {
+   "title": "NASA puts a person on the Moon before 2028",
    "platform": "kalshi",
-   "payout": 13.33,
-   "url": "https://kalshi.com/markets/KXTRDBAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Politics",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXTRDBAN-25DEC31-27",
-     "title": "Congress bans its own stock trading by next year",
-     "url": "https://kalshi.com/markets/KXTRDBAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 13.33,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXMODELHIGH-27-1550-CLAU": {
-   "title": "Claude is first to hit 1550 on Text Arena",
-   "platform": "kalshi",
-   "payout": 14.29,
-   "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "payout": 11.9,
+   "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Science and Technology",
    "alts": {
     "kalshi": {
-     "ticker": "KXMODELHIGH-27-1550-CLAU",
-     "title": "Claude is first to hit 1550 on Text Arena",
-     "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 14.29,
+     "ticker": "MOON-27DEC31",
+     "title": "NASA puts a person on the Moon before 2028",
+     "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 11.9,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-1323219": {
-   "title": "Wages beat inflation next year",
+  "pmus-800552": {
+   "title": "Australia's central bank cuts rates this year",
    "platform": "polymarket_us",
-   "payout": 33.33,
-   "url": "https://polymarket.us/event/usrealwage-v-infl-2026?marketSlug=rahec-usrealwage-v-infl-2026-yes",
-   "category": "Sports",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-1323219",
-     "title": "Wages beat inflation next year",
-     "url": "https://polymarket.us/event/usrealwage-v-infl-2026?marketSlug=rahec-usrealwage-v-infl-2026-yes",
-     "payout": 33.33,
-     "same": true,
-     "sim": 1.0
-    },
-    "kalshi": {
-     "ticker": "KXWAGESBEAT-27JAN13-T0.0",
-     "title": "Will wages beat inflation in 2026?",
-     "url": "https://kalshi.com/markets/KXWAGESBEAT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 12.5,
-     "same": false,
-     "sim": 0.75
-    }
-   }
-  },
-  "pmus-3118267": {
-   "title": "Alaska diesel tops $5.90 this month",
-   "platform": "polymarket_us",
-   "payout": 100.0,
-   "url": "https://polymarket.us/event/akdsl-month-2026-12-31?marketSlug=aaagaspc-akdsl-month-2026-12-31-gt5pt9000",
+   "payout": 12.5,
+   "url": "https://polymarket.us/event/cut-by-2026-12-31?marketSlug=cbpac-cut-by-2026-12-31-rba",
    "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3118267",
-     "title": "Alaska diesel tops $5.90 this month",
-     "url": "https://polymarket.us/event/akdsl-month-2026-12-31?marketSlug=aaagaspc-akdsl-month-2026-12-31-gt5pt9000",
+     "ticker": "pmus-800552",
+     "title": "Australia's central bank cuts rates this year",
+     "url": "https://polymarket.us/event/cut-by-2026-12-31?marketSlug=cbpac-cut-by-2026-12-31-rba",
+     "payout": 12.5,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXAUCTIONRECORD-27-CLA-110747000": {
+   "title": "A Monet sells for over $110 million this year",
+   "platform": "kalshi",
+   "payout": 50.0,
+   "url": "https://kalshi.com/markets/KXAUCTIONRECORD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Entertainment",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXAUCTIONRECORD-27-CLA-110747000",
+     "title": "A Monet sells for over $110 million this year",
+     "url": "https://kalshi.com/markets/KXAUCTIONRECORD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 50.0,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-1885745": {
+   "title": "California gas tops $7.80 a gallon this year",
+   "platform": "polymarket_us",
+   "payout": 100.0,
+   "url": "https://polymarket.us/event/cagas-highc-20261027-20261231?marketSlug=aaagaspc-cagas-highc-20261027-20261231-gt7pt8000",
+   "category": "Other",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-1885745",
+     "title": "California gas tops $7.80 a gallon this year",
+     "url": "https://polymarket.us/event/cagas-highc-20261027-20261231?marketSlug=aaagaspc-cagas-highc-20261027-20261231-gt7pt8000",
      "payout": 100.0,
      "same": true,
      "sim": 1.0
-    },
-    "kalshi": {
-     "ticker": "KXDIESELMONAK-26DEC31-T6.5000",
-     "title": "Alaska diesel prices in Dec 2026",
-     "url": "https://kalshi.com/markets/KXDIESELMONAK?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 10.0,
-     "same": false,
-     "sim": 0.5
     }
    }
   }

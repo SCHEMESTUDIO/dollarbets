@@ -1,0 +1,598 @@
+{
+  "generated_at": "2026-12-12T01:14:49.089612+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 5,
+    "polymarket_us": 5,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "KXNHLF10G-26DEC12VGKTOR-Y",
+      "title": "Someone scores in the first 10 minutes tonight",
+      "subtitle": "VGK vs TOR (Dec 12)",
+      "yes_sub_title": "Goal in first 10 min",
+      "no_sub_title": "Goal in first 10 min",
+      "payout": 1.69,
+      "tier": "green",
+      "quip": "like a first-quarter touchdown except everyone's missing teeth",
+      "yes_price": "0.5900",
+      "volume": 14.91,
+      "category": "Sports",
+      "close_time": "2026-12-15T00:00:00Z",
+      "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 69.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "i'm not even sitting down yet",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "beer guy still on the stairs when the horn goes off",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "early doors, baby",
+          "mode": 9,
+          "score": 3.5
+        },
+        {
+          "quip": "ten minutes, 1.69 reasons, one extremely tired goalie",
+          "mode": 5,
+          "score": 6
+        },
+        {
+          "quip": "like a first-quarter touchdown except everyone's missing teeth",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "\"ope. ope that's in already. folks, that was fast\"",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "the cold open before the credits, very Law and Order",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "I will be in the bathroom for this, guaranteed",
+          "mode": 2,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXDEELRIP-40-RIPP",
+      "title": "Rippling IPOs before Deel",
+      "subtitle": "Before 2040",
+      "yes_sub_title": "Rippling",
+      "no_sub_title": "Rippling",
+      "payout": 2.7,
+      "tier": "green",
+      "quip": "the spy deposition gets read aloud on the trading floor",
+      "yes_price": "0.3700",
+      "volume": 4442.93,
+      "category": "Financials",
+      "close_time": "2040-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXDEELRIP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 69.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "my HR software has more drama than my actual job",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "the spy deposition gets read aloud on the trading floor",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "payroll beef, publicly traded",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "like the Yankees and Red Sox if both of them sold dental plans",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "i'm genuinely obsessed that payroll software got its own corporate spy scandal",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "somewhere a Deel employee is refreshing this with a clenched jaw",
+          "mode": 7,
+          "score": 6.5
+        },
+        {
+          "quip": "\"we're just focused on our customers,\" he lied, ringing the bell",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "$2.70 and a subplot involving an actual mole",
+          "mode": 5,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2506418",
+      "title": "Bab el-Mandeb ship traffic climbs back to 28",
+      "subtitle": "",
+      "payout": 2.86,
+      "tier": "green",
+      "quip": "your Temu order is now only nine weeks late",
+      "yes_price": "0.3500",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-01-19T14:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/bab-el-mandeb-avgm-2026-12-31?marketSlug=stsc-bab-el-mandeb-avgm-2026-12-31-ge28",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "i've learned three straits by name this year and that's three too many",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "insurance underwriters cracking a lukewarm prosecco in a Lloyd's hallway",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "boats, back on their nonsense",
+          "mode": 9,
+          "score": 4.5
+        },
+        {
+          "quip": "28 boats. i counted them. i did not count them",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "like a lane reopening on the 405 and everyone pretending traffic is solved",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "shipping lanes are the most underrated content on this planet",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "your Temu order is now only nine weeks late",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "the Ever Given guy is somewhere out there watching this like a proud father",
+          "mode": 8,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-205118",
+      "title": "David Lisnard wins the French presidency in 2027",
+      "subtitle": "",
+      "payout": 3.12,
+      "tier": "yellow",
+      "quip": "this is a Group of Five coach getting the Alabama job",
+      "yes_price": "0.3200",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-04-26T03:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/pres-fra-2027-04-11?marketSlug=ewc-pres-fra-2027-04-11-davlis",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "I have never heard of this man and I'm already ready to defend him",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "\"the mayor of Cannes. oui, the film one. non, i don't go\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "this is a Group of Five coach getting the Alabama job",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "Cannes to the \u00c9lys\u00e9e",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "first act as president is a nationwide strike about him being president",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "every French ballot has one guy who looks like a Bond villain's accountant",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "pays $3.12, roughly a croissant at Charles de Gaulle",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "mayors running for the big chair is my favorite genre of politics",
+          "mode": 3,
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXLIGUE11HBTTS-26DEC13FCLLIL-BTTS",
+      "title": "Lorient and Lille both score in the first half",
+      "subtitle": "FCL vs LIL (Dec 13)",
+      "yes_sub_title": "1st Half: Both Teams To Score",
+      "no_sub_title": "1st Half: Both Teams To Score",
+      "payout": 6.25,
+      "tier": "yellow",
+      "quip": "goals before the orange slices, like U8 soccer with sponsors",
+      "yes_price": "0.1600",
+      "volume": 0.0,
+      "category": "Sports",
+      "close_time": "2026-12-15T14:00:00Z",
+      "url": "https://kalshi.com/markets/KXLIGUE11HBTTS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 84.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "I set an alarm for a Ligue 1 first half, that's where my life is",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "both managers aging four years before the halftime whistle",
+          "mode": 1,
+          "score": 6.5
+        },
+        {
+          "quip": "defending optional until halftime",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "Ligue 1 cosplaying as the Big 12 for forty-five minutes",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "goals before the orange slices, like U8 soccer with sponsors",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "$6.25 for 45 minutes of chaos, I've paid way more for less",
+          "mode": 5,
+          "score": 5.5
+        },
+        {
+          "quip": "early goals are the best goals, nobody's legs have quit yet",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "Lorient scoring at all is the real event here, let's be honest",
+          "mode": 7,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2709006",
+      "title": "Lady Gaga is the #2 artist in America in 2027",
+      "subtitle": "",
+      "payout": 6.67,
+      "tier": "yellow",
+      "quip": "#2 in the country, #1 in my 2011 iTunes library",
+      "yes_price": "0.1500",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-12-16T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/sptfy-2-artst-us-yr-2027?marketSlug=ccrc-sptfy-2-artst-us-yr-2027-ladgag",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "I'll be playing Bad Romance in 2027 like a man who never grew",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "Little Monsters emerging from a fifteen-year hibernation, fully moisturized",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "silver medal, meat dress",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "the year-18 LeBron scoring title of pop music",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "she will arrive at the Grammys inside an egg again and we deserve it",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "#2 in the country, #1 in my 2011 iTunes library",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "never count out a woman who can actually sing in a room",
+          "mode": 3,
+          "score": 5.5
+        },
+        {
+          "quip": "whoever lands at #1 should be checking their locks",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "MOON-27DEC31",
+      "title": "NASA puts a person on the Moon before 2028",
+      "subtitle": "Moon landing",
+      "yes_sub_title": "Before 2028",
+      "no_sub_title": "Before 2028",
+      "payout": 11.9,
+      "tier": "orange",
+      "quip": "$11.90, about what a moon rock costs at airport Hudson News",
+      "yes_price": "0.0840",
+      "volume": 237137.16,
+      "category": "Science and Technology",
+      "close_time": "2027-12-31T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 124.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "flag goes up, stream buffers, somebody's uncle calls it a soundstage",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "I'd take the day off for this from a job that wouldn't notice",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "$11.90, about what a moon rock costs at airport Hudson News",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "boots up, budget down",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "\"Houston, be advised, the vibes up here are immaculate\"",
+          "mode": 4,
+          "score": 6.5
+        },
+        {
+          "quip": "a rebuild entering year fifty-five with a new GM every cycle",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "the Kubrick estate is NOT available for comment",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "I don't care how many times they've promised, I'm watching every second",
+          "mode": 3,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-800552",
+      "title": "Australia's central bank cuts rates this year",
+      "subtitle": "",
+      "payout": 12.5,
+      "tier": "orange",
+      "quip": "the Reserve Bank of Australia is the mid-major of central banks",
+      "yes_price": "0.0800",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/cut-by-2026-12-31?marketSlug=cbpac-cut-by-2026-12-31-rba",
+      "platform": "polymarket_us",
+      "score": 55.0,
+      "quip_alts": [
+        {
+          "quip": "i did not have Australian monetary policy on my emotional calendar",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "a man in Sydney immediately buys his fourth investment property",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "rate cut, mate",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "\"she'll be right,\" says the woman shaving off 25 basis points",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "the Reserve Bank of Australia is the mid-major of central banks",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "12.5 to one on Michele Bullock pressing a single button",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "that's not a cut. THIS is a cut",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "i love when a small country moves first, genuinely",
+          "mode": 3,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "ticker": "KXAUCTIONRECORD-27-CLA-110747000",
+      "title": "A Monet sells for over $110 million this year",
+      "subtitle": "Monet",
+      "yes_sub_title": "Above $110,747,000",
+      "no_sub_title": "Above $110,747,000",
+      "payout": 50.0,
+      "tier": "red",
+      "quip": "somebody's gluing themselves to it by Thursday afternoon",
+      "yes_price": "0.0200",
+      "volume": 131611.7,
+      "category": "Entertainment",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXAUCTIONRECORD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 126.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "i own a Monet, it hangs in my bathroom and holds water out",
+          "mode": 2,
+          "score": 6.5
+        },
+        {
+          "quip": "two billionaires on the phone turning a pond into a blood feud",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "water lilies, blood money",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "$110,747,000 for a pond. gorgeous pond, to be fair",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "like a 1952 Mantle card if the card were slightly damp",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "somebody's gluing themselves to it by Thursday afternoon",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "i'll admit it, the man could absolutely paint a pond",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "Renoir sliding further down the list where he belongs",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1885745",
+      "title": "California gas tops $7.80 a gallon this year",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "Californians will pay it and then post about paying it, forever",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-08T04:59:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/cagas-highc-20261027-20261231?marketSlug=aaagaspc-cagas-highc-20261027-20261231-gt7pt8000",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "I'd start walking. I'd become a guy who walks",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "Chevron billboards just showing the number with zero commentary",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "pay at the pump, cry",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "$7.80 a gallon and a $100 payout, the math is a cry for help",
+          "mode": 5,
+          "score": 6
+        },
+        {
+          "quip": "filling a Suburban is now officially a car payment",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "Californians will pay it and then post about paying it, forever",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "Mad Max opens exactly like this and nobody wants to say it",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "i'm moving somewhere the numbers on the sign stay small",
+          "mode": 2,
+          "score": 7.5
+        }
+      ]
+    }
+  ]
+}
