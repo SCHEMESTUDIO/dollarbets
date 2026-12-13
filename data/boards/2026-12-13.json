@@ -1,0 +1,599 @@
+{
+  "generated_at": "2026-12-13T23:35:19.250219+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 6,
+    "polymarket_us": 4,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "pmus-287297",
+      "title": "Elon Musk is worth over $900 billion this year",
+      "subtitle": "",
+      "payout": 2.08,
+      "tier": "green",
+      "quip": "$900 billion divided by me is still me owing Verizon",
+      "yes_price": "0.4800",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-15T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/elonmusk-2026-12-31?marketSlug=pnwpc-elonmusk-2026-12-31-gt900b",
+      "platform": "polymarket_us",
+      "score": 33.0,
+      "quip_alts": [
+        {
+          "quip": "i have $41 in my checking account and a sincere opinion about rockets",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "the trillion gets announced via poll on his own website at 4am",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "$900 billion divided by me is still me owing Verizon",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "richest man, saddest posts",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "you know in Citizen Kane when he just keeps buying the statues",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "\"concerning,\" he replies, to a chart of his own net worth",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "genuinely impressive what one guy can do with no hobbies and five companies",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "like the Yankees payroll if the Yankees also owned the league office",
+          "mode": 6,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXFUSION-30-JAN01",
+      "title": "Nuclear fusion gets achieved before 2030",
+      "subtitle": "Nuclear fusion achieved",
+      "yes_sub_title": "Before 2030",
+      "no_sub_title": "Before 2030",
+      "payout": 2.35,
+      "tier": "green",
+      "quip": "Doc Ock built one in a loft in a single afternoon",
+      "yes_price": "0.4260",
+      "volume": 42799.64,
+      "category": "Science and Technology",
+      "close_time": "2030-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXFUSION?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 79.0,
+      "_specificity": 5,
+      "quip_alts": [
+        {
+          "quip": "i was promised this by a fourth grade textbook and i have not forgotten",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "my electric bill goes up anyway",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "thirty years away forever",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "Doc Ock built one in a loft in a single afternoon",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "a tiny star in a building in New Jersey. we are so back",
+          "mode": 3,
+          "score": 4.5
+        },
+        {
+          "quip": "2030 fusion, 2031 fusion data centers, 2032 your rent goes up again",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "like the Browns winning it all, except physics has to cooperate",
+          "mode": 6,
+          "score": 7
+        },
+        {
+          "quip": "\"net energy gain,\" he announces, and nobody in the room asks about the lasers",
+          "mode": 4,
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXSNOWXMASEVE-24DEC26-SGF",
+      "title": "It snows in Springfield, Missouri on Christmas Eve",
+      "subtitle": "Christmas Eve 2026",
+      "yes_sub_title": "Springfield, MO",
+      "no_sub_title": "Springfield, MO",
+      "payout": 3.12,
+      "tier": "yellow",
+      "quip": "the Bass Pro pyramid gets its one good photograph of the decade",
+      "yes_price": "0.3200",
+      "volume": 1746.0,
+      "category": "Climate and Weather",
+      "close_time": "2026-12-25T05:59:00Z",
+      "url": "https://kalshi.com/markets/KXSNOWXMASEVE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 114.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "i'd drive to Springfield for this. i would not stay for anything else",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "the Bass Pro pyramid gets its one good photograph of the decade",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "Ozarks weather, briefly charming",
+          "mode": 9,
+          "score": 4.5
+        },
+        {
+          "quip": "Springfield finally gets the Christmas episode, Lisa narrates, somebody's dog is involved",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "a white Christmas in Missouri. i'm choosing to be moved by this",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "like a Sun Belt bowl game getting a flurry delay in December",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "one inch and the whole town buys 400 gallons of milk",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "\"we're gettin' a dusting,\" says a man already reversing into a ditch",
+          "mode": 4,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3312469",
+      "title": "Jay-Z performs Empire State of Mind at the Super Bowl",
+      "subtitle": "",
+      "payout": 4.76,
+      "tier": "yellow",
+      "quip": "that piano intro turns seventy thousand grown men into tourists. incredible stuff",
+      "yes_price": "0.2100",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-22T04:59:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/biggame-setlist-2027-02-14?marketSlug=sbhscd-biggame-setlist-2027-02-14-empsta",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "i will scream the Alicia Keys part alone in a room and nobody can stop me",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "Alicia Keys descends from the rafters and the stadium grid files a complaint",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "concrete jungle, mandatory participation",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "four minutes of this and an entire state of New Jersey crying",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "like Sweet Caroline at Fenway. legally required, emotionally undefeated",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "that piano intro turns seventy thousand grown men into tourists. incredible stuff",
+          "mode": 3,
+          "score": 8.5
+        },
+        {
+          "quip": "\"ladies and gentlemen,\" then the horns, then my entire nervous system",
+          "mode": 4,
+          "score": 6.5
+        },
+        {
+          "quip": "the Jeter-era Yankees montage starts playing in everybody's head unprompted",
+          "mode": 8,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXPRESRUNFIRSTD-28-27JAN01",
+      "title": "A Democrat announces a 2028 presidential run this year",
+      "subtitle": "2028 Democratic presidential nomination",
+      "yes_sub_title": "Before Jan 1, 2027",
+      "no_sub_title": "Before Jan 1, 2027",
+      "payout": 6.67,
+      "tier": "yellow",
+      "quip": "launch video shot in a diner, flannel borrowed, dog belongs to a staffer",
+      "yes_price": "0.1500",
+      "volume": 6723.4,
+      "category": "Elections",
+      "close_time": "2027-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXPRESRUNFIRSTD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 89.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "i'm already exhausted and the guy hasn't even rented the gymnasium yet",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "launch video shot in a diner, flannel borrowed, dog belongs to a staffer",
+          "mode": 1,
+          "score": 9
+        },
+        {
+          "quip": "it is always too early",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "like Christmas decorations going up in a CVS the second week of September",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "nothing gets me going like a man in a barn jacket in Iowa",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "a $6.67 payout and fourteen straight months of a speech about hope",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "\"i'm running,\" he tells nine people and a local news intern",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "it's the Veep cold open where nobody wants to go first",
+          "mode": 8,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXDCSNOWM-26DEC-2",
+      "title": "DC gets over two inches of snow this December",
+      "subtitle": "In Dec 2026",
+      "yes_sub_title": "Above 2 inches",
+      "no_sub_title": "Above 2 inches",
+      "payout": 8.33,
+      "tier": "orange",
+      "quip": "federal government closes and nobody notices for six weeks",
+      "yes_price": "0.1200",
+      "volume": 2233.79,
+      "category": "Climate and Weather",
+      "close_time": "2027-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXDCSNOWM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 109.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "federal government closes and nobody notices for six weeks",
+          "mode": 1,
+          "score": 9
+        },
+        {
+          "quip": "i've watched this city lose to a half inch. two is the apocalypse",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "two inches, total collapse",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "like Atlanta in 2014 but with more lawyers abandoning cars",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "i'd walk the Mall in it and pretend i live somewhere beautiful",
+          "mode": 2,
+          "score": 6
+        },
+        {
+          "quip": "two inches, eight thousand canceled flights, one guy sledding on Capitol Hill",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "the Day After Tomorrow except the wolves are consultants",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "\"wintry mix,\" says the channel 4 guy, visibly sweating through it",
+          "mode": 4,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1450208",
+      "title": "By Any Means lands a Best Original Song nomination",
+      "subtitle": "",
+      "payout": 10.0,
+      "tier": "orange",
+      "quip": "Best Original Song is the NIT of the Oscars and we watch anyway",
+      "yes_price": "0.1000",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-05T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/oscars-nom-bstsong-2027-01-21?marketSlug=tac-oscars-nom-bstsong-2027-01-21-byany",
+      "platform": "polymarket_us",
+      "score": 48.0,
+      "quip_alts": [
+        {
+          "quip": "i have never heard this song and i am prepared to defend it",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "plays over the credits while the entire theater is already in the parking lot",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "nobody has heard it",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "Best Original Song is the NIT of the Oscars and we watch anyway",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "a song from a movie i'll never see winning a trophy. gorgeous",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "ten bucks for four words you'll hear once, in an elevator, in 2031",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "somewhere Diane Warren is loading loss number sixteen into the chamber",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "\"and the nominees are,\" followed by a title nobody in the room recognizes",
+          "mode": 4,
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXSPACEXSTARSHIP-16-26DEC20",
+      "title": "SpaceX launches another Starship this year",
+      "subtitle": "SpaceX Starship (16th launch)",
+      "yes_sub_title": "Before Dec 20, 2026",
+      "no_sub_title": "Before Dec 20, 2026",
+      "payout": 25.0,
+      "tier": "red",
+      "quip": "that thing is the size of an office building and it goes UP",
+      "yes_price": "0.0400",
+      "volume": 10702.63,
+      "category": "Science and Technology",
+      "close_time": "2026-12-20T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXSPACEXSTARSHIP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 131.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "i will watch this at work with the sound off like a normal employee",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "it clears the tower and he posts the flame emoji eleven times",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "big metal tube, again",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "like the Lions going for it on fourth and three. every single time",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "that thing is the size of an office building and it goes UP",
+          "mode": 3,
+          "score": 9
+        },
+        {
+          "quip": "a $25 payout and a scrub at T minus forty seconds",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "the Kerbal Space Program school of engineering and i respect it deeply",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "\"nominal,\" says mission control, as debris enters the Indian Ocean",
+          "mode": 4,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXSATOSHIBTCYEAR-27",
+      "title": "Satoshi moves bitcoin before 2027",
+      "subtitle": "Before 2027",
+      "yes_sub_title": "Before 2027",
+      "no_sub_title": "Before 2027",
+      "payout": 50.0,
+      "tier": "red",
+      "quip": "like Keyser S\u00f6ze walking out of the station with the limp gone",
+      "yes_price": "0.0200",
+      "volume": 3944486.81,
+      "category": "Crypto",
+      "close_time": "2027-01-01T05:00:00Z",
+      "url": "https://kalshi.com/markets/KXSATOSHIBTCYEAR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 131.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "one wallet twitches and every portfolio on earth goes to zero in nine minutes",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i'd be refreshing a block explorer like it owes me rent money",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the ghost logs in",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "like Keyser S\u00f6ze walking out of the station with the limp gone",
+          "mode": 8,
+          "score": 9
+        },
+        {
+          "quip": "a million coins asleep since 2010. scariest savings account in human history",
+          "mode": 3,
+          "score": 8.5
+        },
+        {
+          "quip": "fifty dollars riding on a man who has never once needed money",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "this is Jordan unretiring if the entire league dissolved on contact",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "\"it's me,\" reads the note, \"and i'm disappointed in all of you\"",
+          "mode": 4,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3118213",
+      "title": "Gas tops $3.70 a gallon this month",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "Mad Max except everyone is just mildly annoyed inside a Wawa",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-08T04:59:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/usgas-month-2026-12-31?marketSlug=aaagaspc-usgas-month-2026-12-31-gt3pt7000",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "i drive a Civic and i'd still feel this one in my soul",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "cable news wheels out the man standing beside a pump at dawn",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "everybody suddenly a Prius guy",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "a $100 payout buys 27 gallons. math is the real enemy here",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "Mad Max except everyone is just mildly annoyed inside a Wawa",
+          "mode": 8,
+          "score": 9
+        },
+        {
+          "quip": "nothing unites this country like being furious at a number on a sign",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "\"three seventy,\" my dad says, \"i remember ninety nine cents,\" and off we go",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "Californians laughing at us from inside their own six dollar nightmare",
+          "mode": 7,
+          "score": 8.5
+        }
+      ]
+    }
+  ]
+}

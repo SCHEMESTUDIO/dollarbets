@@ -1,170 +1,186 @@
 {
- "generated_at": "2026-12-12T01:14:49.089022+00:00",
+ "generated_at": "2026-12-13T23:35:19.249588+00:00",
  "markets": {
-  "KXNHLF10G-26DEC12VGKTOR-Y": {
-   "title": "Someone scores in the first 10 minutes tonight",
-   "platform": "kalshi",
-   "payout": 1.69,
-   "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Sports",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXNHLF10G-26DEC12VGKTOR-Y",
-     "title": "Someone scores in the first 10 minutes tonight",
-     "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 1.69,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXDEELRIP-40-RIPP": {
-   "title": "Rippling IPOs before Deel",
-   "platform": "kalshi",
-   "payout": 2.7,
-   "url": "https://kalshi.com/markets/KXDEELRIP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Financials",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXDEELRIP-40-RIPP",
-     "title": "Rippling IPOs before Deel",
-     "url": "https://kalshi.com/markets/KXDEELRIP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 2.7,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-2506418": {
-   "title": "Bab el-Mandeb ship traffic climbs back to 28",
+  "pmus-287297": {
+   "title": "Elon Musk is worth over $900 billion this year",
    "platform": "polymarket_us",
-   "payout": 2.86,
-   "url": "https://polymarket.us/event/bab-el-mandeb-avgm-2026-12-31?marketSlug=stsc-bab-el-mandeb-avgm-2026-12-31-ge28",
-   "category": "World",
+   "payout": 2.08,
+   "url": "https://polymarket.us/event/elonmusk-2026-12-31?marketSlug=pnwpc-elonmusk-2026-12-31-gt900b",
+   "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-2506418",
-     "title": "Bab el-Mandeb ship traffic climbs back to 28",
-     "url": "https://polymarket.us/event/bab-el-mandeb-avgm-2026-12-31?marketSlug=stsc-bab-el-mandeb-avgm-2026-12-31-ge28",
-     "payout": 2.86,
+     "ticker": "pmus-287297",
+     "title": "Elon Musk is worth over $900 billion this year",
+     "url": "https://polymarket.us/event/elonmusk-2026-12-31?marketSlug=pnwpc-elonmusk-2026-12-31-gt900b",
+     "payout": 2.08,
+     "same": true,
+     "sim": 1.0
+    },
+    "kalshi": {
+     "ticker": "KXMUSKNW-26DEC31-T2000",
+     "title": "Elon Musk net worth on December 31, 2026",
+     "url": "https://kalshi.com/markets/KXMUSKNW?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 100.0,
+     "same": false,
+     "sim": 0.43
+    }
+   }
+  },
+  "KXFUSION-30-JAN01": {
+   "title": "Nuclear fusion gets achieved before 2030",
+   "platform": "kalshi",
+   "payout": 2.35,
+   "url": "https://kalshi.com/markets/KXFUSION?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Science and Technology",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXFUSION-30-JAN01",
+     "title": "Nuclear fusion gets achieved before 2030",
+     "url": "https://kalshi.com/markets/KXFUSION?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 2.35,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-205118": {
-   "title": "David Lisnard wins the French presidency in 2027",
-   "platform": "polymarket_us",
+  "KXSNOWXMASEVE-24DEC26-SGF": {
+   "title": "It snows in Springfield, Missouri on Christmas Eve",
+   "platform": "kalshi",
    "payout": 3.12,
-   "url": "https://polymarket.us/event/pres-fra-2027-04-11?marketSlug=ewc-pres-fra-2027-04-11-davlis",
-   "category": "World",
+   "url": "https://kalshi.com/markets/KXSNOWXMASEVE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Climate and Weather",
    "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-205118",
-     "title": "David Lisnard wins the French presidency in 2027",
-     "url": "https://polymarket.us/event/pres-fra-2027-04-11?marketSlug=ewc-pres-fra-2027-04-11-davlis",
+    "kalshi": {
+     "ticker": "KXSNOWXMASEVE-24DEC26-SGF",
+     "title": "It snows in Springfield, Missouri on Christmas Eve",
+     "url": "https://kalshi.com/markets/KXSNOWXMASEVE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
      "payout": 3.12,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXLIGUE11HBTTS-26DEC13FCLLIL-BTTS": {
-   "title": "Lorient and Lille both score in the first half",
-   "platform": "kalshi",
-   "payout": 6.25,
-   "url": "https://kalshi.com/markets/KXLIGUE11HBTTS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Sports",
+  "pmus-3312469": {
+   "title": "Jay-Z performs Empire State of Mind at the Super Bowl",
+   "platform": "polymarket_us",
+   "payout": 4.76,
+   "url": "https://polymarket.us/event/biggame-setlist-2027-02-14?marketSlug=sbhscd-biggame-setlist-2027-02-14-empsta",
+   "category": "Entertainment",
    "alts": {
-    "kalshi": {
-     "ticker": "KXLIGUE11HBTTS-26DEC13FCLLIL-BTTS",
-     "title": "Lorient and Lille both score in the first half",
-     "url": "https://kalshi.com/markets/KXLIGUE11HBTTS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 6.25,
+    "polymarket_us": {
+     "ticker": "pmus-3312469",
+     "title": "Jay-Z performs Empire State of Mind at the Super Bowl",
+     "url": "https://polymarket.us/event/biggame-setlist-2027-02-14?marketSlug=sbhscd-biggame-setlist-2027-02-14-empsta",
+     "payout": 4.76,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-2709006": {
-   "title": "Lady Gaga is the #2 artist in America in 2027",
-   "platform": "polymarket_us",
+  "KXPRESRUNFIRSTD-28-27JAN01": {
+   "title": "A Democrat announces a 2028 presidential run this year",
+   "platform": "kalshi",
    "payout": 6.67,
-   "url": "https://polymarket.us/event/sptfy-2-artst-us-yr-2027?marketSlug=ccrc-sptfy-2-artst-us-yr-2027-ladgag",
-   "category": "Entertainment",
+   "url": "https://kalshi.com/markets/KXPRESRUNFIRSTD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Elections",
    "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2709006",
-     "title": "Lady Gaga is the #2 artist in America in 2027",
-     "url": "https://polymarket.us/event/sptfy-2-artst-us-yr-2027?marketSlug=ccrc-sptfy-2-artst-us-yr-2027-ladgag",
+    "kalshi": {
+     "ticker": "KXPRESRUNFIRSTD-28-27JAN01",
+     "title": "A Democrat announces a 2028 presidential run this year",
+     "url": "https://kalshi.com/markets/KXPRESRUNFIRSTD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
      "payout": 6.67,
      "same": true,
      "sim": 1.0
+    },
+    "polymarket_us": {
+     "ticker": "pmus-2110975",
+     "title": "AOC Announces a Presidential Run?: By June 30, 2027",
+     "url": "https://polymarket.us/event/uspres28-aleoca?marketSlug=cranc-uspres28-aleoca-2027-06-30",
+     "payout": 33.33,
+     "same": false,
+     "sim": 0.6
     }
    }
   },
-  "MOON-27DEC31": {
-   "title": "NASA puts a person on the Moon before 2028",
+  "KXDCSNOWM-26DEC-2": {
+   "title": "DC gets over two inches of snow this December",
    "platform": "kalshi",
-   "payout": 11.9,
-   "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "payout": 8.33,
+   "url": "https://kalshi.com/markets/KXDCSNOWM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Climate and Weather",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXDCSNOWM-26DEC-2",
+     "title": "DC gets over two inches of snow this December",
+     "url": "https://kalshi.com/markets/KXDCSNOWM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 8.33,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-1450208": {
+   "title": "By Any Means lands a Best Original Song nomination",
+   "platform": "polymarket_us",
+   "payout": 10.0,
+   "url": "https://polymarket.us/event/oscars-nom-bstsong-2027-01-21?marketSlug=tac-oscars-nom-bstsong-2027-01-21-byany",
+   "category": "Entertainment",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-1450208",
+     "title": "By Any Means lands a Best Original Song nomination",
+     "url": "https://polymarket.us/event/oscars-nom-bstsong-2027-01-21?marketSlug=tac-oscars-nom-bstsong-2027-01-21-byany",
+     "payout": 10.0,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXSPACEXSTARSHIP-16-26DEC20": {
+   "title": "SpaceX launches another Starship this year",
+   "platform": "kalshi",
+   "payout": 25.0,
+   "url": "https://kalshi.com/markets/KXSPACEXSTARSHIP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Science and Technology",
    "alts": {
     "kalshi": {
-     "ticker": "MOON-27DEC31",
-     "title": "NASA puts a person on the Moon before 2028",
-     "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 11.9,
+     "ticker": "KXSPACEXSTARSHIP-16-26DEC20",
+     "title": "SpaceX launches another Starship this year",
+     "url": "https://kalshi.com/markets/KXSPACEXSTARSHIP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 25.0,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-800552": {
-   "title": "Australia's central bank cuts rates this year",
-   "platform": "polymarket_us",
-   "payout": 12.5,
-   "url": "https://polymarket.us/event/cut-by-2026-12-31?marketSlug=cbpac-cut-by-2026-12-31-rba",
-   "category": "Other",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-800552",
-     "title": "Australia's central bank cuts rates this year",
-     "url": "https://polymarket.us/event/cut-by-2026-12-31?marketSlug=cbpac-cut-by-2026-12-31-rba",
-     "payout": 12.5,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXAUCTIONRECORD-27-CLA-110747000": {
-   "title": "A Monet sells for over $110 million this year",
+  "KXSATOSHIBTCYEAR-27": {
+   "title": "Satoshi moves bitcoin before 2027",
    "platform": "kalshi",
    "payout": 50.0,
-   "url": "https://kalshi.com/markets/KXAUCTIONRECORD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Entertainment",
+   "url": "https://kalshi.com/markets/KXSATOSHIBTCYEAR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Crypto",
    "alts": {
     "kalshi": {
-     "ticker": "KXAUCTIONRECORD-27-CLA-110747000",
-     "title": "A Monet sells for over $110 million this year",
-     "url": "https://kalshi.com/markets/KXAUCTIONRECORD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "ticker": "KXSATOSHIBTCYEAR-27",
+     "title": "Satoshi moves bitcoin before 2027",
+     "url": "https://kalshi.com/markets/KXSATOSHIBTCYEAR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
      "payout": 50.0,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-1885745": {
-   "title": "California gas tops $7.80 a gallon this year",
+  "pmus-3118213": {
+   "title": "Gas tops $3.70 a gallon this month",
    "platform": "polymarket_us",
    "payout": 100.0,
-   "url": "https://polymarket.us/event/cagas-highc-20261027-20261231?marketSlug=aaagaspc-cagas-highc-20261027-20261231-gt7pt8000",
+   "url": "https://polymarket.us/event/usgas-month-2026-12-31?marketSlug=aaagaspc-usgas-month-2026-12-31-gt3pt7000",
    "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1885745",
-     "title": "California gas tops $7.80 a gallon this year",
-     "url": "https://polymarket.us/event/cagas-highc-20261027-20261231?marketSlug=aaagaspc-cagas-highc-20261027-20261231-gt7pt8000",
+     "ticker": "pmus-3118213",
+     "title": "Gas tops $3.70 a gallon this month",
+     "url": "https://polymarket.us/event/usgas-month-2026-12-31?marketSlug=aaagaspc-usgas-month-2026-12-31-gt3pt7000",
      "payout": 100.0,
      "same": true,
      "sim": 1.0
