@@ -80,10 +80,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-14T07:08:06.394491+00:00",
+          "tweet_id": "2132372038337646778",
+          "reply_tweet_id": "2132372039998533660"
         },
         "telegram_channel": {
           "posted": false,
@@ -94,6 +94,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "12089403",
+        "page": "https://www.pexels.com/photo/a-room-with-lights-12089403/",
+        "photographer": "Yusuf P",
+        "license": "Pexels License",
+        "phrases": [
+          "empty server room night",
+          "wet city sidewalk dusk"
+        ],
+        "tokens": {
+          "input_tokens": 4094,
+          "output_tokens": 29
         }
       }
     },
