@@ -25,10 +25,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-14T04:36:03.595677+00:00",
+          "tweet_id": "2132333774603981281",
+          "reply_tweet_id": "2132333776265003076"
         },
         "telegram_channel": {
           "posted": false,
@@ -39,6 +39,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "29808579",
+        "page": "https://www.pexels.com/photo/serene-winter-landscape-in-kroderen-norway-29808579/",
+        "photographer": "Barnabas Davoti",
+        "license": "Pexels License",
+        "phrases": [
+          "snow falling empty street dusk",
+          "frozen lake shoreline winter evening"
+        ],
+        "tokens": {
+          "input_tokens": 4334,
+          "output_tokens": 36
         }
       }
     },
