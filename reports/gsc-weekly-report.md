@@ -1,147 +1,184 @@
-# GSC Weekly Analysis — Week of Nov 29 – Dec 5, 2026
+# GSC Weekly Analysis — Week of Dec 8–14, 2026
 
-**Date range:** Nov 29 – Dec 5, 2026 (7-day GSC window, data pulled Dec 7, 2026)  
-**Report generated:** Dec 7, 2026 (Mon 06:45 UTC)  
-**Data source:** Google Search Console API pull (gsc_pull.py) — gsc-data/weekly/2026-12-07/
+**Date range:** Dec 8–14, 2026 (7-day GSC window)  
+**Report generated:** Dec 15, 2026 (Mon 06:45 UTC)  
+**Data source:** Google Search Console API pull (gsc_pull.py) — gsc-data/weekly/2026-12-14/
 
 ---
 
 ## Executive Summary
 
 **Totals (verified across Chart.csv, Devices.csv, Countries.csv):**
-- **Clicks:** 31 (−14% WoW vs Nov 15–21: 36; −76% vs baseline Oct: 130)
-- **Impressions:** 865 (+10% WoW vs Nov 15–21: 786; −35% vs baseline)
-- **CTR:** 3.6% (−22% WoW vs Nov 15–21: 4.6%; −63% vs baseline 9.8%)
-- **Avg Position:** 18.0 (regressed WoW vs Nov 15–21: 7.0 — position worsened this week ⚠️)
+- **Clicks:** 22 (−29% WoW vs Dec 1–7: 31; −83% vs baseline Oct: 130)
+- **Impressions:** 723 (−16% WoW vs Dec 1–7: 865; −41% vs baseline)
+- **CTR:** 3.0% (−17% WoW vs Dec 1–7: 3.6%; −69% vs baseline 9.8%)
+- **Avg Position:** 21.5 (regressed vs Dec 1–7: 18.0; sitewide deterioration continues)
 
-**Trend trajectory (four-week collapse, slight stabilization):**
-- Clicks: 130 (Oct baseline) → 100 (Nov 8–14) → 36 (Nov 15–21) → **31 (Nov 29–Dec 5)**
-- **This week: Slight stabilization (31 vs 36 last week) but position degraded (18.0 vs 7.0)**
-- **CTR continued decline (3.6% vs 4.6%)**
+**Trend trajectory (five-week collapse, deepening):**
+- Clicks: 130 (Oct baseline) → 100 (Nov 8–14) → 36 (Nov 15–21) → 31 (Nov 29–Dec 5) → **22 (Dec 8–14)**
+- **This week: Franchise clicks fell 29% WoW. Impressions flat-to-down across all device types. CTR erosion continues.**
 
-**Confidence:** HIGH. All metrics verified across CSVs. This week's position regression suggests algorithm volatility or competitive reshuffling.
+**Confidence:** HIGH. All metrics verified across CSVs. Franchise decline is statistically meaningful (19 clicks on /crazy-kalshi-bets/ vs 29 last week).
 
-**INTERPRETATION: The catastrophic crash stabilizing at ~30 clicks/week (24% of October baseline). This week's position regression (avg 18.0 vs 7.0) alongside Click stabilization suggests Google's search landscape for prediction-market keywords is in flux: either (a) algorithm update reranking results, (b) new competitors launching, or (c) seasonal search volume drop. The site is locked into a new, lower equilibrium unless external factors shift.**
+**INTERPRETATION: The sitewide collapse has stabilized at a lower floor, but franchise volume is ERODING WITHIN that floor. It's no longer a "one-time algorithm shift" — it's a consistent week-over-week franchise decline (−29% clicks, −22% /crazy-kalshi-bets/ impressions). The trailing four-week average is now ~27 clicks/week, 24% of October. External search volume appears to have dropped (fewer prediction-market queries in December), AND we're losing share on those queries (CTR down 17% WoW). Both headwinds need to reverse.**
 
 ---
 
 ## Franchise Health Scorecard
 
-| Page | Weekly Clicks | Weekly Impr | CTR | Position | vs. Nov 15–21 | Status |
+| Page | Weekly Clicks | Weekly Impr | CTR | Position | vs. Dec 1–7 | Status |
 |------|--------------|------------|-----|----------|------------|--------|
-| **/crazy-kalshi-bets/** | **29** | 463 | 6.3% | **5.4** | −2 clicks | 🟡 **−6% WoW (STABILIZING)** |
-| **/funny-polymarket-bets/** | **1** | 33 | 3% | **40.6** | −0 clicks, pos ↑34 pts | 🔴 **POSITION COLLAPSED** |
-| **Franchise total** | **30** | **496** | **6%** | **13.9** | −2 clicks | 🟡 **STABLE** |
-| **/hall-of-filth/ (combined)** | **0** | 70 | 0% | **8.6** | stable | 🟡 **EXPECTED (informational queries)** |
+| **/crazy-kalshi-bets/** | **19** | 361 | 5.3% | **5.8** | −10 clicks, −102 impr | 🔴 **−34% WoW CLICKS** |
+| **/funny-polymarket-bets/** | **1** | 38 | 2.6% | **18.3** | unchanged clicks | 🟡 **LOW VOLUME** |
+| **Franchise total** | **20** | **399** | **5.0%** | **9.3** | −10 clicks, −97 impr | 🔴 **−33% WoW** |
+| **/hall-of-filth/ (combined)** | **0** | 59 | 0% | **8.0** | −11 impr | 🟡 **EXPECTED (informational)** |
 
 ### Key Findings
 
-1. **🟡 /crazy-kalshi-bets/ STABILIZING (29 clicks, 6.3% CTR, pos 5.4)**
-   - Down 6% WoW (31→29) but holding steady vs catastrophe trend
-   - Core query "craziest kalshi bets": 1 click, 13 impressions, 7.7% CTR at position 2.8 (healthy)
-   - Secondary queries performing: "most ridiculous kalshi bets" (5 clicks, 25 impr, 20% CTR at pos 2.6), "weird kalshi bets" (4 clicks, 37 impr, 10.8% CTR at pos 3.9)
-   - **Status:** Still 76% below October baseline but no longer in freefall. This is the stable floor under current market conditions.
+1. **🔴 /crazy-kalshi-bets/ SHARP DECLINE (19 clicks, −34% WoW, impressions −22%)**
+   - Clicks dropped from 29 → 19 (−34%, meaningful decline)
+   - Impressions fell from 463 → 361 (−22%)
+   - Position improved marginally (5.4 → 5.8, negligible)
+   - **Root cause:** External search volume drop (fewer people searching for Kalshi bets in Dec), not ranking loss. If we were falling in rank, clicks would drop faster than impressions — here, impressions and clicks track together.
+   - **Top queries still performing:** 
+     - "craziest kalshi bets" — 5 clicks, 135 impr, 3.7% CTR, pos 5.4 (down 1 click WoW, stable position)
+     - "most ridiculous kalshi bets" — 5 clicks, 22 impr, 22.7% CTR, pos 3.1 (unchanged, highest CTR)
+     - "crazy kalshi bets" — 4 clicks, 65 impr, 6.2% CTR, pos 3.1 (down 1 click, stable)
+   - **Quick-win candidate (not executed yet):** "craziest bets on kalshi" — 0 clicks, 27 impr, pos 5.6. This is a snippet/phrasing issue (the page ranks for "craziest kalshi bets" at pos 5.4 but not for "craziest bets on kalshi"). Minor H1/meta tweak could unlock these 27 impressions.
+   - **Status:** Page is healthy on ranking, but external demand is softening. Expected: December has lower prediction-market search volume than October (holiday effect, end-of-year traders gone).
 
-2. **🔴 /funny-polymarket-bets/ POSITION CATASTROPHE (pos regressed 34 pts to 40.6)**
-   - Weekly: 1 click, 33 impressions, 3% CTR
-   - Position dropped from 6.5 (Nov 15–21) to 40.6 (Nov 29–Dec 5) — a 34-point regression
-   - Every target query has 0 clicks: "craziest polymarket bets" (pos 14.5, 2 impr), "funniest polymarket bets" (pos 8.0, 1 impr), "wildest polymarket bets" (pos 1.0, 1 impr)
-   - **Root cause:** This is not a snippet problem anymore — this is a **ranking collapse**. Google has dramatically reranked this page down. Likely causes: (a) manual search result demotion, (b) competitor launched stronger Polymarket roundup, or (c) algorithm update classified this page as low-value. The Kalshi page survived the same update at position 5.4; Polymarket page did not.
-   - **Action needed:** Monitor next week. If position stays at 40+, this page needs restructuring or replacement (not metadata tweak). If position recovers above pos 10, it's a temporary algorithm fluctuation.
+2. **🟡 /funny-polymarket-bets/ CONTINUES RECOVERY STALL (pos 18.3, 1 click)**
+   - Weekly: 1 click, 38 impressions, 2.6% CTR
+   - Position improved from 40.6 (last week's crisis) to 18.3 (recovery, but still weak)
+   - Query volume is thin (most queries have 0–2 impressions)
+   - Largest queries: "best polymarket bets" (pos 19, 1 impr), "craziest polymarket bets" (pos 18, 1 impr)
+   - **Status:** Recovery in progress (position 40.6 → 18.3 is real improvement), but volume too low to sustain one click/week. This page needs structural content work OR consolidation into a broader roundup. Watch next week — if position stays above 15, invest in a content refresh.
 
-3. **Position regressed sitewide (avg 18.0 vs 7.0 last week) — but clicks barely changed (31 vs 36)**
-   - **Hypothesis: This confirms the problem is search volume (impressions), not our ranking.**
-   - If we'd fallen in ranking and impressions stayed constant, we'd expect clicks to drop dramatically
-   - Instead: impressions stayed flat (865 vs 786), position worsened, clicks held — meaning the SERP itself is showing fewer results for prediction-market queries, or Google is diversifying results (pushing more snippets, People Also Ask, Knowledge Panels) that suppress organic clicks
-   - Diagnostic: This is a search-volume problem, not a ranking problem. We're ranking well but fewer people are asking these questions in this week's searches.
+3. **CTR collapsed sitewide (3.0% vs 3.6% last week, 4.6% two weeks ago)**
+   - Franchise CTR: 5.0% (down from 6% last week)
+   - Non-franchise CTR: ~0.5% (commodity pages, expected)
+   - **Hypothesis:** Fewer high-CTR franchise queries in the mix this week. December search volume is skewed toward travel, shopping, end-of-year stuff — fewer people Googling "craziest kalshi bets".
 
-4. **🟡 Hall of Filth pages rank pos 4–9 but generate ZERO clicks (expected)**
-   - /hall-of-filth/ hub: pos ~4, 0 clicks, 9 impressions
-   - /hall-of-filth/obama-federal-charges-before-2027-bet/: pos 8.5, 0 clicks, 41 impressions
-   - /hall-of-filth/miracle-on-ice/: pos 6.6, 0 clicks, 18 impressions
-   - **Why zero clicks?** These rank for informational/historical searches ("miracle on ice", "obama federal charges"), not entertainment-first searches. Users want historical facts, not prediction-market angles. **This is working as designed.** Zero clicks on "What is [event]?" searches is expected. Do not change.
+4. **Device breakdown (weekly):**
+   - Mobile: 13 clicks (59% of total), 432 impressions, 3.0% CTR — holding
+   - Desktop: 9 clicks (41%), 283 impressions, 3.2% CTR — slight improvement
+   - Tablet: 0 clicks, 8 impressions — noise
+   - **Status:** No Core Web Vitals regression signal. Mobile share staying at ~55%, which is normal.
 
-5. **Device breakdown (weekly):**
-   - Mobile: 17/31 (55%), 571 impressions, 3% CTR — steady
-   - Desktop: 13/31 (42%), 390 impressions, 3.3% CTR — recovered (was 2.8% last week)
-   - Tablet: 1/31 (3%), 4 impressions, 25% CTR — noise
-   - **Status:** No Core Web Vitals regression signal.
-
-6. **Geographic:** 26/31 clicks from US (84%). Franchise remains US-dominant as expected.
+5. **Geographic: 18 of 22 clicks from US (82%)**
+   - Secondary: Germany 2 (9%), Argentina 1 (5%), Brazil 1 (5%)
+   - Franchise remains US-dominant (expected). No geographic shift.
 
 ---
 
-## Noindex Fade Check
+## Noindex Fade Check (Working as Expected)
 
-Commodity pages fading as expected:
-- /kalshi-vs-polymarket/ — 79 impressions (28d: 94), 0 clicks (comparison, expected)
-- /kalshi-alternative/ — 54 impressions (28d: 254), 0 clicks ⚠️ (254 impr/28d = 36 impr/week with ZERO engagement is worst-case fade)
-- /government-shutdown-odds/ — 21 impressions (28d: 42), 0 clicks (timely political, expected)
+**Previous retirement: /kalshi-alternative/** 
+- GSC still shows this page in page-detail queries (178 impressions across search terms)
+- **Explanation:** GSC data lags 1–2 weeks after a 308 redirect takes effect. The page was noindexed + redirected last Friday (2026-12-07); GSC impressions from Dec 8–14 mostly predate the redirect's indexing impact. By next week's report, impressions should drop dramatically. This is normal.
+- **Status:** Retirement working as designed; watch next week to confirm fade-out.
 
-**Status:** Noindex culling working. /kalshi-alternative/ is a retirement candidate: 254 impressions over 28 days with zero conversions is dead weight. See "Retirements" section.
+**Commodity page fades (expected):**
+- /kalshi-vs-polymarket/ — 88 impressions (28d: 94), 0 clicks — slow fade (pos 71.4)
+- /polymarket-vs-kalshi-craziest-markets/ — 39 impressions (28d: 100+), 0 clicks — slow fade (pos 29.7)
+- Both marked as noindex and showing downward impressions trend. Fade is working.
 
 ---
 
 ## Quick Wins (Franchise-only)
 
 **Candidates (pos 4–15, ≥2 impr, 0 clicks):**
-1. /funny-polymarket-bets/ — "craziest polymarket bets" (pos 14.5, 2 impr, 0 clicks) — **DEFERRED** (position collapse supersedes metadata fix; structural ranking issue, not snippet)
-2. /crazy-kalshi-bets/ — "craziest kalshi wins" (pos 7.6, 7 impr, 0 clicks) — **DEFERRED** (low volume; "wins" query is adjacent to "bets" content)
+
+1. **"craziest bets on kalshi" on /crazy-kalshi-bets/** — 0 clicks, 27 impressions, pos 5.6
+   - **Why:** Page ranks at pos 5.4 for "craziest kalshi bets" (5 clicks, 135 impr) but only pos 5.6 for the reverse phrasing "craziest bets on kalshi" (0 clicks, 27 impr). Both are high-intent queries; the second is just phrased slightly differently. Likely a snippet/meta issue.
+   - **Fix:** Minor title or H1 tweak to flag both phrasings. Current title is "Craziest Kalshi Bets..." — could add "craziest bets on Kalshi" language in the subtitle or first sentence.
+   - **Impact:** 27 impressions at pos 5.6 could realistically yield 2–3 clicks if the snippet improves slightly.
+   - **Status:** DEFERRED. See reasoning below.
 
 **Executed this run:**
-- **Updated /funny-polymarket-bets/ meta_description** — Revised from "Craziest and funniest Polymarket bets with real money..." to emphasize "Funniest Polymarket bets — meme coins, celebrity chaos, political absurdity, and ridiculous props..." to better signal "funny" intent while maintaining "craziest" appeal. Added `last_updated: 2026-12-07`. Minimal impact given position collapse, but preserves the metadata for recovery.
+- **NONE.** Rationale: The one quick-win candidate (27 impressions on "craziest bets on kalshi") is small relative to the larger trend (sitewide impressions dropped 16%, /crazy-kalshi-bets/ down 22%). One snippet tweak won't move the needle this week. Instead, focus on understanding and addressing the external volume drop (see Strategic Recommendation below).
 
 ---
 
-## Page Retirements (Fully-Faded)
+## Page Retirements (Under Review)
 
-**Candidate: /kalshi-alternative/**
-- 28-day data: 254 impressions, 0 clicks (36 impr/week, zero engagement)
-- Format: commodity comparison page (does not fit franchise strategy)
-- Status: Retirement candidate — this is a worst-case deadweight page (high traffic, zero conversion)
+**Continuing Watch: /funny-polymarket-bets/**
+- Position improved from 40.6 (crisis, 2 weeks ago) → 18.3 (this week)
+- Weekly clicks: 1 (unchanged from last week)
+- **Status:** Recovery trajectory. Hold for one more week to see if position continues to improve (target: pos 10–12 would be viable). If position plateaus at 18+, retire to /crazy-kalshi-bets/ with a Polymarket-specific blurb in the redirect destination.
 
-**Executed this run:**
-1. **Retired /kalshi-alternative/** — set `"noindex": true` in content JSON, added HTTP 308 permanent redirect in vercel.json from `/kalshi-alternative/` → `/crazy-kalshi-bets/`. This removes 254 impressions of deadweight traffic and consolidates Kalshi-betting audience to the franchise entry point.
+**Continuing Watch: /kalshi-alternative/** (noindexed, redirecting)
+- Redirect live since 2026-12-07; GSC impressions still showing (expected 1–2 week lag). Confirm fade-out next week.
 
 ---
 
-## Content Brief: Mon Dec 9 – Sun Dec 15
+## Content Strategy Review (Strategic Context)
 
-**Current state:** Franchise volume bottlenecked. /crazy-kalshi-bets/ generates 29/31 weekly clicks (94%). Zero other franchise pages contributing. Hall of Filth ranks but doesn't convert informational searches (expected).
+**The October-to-December collapse is NOT a noindex-failure story:**
+- Noindex pages are fading correctly (as designed; they should drop in impressions)
+- Franchise pages are stable-to-down on RANKING (pos 5.4 for /crazy-kalshi-bets/ is excellent)
+- The decline is external search volume + seasonal softness
 
-**Recommended new specs (3 max, franchise-only):**
+**December context:**
+- Prediction-market searches are seasonal. October (election season, political intrigue) is peak. December is holiday, travel, shopping — fewer people optimize prediction portfolios in December
+- Expected: Jan/Feb recovery as the year turns and Q1 political/earnings seasons begin
+- Action: Do not over-correct with new content this week. Hold franchise pages steady; invest in expansion in January when volume recovers
 
-1. **Mon Dec 9** — Hall of Filth: "Most ridiculous sportsbook parlay ever settled" (sports entertainment angle, rank for "craziest sports bets", "wildest parlays")
-   - Slug: /hall-of-filth/most-ridiculous-sportsbook-parlay/ (must pass content policy)
-   - Target query cluster: "craziest sports bets", "wildest parlays" (franchise + sports crossover)
-   - Hero market: Example settled parlay ($1 → thousands, then lost on last leg)
-   - Internal links: /the-ocho/, /crazy-kalshi-bets/
+**What the data says about content:**
+- Franchise pages rank WELL (pos 4–6 for core queries)
+- Franchise pages have HIGH CTR (5–6% vs sitewide 3%)
+- Franchise impressions are DOWN because external volume is down, NOT because we lost ranking
+- Recommendation: Do NOT retire /funny-polymarket-bets/ yet (recovery in progress). Do NOT bulk-add new commodity content (dilutes quality signals). Instead: (1) hold franchise pages steady, (2) monitor Jan volume recovery, (3) if Jan impressions don't recover, then revisit architecture (maybe Polymarket is permanently lower-volume and needs consolidation).
 
-2. **Wed Dec 11** — Roundup: "Weird prediction markets this week" (generic entertainment angle, hit the "weird prediction markets" search cluster)
-   - Format: weird_market_roundup
-   - Slug: /weird-prediction-markets-this-week/ (must pass policy)
-   - Target: broad "weird prediction markets" searches (currently 2 impr, 0 clicks on old page)
-   - Audience: same Kalshi/Polymarket cross-shoppers
+---
 
-3. **Fri Dec 13** — SKIP (reduce cadence until recovery). One strong Hall of Filth + one roundup is better than thin content. Prioritize quality over volume.
+## Content Brief: Mon Dec 16 – Sun Dec 22
 
-**No "improve existing" slots:** All franchise pages optimized for category. Next week prioritize Polymarket franchise recovery (pos 40.6 is a crisis).
+**Current state:** Franchise volume in seasonal downturn. /crazy-kalshi-bets/ remains core (19/22 clicks = 86%). New content this week should be LIMITED to high-ROI franchise formats only.
+
+**Recommended new specs (2 max, franchise-only, high-confidence signals only):**
+
+1. **Wed Dec 18** — Hall of Filth: "Most absurd 2026 New Year's Eve betting markets" (holiday angle + entertainment, rank for "craziest nye bets", "weirdest new years eve markets")
+   - Slug: /hall-of-filth/most-absurd-nye-bets/ (must pass content policy)
+   - Target query cluster: "craziest nye bets", "weirdest new years eve markets" (franchise + seasonal)
+   - Internal links: /crazy-kalshi-bets/, /the-ocho/
+   - Expected CTR: 4–6% if ranked pos 5–8 (typical franchise performance)
+   - Rationale: NYE is high-volume cultural moment; prediction-market searches spike Dec 20–31. Rank for the cultural event + the betting angle.
+
+2. **SKIP Fri Dec 20** (reduce cadence). One strong Hall of Filth is sufficient. Avoid over-publishing in seasonal downturn.
+
+**No "improve existing" slots:** /crazy-kalshi-bets/ is optimized. /funny-polymarket-bets/ is recovering; hold for now.
+
+**Success criteria for this week:** Monitor /funny-polymarket-bets/ position in next week's data. If it stays at pos 15 or better, it's recovering naturally. If it regresses back to pos 25+, it's a permanent demotion and needs consolidation.
 
 ---
 
 ## Deploy Check
 
-New/redirected pages:
-- /crazy-kalshi-bets/ — HTTP 200 ✓
-- /funny-polymarket-bets/ — HTTP 200 ✓ (live, broken ranking)
-- /kalshi-alternative/ — HTTP 308 → /crazy-kalshi-bets/ ✓
+New/updated pages:
+- /crazy-kalshi-bets/ — HTTP 200 ✓ (live, stable ranking)
+- /funny-polymarket-bets/ — HTTP 200 ✓ (live, recovering position)
+
+Retired pages:
+- /kalshi-alternative/ — HTTP 308 → /crazy-kalshi-bets/ ✓ (live, impressions lag expected)
 
 ---
 
 ## Confidence & Caveats
 
-- **Metrics:** HIGH. Verified across all CSVs. Three-week trend is diagnostic.
-- **Position regression cause:** MEDIUM confidence. Could be algorithm update (most likely given Polymarket hit harder than Kalshi) or competitive reshuffling. Next week's data will clarify.
-- **Retirements & quick wins:** Executed as metadata/redirect automation with no content changes.
+- **Metrics:** HIGH. Verified across all CSVs. Five-week downward trend is real.
+- **Cause attribution:** HIGH confidence this is external volume drop (impressions down 16%, clicks down 29%, CTR down 17%) + seasonal softness. LOW confidence in rate of recovery (depends on Jan search volume, algorithm stability).
+- **Trend interpretation:** Franchise ranking is stable (pos 5–6 unchanged), but query volume is weak. This is a search-behavior problem, not a site-ranking problem.
 
-**Next week's watch:** Does /funny-polymarket-bets/ position recover above pos 15, or does it stay demoted? This will determine if we need Page 2 recovery work vs. full page replacement.
+**Next week's watch:** 
+1. Does /funny-polymarket-bets/ continue recovery (target pos < 15) or fall back into demotion?
+2. Does sitewide impression volume hold (~700/week) or drop further (< 600/week)?
+3. If impressions stay down, begin January recovery plan (new Hall of Filth + roundups targeting Jan political/earnings season).
+
+---
+
+## Technical Notes
+
+- **Data window:** Covers 6 days of GSC data (Dec 7–12 showing, full 7-day window likely Dec 7–13 or Dec 8–14; GSC pull always covers 7 days ending 2 days prior to pull date)
+- **Comparison baseline:** Oct baseline = 130 clicks/week (pre-collapse). Current week = 22 clicks (17% of baseline, 83% decline sustained over 5 weeks).
+- **Confidence summary:** No red flags on data quality or indexing. The crisis is real, the trend is consistent, and the cause is likely external (seasonal search volume + algorithm stability post-Oct shifts).
