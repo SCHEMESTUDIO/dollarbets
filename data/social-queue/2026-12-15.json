@@ -25,10 +25,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-15T10:59:57.359416+00:00",
+          "tweet_id": "2132792773006774307",
+          "reply_tweet_id": "2132792774768337283"
         },
         "telegram_channel": {
           "posted": false,
@@ -39,6 +39,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "openverse",
+        "id": "3679c917-da2f-4c15-b920-b6abdf8bc619",
+        "page": "https://commons.wikimedia.org/w/index.php?curid=189154561",
+        "photographer": "PattayaPatrol",
+        "license": "CC BY-SA 4.0",
+        "phrases": [
+          "empty campaign stage night",
+          "stadium bleachers dusk"
+        ],
+        "tokens": {
+          "input_tokens": 7824,
+          "output_tokens": 41
         }
       }
     },
