@@ -1,0 +1,436 @@
+{
+  "generated_at": "2026-12-15T04:34:11.037982+00:00",
+  "board_type": "combo-meal",
+  "board_name": "the combo meal",
+  "market_count": 10,
+  "source": "odds_api",
+  "tier_mix": {
+    "green": 10
+  },
+  "sport_mix": {
+    "Multi": 9,
+    "NCAAF": 1
+  },
+  "board": [
+    {
+      "ticker": "PARLAY-EE63990E",
+      "title": "UCF Knights wins + Drake Bulldogs wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "clock in, cash out",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Minnesota Golden Gophers @ UCF Knights + Drake Bulldogs @ Evansville Purple Aces",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.387,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Minnesota Golden Gophers @ UCF Knights",
+          "pick": "UCF Knights wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+          "commence_time": "2026-12-27T00:30:00Z"
+        },
+        {
+          "matchup": "Drake Bulldogs @ Evansville Purple Aces",
+          "pick": "Drake Bulldogs wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20190154-1587001287-2373604366&type=Single",
+          "commence_time": "2026-12-16T01:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-16T01:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-1ED5E42D",
+      "title": "Virginia Tech Hokies wins + Drake Bulldogs wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "water is wet",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52377-4929039-8296707&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Army Black Knights @ Virginia Tech Hokies + Drake Bulldogs @ Evansville Purple Aces",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.387,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Army Black Knights @ Virginia Tech Hokies",
+          "pick": "Virginia Tech Hokies wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52377-4929039-8296707&type=Single",
+          "commence_time": "2026-12-28T19:00:00Z"
+        },
+        {
+          "matchup": "Drake Bulldogs @ Evansville Purple Aces",
+          "pick": "Drake Bulldogs wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20190154-1587001287-2373604366&type=Single",
+          "commence_time": "2026-12-16T01:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-16T01:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-196FDE52",
+      "title": "Buffalo Sabres wins + Drake Bulldogs wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "just showing up",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20179457-1585915836-2370771680&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Calgary Flames @ Buffalo Sabres + Drake Bulldogs @ Evansville Purple Aces",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.387,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Calgary Flames @ Buffalo Sabres",
+          "pick": "Buffalo Sabres wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20179457-1585915836-2370771680&type=Single",
+          "commence_time": "2026-12-16T00:10:00Z"
+        },
+        {
+          "matchup": "Drake Bulldogs @ Evansville Purple Aces",
+          "pick": "Drake Bulldogs wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20190154-1587001287-2373604366&type=Single",
+          "commence_time": "2026-12-16T01:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-16T00:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-93A5C73E",
+      "title": "Toronto Maple Leafs +1.5 + Drake Bulldogs wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "paint drying, but profitable",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20179613-1585929107-2370809976&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Toronto Maple Leafs @ Minnesota Wild + Drake Bulldogs @ Evansville Purple Aces",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.387,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Toronto Maple Leafs @ Minnesota Wild",
+          "pick": "Toronto Maple Leafs +1.5",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20179613-1585929107-2370809976&type=Single",
+          "commence_time": "2026-12-16T01:10:00Z"
+        },
+        {
+          "matchup": "Drake Bulldogs @ Evansville Purple Aces",
+          "pick": "Drake Bulldogs wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20190154-1587001287-2373604366&type=Single",
+          "commence_time": "2026-12-16T01:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-16T01:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-EDCA75C0",
+      "title": "Over 2.5 + Drake Bulldogs wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "clock in, cash out",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=2:7937572-209044079-816420615&type=Single",
+      "sport": "soccer_usa_mls",
+      "sport_display": "Multi",
+      "matchup": "New England Revolution @ Vancouver Whitecaps FC + Drake Bulldogs @ Evansville Purple Aces",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.387,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "New England Revolution @ Vancouver Whitecaps FC",
+          "pick": "Over 2.5",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "soccer_usa_mls",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=2:7937572-209044079-816420615&type=Single",
+          "commence_time": "2026-12-19T02:00:00Z"
+        },
+        {
+          "matchup": "Drake Bulldogs @ Evansville Purple Aces",
+          "pick": "Drake Bulldogs wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20190154-1587001287-2373604366&type=Single",
+          "commence_time": "2026-12-16T01:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-16T01:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-7D9EFA01",
+      "title": "Liberty Flames wins + Drake Bulldogs wins",
+      "payout": 2.61,
+      "tier": "green",
+      "quip": "checking all the boxes",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Liberty Flames @ New Mexico Lobos + Drake Bulldogs @ Evansville Purple Aces",
+      "market_type": "2-leg parlay",
+      "american_odds": 161,
+      "implied_probability": 0.383,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Liberty Flames @ New Mexico Lobos",
+          "pick": "Liberty Flames wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+          "commence_time": "2026-12-24T02:00:00Z"
+        },
+        {
+          "matchup": "Drake Bulldogs @ Evansville Purple Aces",
+          "pick": "Drake Bulldogs wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20190154-1587001287-2373604366&type=Single",
+          "commence_time": "2026-12-16T01:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-16T01:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-5083F5F3",
+      "title": "Marshall Thundering Herd wins + Drake Bulldogs wins",
+      "payout": 2.61,
+      "tier": "green",
+      "quip": "another day at the office",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52389-4929053-8296732&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Marshall Thundering Herd @ Central Michigan Chippewas + Drake Bulldogs @ Evansville Purple Aces",
+      "market_type": "2-leg parlay",
+      "american_odds": 161,
+      "implied_probability": 0.383,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Marshall Thundering Herd @ Central Michigan Chippewas",
+          "pick": "Marshall Thundering Herd wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52389-4929053-8296732&type=Single",
+          "commence_time": "2026-12-26T22:30:00Z"
+        },
+        {
+          "matchup": "Drake Bulldogs @ Evansville Purple Aces",
+          "pick": "Drake Bulldogs wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20190154-1587001287-2373604366&type=Single",
+          "commence_time": "2026-12-16T01:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-16T01:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-40057667",
+      "title": "Missouri Tigers wins + Drake Bulldogs wins",
+      "payout": 2.61,
+      "tier": "green",
+      "quip": "business as usual",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52397-4929064-8296752&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Baylor Bears @ Missouri Tigers + Drake Bulldogs @ Evansville Purple Aces",
+      "market_type": "2-leg parlay",
+      "american_odds": 161,
+      "implied_probability": 0.383,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Baylor Bears @ Missouri Tigers",
+          "pick": "Missouri Tigers wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52397-4929064-8296752&type=Single",
+          "commence_time": "2027-01-01T00:30:00Z"
+        },
+        {
+          "matchup": "Drake Bulldogs @ Evansville Purple Aces",
+          "pick": "Drake Bulldogs wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20190154-1587001287-2373604366&type=Single",
+          "commence_time": "2026-12-16T01:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-16T01:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-80F409DB",
+      "title": "UCF Knights wins + Virginia Tech Hokies wins",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "routine maintenance",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "NCAAF",
+      "matchup": "Minnesota Golden Gophers @ UCF Knights + Army Black Knights @ Virginia Tech Hokies",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Minnesota Golden Gophers @ UCF Knights",
+          "pick": "UCF Knights wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+          "commence_time": "2026-12-27T00:30:00Z"
+        },
+        {
+          "matchup": "Army Black Knights @ Virginia Tech Hokies",
+          "pick": "Virginia Tech Hokies wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52377-4929039-8296707&type=Single",
+          "commence_time": "2026-12-28T19:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T00:30:00Z"
+    },
+    {
+      "ticker": "PARLAY-B82B4CB6",
+      "title": "UCF Knights wins + Buffalo Sabres wins",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "paint drying, but profitable",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Minnesota Golden Gophers @ UCF Knights + Calgary Flames @ Buffalo Sabres",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Minnesota Golden Gophers @ UCF Knights",
+          "pick": "UCF Knights wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+          "commence_time": "2026-12-27T00:30:00Z"
+        },
+        {
+          "matchup": "Calgary Flames @ Buffalo Sabres",
+          "pick": "Buffalo Sabres wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20179457-1585915836-2370771680&type=Single",
+          "commence_time": "2026-12-16T00:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-16T00:10:00Z"
+    }
+  ]
+}

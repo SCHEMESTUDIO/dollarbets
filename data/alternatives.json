@@ -1,186 +1,170 @@
 {
- "generated_at": "2026-12-13T23:35:19.249588+00:00",
+ "generated_at": "2026-12-15T04:33:22.286620+00:00",
  "markets": {
-  "pmus-287297": {
-   "title": "Elon Musk is worth over $900 billion this year",
-   "platform": "polymarket_us",
-   "payout": 2.08,
-   "url": "https://polymarket.us/event/elonmusk-2026-12-31?marketSlug=pnwpc-elonmusk-2026-12-31-gt900b",
-   "category": "Other",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-287297",
-     "title": "Elon Musk is worth over $900 billion this year",
-     "url": "https://polymarket.us/event/elonmusk-2026-12-31?marketSlug=pnwpc-elonmusk-2026-12-31-gt900b",
-     "payout": 2.08,
-     "same": true,
-     "sim": 1.0
-    },
-    "kalshi": {
-     "ticker": "KXMUSKNW-26DEC31-T2000",
-     "title": "Elon Musk net worth on December 31, 2026",
-     "url": "https://kalshi.com/markets/KXMUSKNW?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 100.0,
-     "same": false,
-     "sim": 0.43
-    }
-   }
-  },
-  "KXFUSION-30-JAN01": {
-   "title": "Nuclear fusion gets achieved before 2030",
+  "KXAOCFIRSTENDORSE-28SEP01-AL1": {
+   "title": "AOC's first 2028 endorsee wins the nomination",
    "platform": "kalshi",
-   "payout": 2.35,
-   "url": "https://kalshi.com/markets/KXFUSION?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Science and Technology",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXFUSION-30-JAN01",
-     "title": "Nuclear fusion gets achieved before 2030",
-     "url": "https://kalshi.com/markets/KXFUSION?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 2.35,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXSNOWXMASEVE-24DEC26-SGF": {
-   "title": "It snows in Springfield, Missouri on Christmas Eve",
-   "platform": "kalshi",
-   "payout": 3.12,
-   "url": "https://kalshi.com/markets/KXSNOWXMASEVE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Climate and Weather",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXSNOWXMASEVE-24DEC26-SGF",
-     "title": "It snows in Springfield, Missouri on Christmas Eve",
-     "url": "https://kalshi.com/markets/KXSNOWXMASEVE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 3.12,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3312469": {
-   "title": "Jay-Z performs Empire State of Mind at the Super Bowl",
-   "platform": "polymarket_us",
-   "payout": 4.76,
-   "url": "https://polymarket.us/event/biggame-setlist-2027-02-14?marketSlug=sbhscd-biggame-setlist-2027-02-14-empsta",
-   "category": "Entertainment",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3312469",
-     "title": "Jay-Z performs Empire State of Mind at the Super Bowl",
-     "url": "https://polymarket.us/event/biggame-setlist-2027-02-14?marketSlug=sbhscd-biggame-setlist-2027-02-14-empsta",
-     "payout": 4.76,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXPRESRUNFIRSTD-28-27JAN01": {
-   "title": "A Democrat announces a 2028 presidential run this year",
-   "platform": "kalshi",
-   "payout": 6.67,
-   "url": "https://kalshi.com/markets/KXPRESRUNFIRSTD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "payout": 1.59,
+   "url": "https://kalshi.com/markets/KXAOCFIRSTENDORSE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Elections",
    "alts": {
     "kalshi": {
-     "ticker": "KXPRESRUNFIRSTD-28-27JAN01",
-     "title": "A Democrat announces a 2028 presidential run this year",
-     "url": "https://kalshi.com/markets/KXPRESRUNFIRSTD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 6.67,
+     "ticker": "KXAOCFIRSTENDORSE-28SEP01-AL1",
+     "title": "AOC's first 2028 endorsee wins the nomination",
+     "url": "https://kalshi.com/markets/KXAOCFIRSTENDORSE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 1.59,
      "same": true,
      "sim": 1.0
-    },
-    "polymarket_us": {
-     "ticker": "pmus-2110975",
-     "title": "AOC Announces a Presidential Run?: By June 30, 2027",
-     "url": "https://polymarket.us/event/uspres28-aleoca?marketSlug=cranc-uspres28-aleoca-2027-06-30",
-     "payout": 33.33,
-     "same": false,
-     "sim": 0.6
     }
    }
   },
-  "KXDCSNOWM-26DEC-2": {
-   "title": "DC gets over two inches of snow this December",
+  "pmus-2506424": {
+   "title": "Suez traffic climbs back to 44 ships a day",
+   "platform": "polymarket_us",
+   "payout": 2.27,
+   "url": "https://polymarket.us/event/suez-avgm-2026-12-31?marketSlug=stsc-suez-avgm-2026-12-31-ge44",
+   "category": "World",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-2506424",
+     "title": "Suez traffic climbs back to 44 ships a day",
+     "url": "https://polymarket.us/event/suez-avgm-2026-12-31?marketSlug=stsc-suez-avgm-2026-12-31-ge44",
+     "payout": 2.27,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXNEXTOUTCARBUR-26NOV28-MCAR": {
+   "title": "Carney is the first world leader out the door",
    "platform": "kalshi",
-   "payout": 8.33,
-   "url": "https://kalshi.com/markets/KXDCSNOWM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Climate and Weather",
+   "payout": 2.27,
+   "url": "https://kalshi.com/markets/KXNEXTOUTCARBUR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Politics",
    "alts": {
     "kalshi": {
-     "ticker": "KXDCSNOWM-26DEC-2",
-     "title": "DC gets over two inches of snow this December",
-     "url": "https://kalshi.com/markets/KXDCSNOWM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 8.33,
+     "ticker": "KXNEXTOUTCARBUR-26NOV28-MCAR",
+     "title": "Carney is the first world leader out the door",
+     "url": "https://kalshi.com/markets/KXNEXTOUTCARBUR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 2.27,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-1450208": {
-   "title": "By Any Means lands a Best Original Song nomination",
+  "pmus-1450137": {
+   "title": "The Tuners lands a Best Documentary Short nomination",
    "platform": "polymarket_us",
-   "payout": 10.0,
-   "url": "https://polymarket.us/event/oscars-nom-bstsong-2027-01-21?marketSlug=tac-oscars-nom-bstsong-2027-01-21-byany",
+   "payout": 3.57,
+   "url": "https://polymarket.us/event/oscars-nom-bstdocshort-2027-01-21?marketSlug=tac-oscars-nom-bstdocshort-2027-01-21-tuners",
    "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1450208",
-     "title": "By Any Means lands a Best Original Song nomination",
-     "url": "https://polymarket.us/event/oscars-nom-bstsong-2027-01-21?marketSlug=tac-oscars-nom-bstsong-2027-01-21-byany",
-     "payout": 10.0,
+     "ticker": "pmus-1450137",
+     "title": "The Tuners lands a Best Documentary Short nomination",
+     "url": "https://polymarket.us/event/oscars-nom-bstdocshort-2027-01-21?marketSlug=tac-oscars-nom-bstdocshort-2027-01-21-tuners",
+     "payout": 3.57,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXSPACEXSTARSHIP-16-26DEC20": {
-   "title": "SpaceX launches another Starship this year",
-   "platform": "kalshi",
-   "payout": 25.0,
-   "url": "https://kalshi.com/markets/KXSPACEXSTARSHIP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Science and Technology",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXSPACEXSTARSHIP-16-26DEC20",
-     "title": "SpaceX launches another Starship this year",
-     "url": "https://kalshi.com/markets/KXSPACEXSTARSHIP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 25.0,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXSATOSHIBTCYEAR-27": {
-   "title": "Satoshi moves bitcoin before 2027",
-   "platform": "kalshi",
-   "payout": 50.0,
-   "url": "https://kalshi.com/markets/KXSATOSHIBTCYEAR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Crypto",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXSATOSHIBTCYEAR-27",
-     "title": "Satoshi moves bitcoin before 2027",
-     "url": "https://kalshi.com/markets/KXSATOSHIBTCYEAR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 50.0,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3118213": {
-   "title": "Gas tops $3.70 a gallon this month",
+  "pmus-3507825": {
+   "title": "Gas dips below $3.34 this week",
    "platform": "polymarket_us",
-   "payout": 100.0,
-   "url": "https://polymarket.us/event/usgas-month-2026-12-31?marketSlug=aaagaspc-usgas-month-2026-12-31-gt3pt7000",
+   "payout": 4.55,
+   "url": "https://polymarket.us/event/usgas-loww-2026-12-20?marketSlug=aaagaspc-usgas-loww-2026-12-20-lt3pt3400",
    "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3118213",
-     "title": "Gas tops $3.70 a gallon this month",
-     "url": "https://polymarket.us/event/usgas-month-2026-12-31?marketSlug=aaagaspc-usgas-month-2026-12-31-gt3pt7000",
+     "ticker": "pmus-3507825",
+     "title": "Gas dips below $3.34 this week",
+     "url": "https://polymarket.us/event/usgas-loww-2026-12-20?marketSlug=aaagaspc-usgas-loww-2026-12-20-lt3pt3400",
+     "payout": 4.55,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-3118205": {
+   "title": "Gas stays above $3.30 this month",
+   "platform": "polymarket_us",
+   "payout": 4.55,
+   "url": "https://polymarket.us/event/usgas-month-2026-12-31?marketSlug=aaagaspc-usgas-month-2026-12-31-gt3pt3000",
+   "category": "Other",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-3118205",
+     "title": "Gas stays above $3.30 this month",
+     "url": "https://polymarket.us/event/usgas-month-2026-12-31?marketSlug=aaagaspc-usgas-month-2026-12-31-gt3pt3000",
+     "payout": 4.55,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-2709062": {
+   "title": "Taylor Swift's Patient Zero is 2027's second biggest song",
+   "platform": "polymarket_us",
+   "payout": 11.11,
+   "url": "https://polymarket.us/event/sptfy-2-song-glbl-yr-2027?marketSlug=ccrc-sptfy-2-song-glbl-yr-2027-patzer",
+   "category": "Entertainment",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-2709062",
+     "title": "Taylor Swift's Patient Zero is 2027's second biggest song",
+     "url": "https://polymarket.us/event/sptfy-2-song-glbl-yr-2027?marketSlug=ccrc-sptfy-2-song-glbl-yr-2027-patzer",
+     "payout": 11.11,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "MOON-27DEC31": {
+   "title": "NASA gets boots on the Moon before 2028",
+   "platform": "kalshi",
+   "payout": 14.29,
+   "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Science and Technology",
+   "alts": {
+    "kalshi": {
+     "ticker": "MOON-27DEC31",
+     "title": "NASA gets boots on the Moon before 2028",
+     "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 14.29,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXTRDBAN-25DEC31-27": {
+   "title": "Congress bans its own stock trading by next year",
+   "platform": "kalshi",
+   "payout": 31.25,
+   "url": "https://kalshi.com/markets/KXTRDBAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Politics",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXTRDBAN-25DEC31-27",
+     "title": "Congress bans its own stock trading by next year",
+     "url": "https://kalshi.com/markets/KXTRDBAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 31.25,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-205146": {
+   "title": "Bruno Retailleau wins the French presidency",
+   "platform": "polymarket_us",
+   "payout": 100.0,
+   "url": "https://polymarket.us/event/pres-fra-2027-04-11?marketSlug=ewc-pres-fra-2027-04-11-bruret",
+   "category": "World",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-205146",
+     "title": "Bruno Retailleau wins the French presidency",
+     "url": "https://polymarket.us/event/pres-fra-2027-04-11?marketSlug=ewc-pres-fra-2027-04-11-bruret",
      "payout": 100.0,
      "same": true,
      "sim": 1.0

@@ -1,0 +1,597 @@
+{
+  "generated_at": "2026-12-15T04:33:22.287174+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 4,
+    "polymarket_us": 6,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "KXAOCFIRSTENDORSE-28SEP01-AL1",
+      "title": "AOC's first 2028 endorsee wins the nomination",
+      "subtitle": "2028 Democratic nomination",
+      "yes_sub_title": "Yes",
+      "no_sub_title": "Yes",
+      "payout": 1.59,
+      "tier": "green",
+      "quip": "like Belichick pointing at a backup quarterback and making him rich",
+      "yes_price": "0.6300",
+      "volume": 215.95,
+      "category": "Elections",
+      "close_time": "2028-09-01T13:59:00Z",
+      "url": "https://kalshi.com/markets/KXAOCFIRSTENDORSE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 34.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "i'd like to be endorsed by AOC once, just to see what my life does",
+          "mode": 2,
+          "score": 6.5
+        },
+        {
+          "quip": "somewhere a 31-year-old with a Discord server is picking inauguration music",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "the bartender picks presidents",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "like Belichick pointing at a backup quarterback and making him rich",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "\"i'm just a girl from the Bronx with a 63 percent approval rating\"",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "one endorsement worth 59 cents and the entire DNC's blood pressure",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "kingmaker energy usually requires a castle, she's got a walkup",
+          "mode": 8,
+          "score": 5.5
+        },
+        {
+          "quip": "i will absolutely pretend i knew the guy's name first",
+          "mode": 2,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2506424",
+      "title": "Suez traffic climbs back to 44 ships a day",
+      "subtitle": "",
+      "payout": 2.27,
+      "tier": "green",
+      "quip": "your Shein order arrives three weeks early and you've already forgotten what it was",
+      "yes_price": "0.4400",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-01-19T14:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/suez-avgm-2026-12-31?marketSlug=stsc-suez-avgm-2026-12-31-ge44",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "i monitor canal throughput now. this is what the internet did to me",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "44 boats, one guy in Ismailia counting out loud, nobody checking his math",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "boats are back, baby",
+          "mode": 9,
+          "score": 3
+        },
+        {
+          "quip": "your Shein order arrives three weeks early and you've already forgotten what it was",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "the Ever Given sitting sideways in my brain, paying zero rent, since 2021",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "shipping lanes are the offensive line of the global economy, nobody claps",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "nothing more electric than infrastructure quietly doing the thing again",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "\"traffic's good today\" says the pilot boat guy, happiest man on earth",
+          "mode": 4,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "KXNEXTOUTCARBUR-26NOV28-MCAR",
+      "title": "Carney is the first world leader out the door",
+      "subtitle": "Canada and UK Prime Ministers",
+      "yes_sub_title": "Mark Carney",
+      "no_sub_title": "Mark Carney",
+      "payout": 2.27,
+      "tier": "green",
+      "quip": "\"as a former central banker i am resigning at the neutral rate\"",
+      "yes_price": "0.4400",
+      "volume": 0.0,
+      "category": "Politics",
+      "close_time": "2035-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXNEXTOUTCARBUR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 59.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "i will be devastated by this and i could not explain to you why",
+          "mode": 2,
+          "score": 6.5
+        },
+        {
+          "quip": "Canada ran out of patience faster than a Tim Hortons drive thru at 7am",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "sorry about that, eh",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "\"as a former central banker i am resigning at the neutral rate\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "hired a banker to coach the team, shocked when the locker room turned",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "44 cents on the man who survived Brexit AND the loonie",
+          "mode": 5,
+          "score": 6
+        },
+        {
+          "quip": "last cabinet meeting ends with him explaining bond yields to an empty room",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "honestly rooting for the only leader alive who can read a yield curve",
+          "mode": 3,
+          "score": 5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1450137",
+      "title": "The Tuners lands a Best Documentary Short nomination",
+      "subtitle": "",
+      "payout": 3.57,
+      "tier": "yellow",
+      "quip": "$3.57 is more than this entire category made at the box office",
+      "yes_price": "0.2800",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-05T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/oscars-nom-bstdocshort-2027-01-21?marketSlug=tac-oscars-nom-bstdocshort-2027-01-21-tuners",
+      "platform": "polymarket_us",
+      "score": 38.0,
+      "quip_alts": [
+        {
+          "quip": "i haven't willingly watched a documentary short since a substitute teacher left the room",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "piano guys get theirs",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "forty minutes of piano tuning and i am openly weeping by minute twelve",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "$3.57 is more than this entire category made at the box office",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "Whiplash, except the villain is an A slightly flat and it wins",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "documentary short is the special teams unit of the Academy Awards",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "\"thank you to the Academy, and to string tension\"",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "i'll watch anything where a craftsman has violent opinions about felt",
+          "mode": 3,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3507825",
+      "title": "Gas dips below $3.34 this week",
+      "subtitle": "",
+      "payout": 4.55,
+      "tier": "yellow",
+      "quip": "cheap gas is the Costco hot dog of macroeconomics",
+      "yes_price": "0.2200",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2026-12-28T04:59:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/usgas-loww-2026-12-20?marketSlug=aaagaspc-usgas-loww-2026-12-20-lt3pt3400",
+      "platform": "polymarket_us",
+      "score": 50.0,
+      "quip_alts": [
+        {
+          "quip": "i'd drive forty minutes across town to save eleven cents and call it discipline",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "dad sends the family chat a photo of the pump like it's a newborn",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "premium is still a scam",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "$3.33 and my tank light has been on since Tuesday out of principle",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "huge week for guys with trucks they have never once put anything in",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "cheap gas is the Costco hot dog of macroeconomics",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "i'm in a glass case of emotion in the Wawa parking lot",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "nothing humbles a grown man like being genuinely thrilled about a decimal",
+          "mode": 3,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3118205",
+      "title": "Gas stays above $3.30 this month",
+      "subtitle": "",
+      "payout": 4.55,
+      "tier": "yellow",
+      "quip": "New Jersey sitting there getting it pumped for them, completely unbothered",
+      "yes_price": "0.2200",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-08T04:59:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/usgas-month-2026-12-31?marketSlug=aaagaspc-usgas-month-2026-12-31-gt3pt3000",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "my commute has quietly become a subscription service i cannot cancel",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the Exxon sign guy climbs the ladder again, third time this week, no raise",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "walk, i guess",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "$3.30 a gallon against a $4.55 payout, only one of those is moving",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "New Jersey sitting there getting it pumped for them, completely unbothered",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "gas prices are the Knicks of economic indicators, somehow always a conversation",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "Mad Max was a documentary about the dollar thirty cent difference",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "say what you want, i respect a number that refuses to move",
+          "mode": 3,
+          "score": 5.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2709062",
+      "title": "Taylor Swift's Patient Zero is 2027's second biggest song",
+      "subtitle": "",
+      "payout": 11.11,
+      "tier": "orange",
+      "quip": "whoever lands number one should probably move and change their name",
+      "yes_price": "0.0900",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-12-16T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/sptfy-2-song-glbl-yr-2027?marketSlug=ccrc-sptfy-2-song-glbl-yr-2027-patzer",
+      "platform": "polymarket_us",
+      "score": 43.0,
+      "quip_alts": [
+        {
+          "quip": "my algorithm already knows this and has chosen not to tell me",
+          "mode": 2,
+          "score": 6.5
+        },
+        {
+          "quip": "number two forever, Travis",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "the Wrapped screenshot discourse is already scheduled for December 2027",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "a song that doesn't exist yet pays eleven to one. that's songwriting",
+          "mode": 5,
+          "score": 6
+        },
+        {
+          "quip": "whoever lands number one should probably move and change their name",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "naming a song Patient Zero is a Contagion sequel nobody requested",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "finishing second to Taylor is being the best quarterback who isn't Mahomes",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "i'm going to cry to this in a rental car outside a Hampton Inn",
+          "mode": 3,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "MOON-27DEC31",
+      "title": "NASA gets boots on the Moon before 2028",
+      "subtitle": "Moon landing",
+      "yes_sub_title": "Before 2028",
+      "no_sub_title": "Before 2028",
+      "payout": 14.29,
+      "tier": "orange",
+      "quip": "the flag plant gets ruined by one guy filming it vertically",
+      "yes_price": "0.0700",
+      "volume": 238394.34,
+      "category": "Science and Technology",
+      "close_time": "2027-12-31T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 124.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "the flag plant gets ruined by one guy filming it vertically",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i'll watch the whole landing with my phone in my other hand like a coward",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "seven cents of hope, which is a rounding error on the fuel invoice",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "moon's still there, right?",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "\"houston we have a, hold on, my ring light just fell over\"",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "Florida gets the launch and the traffic, exactly as it deserves",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "Kubrick isn't around to shoot it this time and i'm nervous",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "i would take a full week off work for this and tell my boss why",
+          "mode": 3,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "ticker": "KXTRDBAN-25DEC31-27",
+      "title": "Congress bans its own stock trading by next year",
+      "subtitle": "Before Jan 21, 2029",
+      "yes_sub_title": "Before Jan 1, 2027",
+      "no_sub_title": "Before 2027",
+      "payout": 31.25,
+      "tier": "red",
+      "quip": "a portfolio with a better win rate than every team in Washington",
+      "yes_price": "0.0320",
+      "volume": 296801.97,
+      "category": "Politics",
+      "close_time": "2027-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXTRDBAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 121.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "i trade worse than them and i don't even get the classified briefings",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "spouses across the capital suddenly develop a gift for semiconductor timing",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "the fox files paperwork",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "$31.25 payout, roughly one lunch in the Senate dining room",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "a portfolio with a better win rate than every team in Washington",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "like asking a referee to start calling fouls on himself, in writing",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "Boiler Room, except everybody on the floor has a committee assignment",
+          "mode": 8,
+          "score": 7
+        },
+        {
+          "quip": "sincerely, stupidly, i want to see this one get a vote",
+          "mode": 3,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-205146",
+      "title": "Bruno Retailleau wins the French presidency",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "the special teams coordinator getting handed the keys at a blue blood program",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-04-26T03:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/pres-fra-2027-04-11?marketSlug=ewc-pres-fra-2027-04-11-bruret",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "i learned this man's name eleven seconds ago and i'm already emotionally invested",
+          "mode": 2,
+          "score": 6.5
+        },
+        {
+          "quip": "a hundred to one on a guy from the Vend\u00e9e. the VEND\u00c9E",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "Vend\u00e9e's finest hour",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "first act in office is banning something you didn't know was legal",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "the special teams coordinator getting handed the keys at a blue blood program",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "France will protest this and also everything else happening that Tuesday",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "every French election ends like the last twenty minutes of a heist movie",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "\"bonsoir, i have been standing here the entire time\"",
+          "mode": 4,
+          "score": 8
+        }
+      ]
+    }
+  ]
+}
