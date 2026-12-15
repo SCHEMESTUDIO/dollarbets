@@ -80,10 +80,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-15T19:45:34.786319+00:00",
+          "tweet_id": "2132925050752037049",
+          "reply_tweet_id": "2132925052144562321"
         },
         "telegram_channel": {
           "posted": false,
@@ -94,6 +94,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "openverse",
+        "id": "1911a96b-ccee-4dd4-bed1-b29bfa12859e",
+        "page": "https://commons.wikimedia.org/w/index.php?curid=170795883",
+        "photographer": "J. Morin/ESO",
+        "license": "CC BY 4.0",
+        "phrases": [
+          "moonlit desert crater field",
+          "launch pad gantry at dusk"
+        ],
+        "tokens": {
+          "input_tokens": 6883,
+          "output_tokens": 43
         }
       }
     },
