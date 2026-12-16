@@ -135,10 +135,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-16T06:47:29.156542+00:00",
+          "tweet_id": "2133091624745882011",
+          "reply_tweet_id": "2133091626633335078"
         },
         "telegram_channel": {
           "posted": false,
@@ -149,6 +149,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "openverse",
+        "id": "d61c51fd-d3a7-4de6-85c8-55d88c23ea7e",
+        "page": "https://www.rawpixel.com/image/3295680/free-photo-image-soccer-field-creative-commons-stadium",
+        "photographer": "unknown",
+        "license": "CC0 1.0",
+        "phrases": [
+          "Paris palace courtyard dusk",
+          "empty stadium tunnel night"
+        ],
+        "tokens": {
+          "input_tokens": 7577,
+          "output_tokens": 45
         }
       }
     }
