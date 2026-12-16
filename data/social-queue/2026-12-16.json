@@ -80,10 +80,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-16T11:51:43.428468+00:00",
+          "tweet_id": "2133168188716109968",
+          "reply_tweet_id": "2133168190377042348"
         },
         "telegram_channel": {
           "posted": false,
@@ -94,6 +94,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "4135319",
+        "page": "https://www.pexels.com/photo/stairs-of-a-building-from-the-glass-windows-4135319/",
+        "photographer": "Steve Pancrate",
+        "license": "Pexels License",
+        "phrases": [
+          "empty open plan office dusk",
+          "glass office tower rain night"
+        ],
+        "tokens": {
+          "input_tokens": 3647,
+          "output_tokens": 30
         }
       }
     },
