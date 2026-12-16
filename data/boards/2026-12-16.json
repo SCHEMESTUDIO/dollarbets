@@ -1,0 +1,597 @@
+{
+  "generated_at": "2026-12-16T03:33:50.819601+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 4,
+    "polymarket_us": 6,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "pmus-3095588",
+      "title": "Paul Rudd hosts SNL next January",
+      "subtitle": "",
+      "payout": 2.04,
+      "tier": "green",
+      "quip": "Lorne calling the same five contacts like a guy reordering Chipotle",
+      "yes_price": "0.4900",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-14T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/snlhost-2027-01?marketSlug=phc-snlhost-2027-01-paurud",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "the five-timers jacket is getting a second zipper",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "i will watch the monologue and then immediately go to bed, same as always",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "this man has not aged since 1998 and nobody in science will address it",
+          "mode": 3,
+          "score": 8.5
+        },
+        {
+          "quip": "\"hey. look at us. who woulda thought? not me.\"",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "he has hosted 2.04 times, which sounds about right",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "like bringing in the veteran closer for a Tuesday game in April",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "Lorne calling the same five contacts like a guy reordering Chipotle",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "Ant-Man off the bench",
+          "mode": 9,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3326520",
+      "title": "Anthropic clears 18,950 big-ticket customers next year",
+      "subtitle": "",
+      "payout": 2.22,
+      "tier": "green",
+      "quip": "18,950 customers and 18,949 of them use it to soften Slack messages",
+      "yes_price": "0.4500",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-04-15T03:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/ant-q4cust100k-2027-03-31-above?marketSlug=kpic-ant-q4cust100k-2027-03-31-above-18950",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "every mid-size law firm quietly budgeting for a second Claude",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "my company pays for this so i can rename files faster",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "18,950 customers and 18,949 of them use it to soften Slack messages",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "\"per my last prompt,\" says a VP who hasn't written an email since March",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "this is a 14-3 season nobody outside the building noticed",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "somewhere a consulting firm is dying and i am clapping",
+          "mode": 7,
+          "score": 7.5
+        },
+        {
+          "quip": "the CFO signed off",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "enterprise procurement is quietly the most violent sport in America",
+          "mode": 3,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXCOPPAITALIA1H-26DEC16NAPFIO-TIE",
+      "title": "Tonight's first half ends in a tie",
+      "subtitle": "NAP vs FIO (Dec 16)",
+      "yes_sub_title": "Tie 1st Half",
+      "no_sub_title": "Tie 1st Half",
+      "payout": 2.56,
+      "tier": "green",
+      "quip": "the Seinfeld half. nobody learns anything, nobody hugs",
+      "yes_price": "0.3900",
+      "volume": 10.0,
+      "category": "Sports",
+      "close_time": "2026-12-18T20:00:00Z",
+      "url": "https://kalshi.com/markets/KXCOPPAITALIA1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 79.0,
+      "_specificity": 5,
+      "quip_alts": [
+        {
+          "quip": "both teams jog off to boos and a Spotify ad for a mattress",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "i have been tied at halftime for my entire adult life",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "forty five minutes of absolutely nothing, executed flawlessly",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "$2.56 on nothing happening, less than the beer you already spilled",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "like a November Big Ten game but everyone is wearing shorts",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "\"good news in here, fellas. we are not losing.\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "stalemate, as intended",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "the Seinfeld half. nobody learns anything, nobody hugs",
+          "mode": 8,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXUECL1HSPREAD-26DEC17ATAMJA-ATA2",
+      "title": "Atalanta leads by two at halftime",
+      "subtitle": "ATA vs MJA (Dec 17)",
+      "yes_sub_title": "Atalanta wins the 1H by more than 1.5 goals",
+      "no_sub_title": "Atalanta wins the 1H by more than 1.5 goals",
+      "payout": 3.03,
+      "tier": "yellow",
+      "quip": "like an Oregon offense wandering into Serie A by clerical error",
+      "yes_price": "0.3300",
+      "volume": 1376.94,
+      "category": "Sports",
+      "close_time": "2026-12-19T20:00:00Z",
+      "url": "https://kalshi.com/markets/KXUECL1HSPREAD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 114.0,
+      "_specificity": 10,
+      "quip_alts": [
+        {
+          "quip": "Bergamo rowdy before the first cigarette of the night burns down",
+          "mode": 1,
+          "score": 6.5
+        },
+        {
+          "quip": "i only know Atalanta because i drafted them in a video game in 2019",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "nobody on earth does a violent twenty minutes like these guys",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "two goals before the whistle pays three bucks. Bergamo arithmetic",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "like an Oregon offense wandering into Serie A by clerical error",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "the away bench already checking flights out of Milan",
+          "mode": 7,
+          "score": 7.5
+        },
+        {
+          "quip": "halftime mercy rule",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "i'm setting an alarm for the 40th minute and that's my whole evening",
+          "mode": 2,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3312409",
+      "title": "Jay-Z opens the Big Game halftime with Otis",
+      "subtitle": "",
+      "payout": 4.17,
+      "tier": "yellow",
+      "quip": "Kanye in a hotel room typing and deleting, typing and deleting",
+      "yes_price": "0.2400",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-22T04:59:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/biggame-firstsong-2027-02-14?marketSlug=sbhscd-biggame-firstsong-2027-02-14-otis",
+      "platform": "polymarket_us",
+      "score": 47.0,
+      "quip_alts": [
+        {
+          "quip": "Kanye in a hotel room typing and deleting, typing and deleting",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i will do the horn part out loud, alone, in my living room",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "\"sounds so soulful, don't you agree?\" and then 70,000 people lose it",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "$4.17 says the horns hit before he says a single word",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "opening with Otis is leading off with your closer in the first inning",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "a Maybach sawed in half is still the hardest flex in music",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "the throne, reconvened",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "i've had this queued since 2011 waiting for exactly this moment",
+          "mode": 2,
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3094855",
+      "title": "The 30-year Treasury yield tops 5.5% this month",
+      "subtitle": "",
+      "payout": 6.67,
+      "tier": "yellow",
+      "quip": "boomers thrilled, everyone born after 1990 eating drywall for dinner",
+      "yes_price": "0.1500",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-11T04:59:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/30yr-hi-mth-12-2026?marketSlug=thryc-30yr-hi-mth-12-2026-gte5pt50",
+      "platform": "polymarket_us",
+      "score": 40.0,
+      "quip_alts": [
+        {
+          "quip": "the bond guys start speaking a language only they find erotic",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "i do not own a single bond and i will still argue about this at dinner",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "mortgage hits 9%, the house becomes a shed, the shed costs $700k",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "\"we remain data dependent,\" he says, sweating through a navy suit",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "the 30-year is the offensive lineman of finance and it just got blown up",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "boomers thrilled, everyone born after 1990 eating drywall for dinner",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "duration got decked",
+          "mode": 9,
+          "score": 4.5
+        },
+        {
+          "quip": "my rate lock expired and so did my will to live",
+          "mode": 2,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXMODELHIGH-27-1550-CLAU",
+      "title": "Claude is first to hit 1550 on Text Arena",
+      "subtitle": "Before 2027",
+      "yes_sub_title": "Claude",
+      "no_sub_title": "Claude",
+      "payout": 8.33,
+      "tier": "orange",
+      "quip": "the Spurs of chatbots. fundamentals, bad uniforms, no dunks",
+      "yes_price": "0.1200",
+      "volume": 146739.06,
+      "category": "Science and Technology",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 132.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "it wins and then immediately apologizes to the other models",
+          "mode": 1,
+          "score": 6.5
+        },
+        {
+          "quip": "i'd be genuinely happy for it, which is a weird thing to feel about software",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "$8.33 on the one that says sorry. feels correct",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "\"i want to be clear i could be wrong about being the best.\"",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "the Spurs of chatbots. fundamentals, bad uniforms, no dunks",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "San Francisco's politest roommate finally wins something",
+          "mode": 7,
+          "score": 7
+        },
+        {
+          "quip": "the quiet kid cooks",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "this is Rudy getting carried off the field by the other LLMs",
+          "mode": 8,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "MOON-27DEC31",
+      "title": "NASA puts a person on the Moon before 2028",
+      "subtitle": "Moon landing",
+      "yes_sub_title": "Before 2028",
+      "no_sub_title": "Before 2028",
+      "payout": 14.29,
+      "tier": "orange",
+      "quip": "$14.29 to watch a grown man litter on another world",
+      "yes_price": "0.0700",
+      "volume": 238473.5,
+      "category": "Science and Technology",
+      "close_time": "2027-12-31T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 129.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "first words from the surface are a sponsor read for a mattress company",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i'll call my dad, he'll pretend he isn't crying, we will never discuss it",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "we pulled this off with slide rules once and i still can't get over it",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "$14.29 to watch a grown man litter on another world",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "\"Houston, be advised, the vibes up here are immaculate.\"",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "like a franchise dusting off the exact play that worked in 1972",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "sequel greenlit, budget approved",
+          "mode": 9,
+          "score": 4.5
+        },
+        {
+          "quip": "i would take a sick day for this with zero hesitation",
+          "mode": 2,
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1131753",
+      "title": "Microsoft launches a dollar stablecoin next year",
+      "subtitle": "",
+      "payout": 50.0,
+      "tier": "red",
+      "quip": "Clippy returns holding a seed phrase and he will not leave",
+      "yes_price": "0.0200",
+      "volume": 0,
+      "category": "Crypto",
+      "close_time": "2027-01-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/mag7-stablecoin-2026-12-31?marketSlug=tklc-mag7-stablecoin-2026-12-31-micros",
+      "platform": "polymarket_us",
+      "score": 50.0,
+      "quip_alts": [
+        {
+          "quip": "Clippy returns holding a seed phrase and he will not leave",
+          "mode": 1,
+          "score": 9
+        },
+        {
+          "quip": "i'd honestly rather be paid in Microsoft Points, at least those had dignity",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "$50 says Excel gets a tab called wallet and nobody can delete it",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "\"it's in the Teams sidebar now. no, you cannot remove it.\"",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "Xbox Live currency, except this one can take down your 401k",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "the LinkedIn posts about this will be the actual punishment",
+          "mode": 7,
+          "score": 7.5
+        },
+        {
+          "quip": "MSCoin. blue screen included",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "i'm getting this through a Windows update i did not approve",
+          "mode": 2,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2407968",
+      "title": "Marco Rubio gets impeached before mid-2027",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "$100 payout, exactly one dollar per senator. convenient",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-07-15T03:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/congress-impeach-2027-06-30?marketSlug=pic-congress-impeach-2027-06-30-rubio",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "he reaches for the water bottle one final, historic time",
+          "mode": 8,
+          "score": 9
+        },
+        {
+          "quip": "i had to look up whether you can even impeach a Secretary of State. you can",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "$100 payout, exactly one dollar per senator. convenient",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "\"let's be clear, Washington has been talking about this for weeks.\"",
+          "mode": 4,
+          "score": 6.5
+        },
+        {
+          "quip": "like benching a 4-0 quarterback because the owner read one tweet",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "Florida man, federal edition",
+          "mode": 7,
+          "score": 7
+        },
+        {
+          "quip": "the water bottle trembles",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "nothing unites this country like a C-SPAN trial nobody actually watches",
+          "mode": 3,
+          "score": 7
+        }
+      ]
+    }
+  ]
+}
