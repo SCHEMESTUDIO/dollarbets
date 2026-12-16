@@ -135,10 +135,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-16T21:55:40.719383+00:00",
+          "tweet_id": "2133320178914251244",
+          "reply_tweet_id": "2133320180512256189"
         },
         "telegram_channel": {
           "posted": false,
@@ -149,6 +149,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "29320941",
+        "page": "https://www.pexels.com/photo/monochrome-staircase-with-mysterious-artwork-29320941/",
+        "photographer": "Anh Ha",
+        "license": "Pexels License",
+        "phrases": [
+          "senate chamber empty seats",
+          "marble staircase dusk"
+        ],
+        "tokens": {
+          "input_tokens": 4324,
+          "output_tokens": 30
         }
       }
     }
