@@ -25,10 +25,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-16T08:07:48.277109+00:00",
+          "tweet_id": "2133111837147160699",
+          "reply_tweet_id": "2133111839315620040"
         },
         "telegram_channel": {
           "posted": false,
@@ -39,6 +39,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "19472855",
+        "page": "https://www.pexels.com/photo/view-of-bright-sun-through-the-window-of-an-airplane-19472855/",
+        "photographer": "Traveler stories photos  \u65c5\u4eba\u6545\u4e8b\u76f8\u7247\u96c6",
+        "license": "Pexels License",
+        "phrases": [
+          "empty stadium night stage lights",
+          "hotel room window dusk"
+        ],
+        "tokens": {
+          "input_tokens": 4338,
+          "output_tokens": 31
         }
       }
     },
