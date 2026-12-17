@@ -1,26 +1,28 @@
 {
-  "generated_at": "2026-12-17T14:51:44.644474+00:00",
+  "generated_at": "2026-12-17T20:16:46.204761+00:00",
   "board_type": "underdogs",
   "board_name": "underdogs",
   "market_count": 5,
   "source": "odds_api",
   "tier_mix": {
     "yellow": 2,
-    "orange": 3
+    "orange": 2,
+    "red": 1
   },
   "sport_mix": {
     "NBA": 1,
     "NFL": 2,
-    "EPL": 2
+    "EPL": 1,
+    "NCAAB": 1
   },
   "board": [
     {
       "ticker": "SB-81110639",
       "title": "Mavericks walk into Philly and beat the Sixers",
-      "payout": 3.6,
+      "payout": 3.75,
       "tier": "yellow",
       "quip": "Embiid's status report is doing the heavy lifting",
-      "yes_price": "0.28",
+      "yes_price": "0.27",
       "category": "NBA",
       "platform": "fanduel",
       "platform_display": "FanDuel",
@@ -30,17 +32,17 @@
       "sport_display": "NBA",
       "matchup": "Dallas Mavericks @ Philadelphia 76ers",
       "market_type": "h2h",
-      "american_odds": 260,
-      "implied_probability": 0.278,
+      "american_odds": 275,
+      "implied_probability": 0.267,
       "has_deep_link": true
     },
     {
       "ticker": "SB-D1E73751",
       "title": "Chargers shock the 49ers in LA",
-      "payout": 6.4,
+      "payout": 5.6,
       "tier": "yellow",
       "quip": "Herbert finally gets a Sunday that ends well",
-      "yes_price": "0.16",
+      "yes_price": "0.18",
       "category": "NFL",
       "platform": "betrivers",
       "platform_display": "BetRivers",
@@ -50,8 +52,8 @@
       "sport_display": "NFL",
       "matchup": "San Francisco 49ers @ Los Angeles Chargers",
       "market_type": "h2h",
-      "american_odds": 540,
-      "implied_probability": 0.156,
+      "american_odds": 460,
+      "implied_probability": 0.179,
       "has_deep_link": true
     },
     {
@@ -75,29 +77,9 @@
       "has_deep_link": true
     },
     {
-      "ticker": "SB-37E38F8E",
-      "title": "Coventry stun Bournemouth on the south coast",
-      "payout": 8.0,
-      "tier": "orange",
-      "quip": "Frank Lampard's Championship side crashing the Cherries' Premier League party",
-      "yes_price": "0.12",
-      "category": "EPL",
-      "platform": "fanduel",
-      "platform_display": "FanDuel",
-      "url": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631541344&selectionId=48043",
-      "close_time": "2026-12-19T15:00:00Z",
-      "sport": "soccer_epl",
-      "sport_display": "EPL",
-      "matchup": "Coventry City @ Bournemouth",
-      "market_type": "h2h",
-      "american_odds": 700,
-      "implied_probability": 0.125,
-      "has_deep_link": true
-    },
-    {
       "ticker": "SB-4D62FD75",
       "title": "Dolphins go to Lambeau and win",
-      "payout": 8.5,
+      "payout": 8.3,
       "tier": "orange",
       "quip": "Tua in the cold, a horror franchise reboot",
       "yes_price": "0.12",
@@ -110,8 +92,28 @@
       "sport_display": "NFL",
       "matchup": "Miami Dolphins @ Green Bay Packers",
       "market_type": "h2h",
-      "american_odds": 750,
-      "implied_probability": 0.118,
+      "american_odds": 730,
+      "implied_probability": 0.12,
+      "has_deep_link": true
+    },
+    {
+      "ticker": "SB-CEDAB723",
+      "title": "Coppin St shocks Liberty on the road",
+      "payout": 23.0,
+      "tier": "red",
+      "quip": "MEAC cellar dwellers storming the Vines Center, Hoosiers style",
+      "yes_price": "0.04",
+      "category": "NCAAB",
+      "platform": "draftkings",
+      "platform_display": "DraftKings",
+      "url": "https://sportsbook.draftkings.com/?outcomes=0ML87719690_3",
+      "close_time": "2026-12-18T00:00:00Z",
+      "sport": "basketball_ncaab",
+      "sport_display": "NCAAB",
+      "matchup": "Coppin St Eagles @ Liberty Flames",
+      "market_type": "h2h",
+      "american_odds": 2200,
+      "implied_probability": 0.043,
       "has_deep_link": true
     }
   ]
