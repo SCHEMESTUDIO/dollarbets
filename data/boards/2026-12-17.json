@@ -1,0 +1,597 @@
+{
+  "generated_at": "2026-12-17T02:07:55.998654+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 4,
+    "polymarket_us": 6,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "pmus-1464728",
+      "title": "Bruno Mars wins Best R&B Song",
+      "subtitle": "",
+      "payout": 2.04,
+      "tier": "green",
+      "quip": "Bruno at the Grammys is Alabama scheduling a cupcake in September",
+      "yes_price": "0.4900",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-22T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/grammys-brbs-2027-02-07?marketSlug=tac-grammys-brbs-2027-02-07-danme",
+      "platform": "polymarket_us",
+      "score": 40.0,
+      "quip_alts": [
+        {
+          "quip": "he accepts in a fedora, thanks nobody by name, moonwalks into a Cadillac ad",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "I will be slow dancing alone in my kitchen, do not perceive me",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "the man has not made a bad song since 2010 and it's getting suspicious",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "silk shirt money",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "the Meryl Streep of categories nobody stays up to watch",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "Bruno at the Grammys is Alabama scheduling a cupcake in September",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "49 cents, roughly what the trophy costs to manufacture",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "my shower setlist finally has institutional backing",
+          "mode": 2,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3551149",
+      "title": "Pacific Palisades homes stay above $3 million",
+      "subtitle": "",
+      "payout": 2.22,
+      "tier": "green",
+      "quip": "the rebuild comes with a wine fridge and a mandatory Erewhon membership",
+      "yes_price": "0.4500",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-31T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/palisadeszhvi-dec-2027-01-16?marketSlug=hpizlw-palisadeszhvi-dec-2027-01-16-gt3070k",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "I will never own a home and this is my entire real estate portfolio",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the rebuild comes with a wine fridge and a mandatory Erewhon membership",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "$3,070,000 buys four walls, a view, and an insurer that won't return calls",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "the dirt does not care",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "Chinatown, except the whole third act is homeowners insurance",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "scrolling Zillow in cities I cannot afford is my actual Sunday service",
+          "mode": 2,
+          "score": 6.5
+        },
+        {
+          "quip": "appreciation out there is undefeated against fire, God, and arithmetic",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "like a franchise value going up while the team wins 19 games",
+          "mode": 6,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXEARTHQUAKEJAPAN-30",
+      "title": "Japan gets an 8.0 earthquake before 2030",
+      "subtitle": "Before 2030",
+      "yes_sub_title": "Before 2030",
+      "no_sub_title": "Before 2030",
+      "payout": 2.94,
+      "tier": "green",
+      "quip": "the vending machines stay upright out of pure national spite",
+      "yes_price": "0.3400",
+      "volume": 47141.5,
+      "category": "Climate and Weather",
+      "close_time": "2030-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXEARTHQUAKEJAPAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 84.0,
+      "_specificity": 10,
+      "quip_alts": [
+        {
+          "quip": "I think about the Tokyo subway map more than I think about my family",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "their building codes are genuinely the most impressive thing our species does",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "the vending machines stay upright out of pure national spite",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "the plates have plans",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "34 cents says the fault line is already stretching",
+          "mode": 5,
+          "score": 6.5
+        },
+        {
+          "quip": "the only country that would answer this with an apology and a revised timetable",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "the Big One, but with subtitles and better infrastructure",
+          "mode": 8,
+          "score": 7
+        },
+        {
+          "quip": "every time I stay there I check the ceiling bolts like a coward",
+          "mode": 2,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2407966",
+      "title": "RFK Jr gets impeached by mid-2027",
+      "subtitle": "",
+      "payout": 4.55,
+      "tier": "yellow",
+      "quip": "\"i have been impeached before. ask the bear.\"",
+      "yes_price": "0.2200",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-07-15T03:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/congress-impeach-2027-06-30?marketSlug=pic-congress-impeach-2027-06-30-kennedy",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "the hearing pauses so he can finish a set of pushups on the dais",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "\"i have been impeached before. ask the bear.\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "I had to google whether you can even impeach that job and the answer ruined my afternoon",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "constitutional cardio",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "like firing a coach whose contract nobody can physically locate",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "the season of House of Cards where the writers clearly gave up",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "$4.55 and a civics refresher, cheapest double feature in Washington",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "I'm reading Senate removal procedure for a man who deadlifts, send help",
+          "mode": 2,
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2747018",
+      "title": "GDP growth tops 2.5% late next year",
+      "subtitle": "",
+      "payout": 5.0,
+      "tier": "yellow",
+      "quip": "an economy running a Big Ten offense, three yards and a cloud of dust",
+      "yes_price": "0.2000",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-02-12T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/us-saa-q4-2027-01-28?marketSlug=gdpc-us-saa-q4-2027-01-28-gt2pt5",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "I'll believe the economy is good when my barber lowers his prices",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "cable news invents a new chart color specifically for this",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "number go up, allegedly",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "2.5 percent is the most erotic figure in all of Washington",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "\"we're growing. tremendously. nobody has ever grown like this, folks.\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "an economy running a Big Ten offense, three yards and a cloud of dust",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "growth up 2.5, my rent up 11, we are all thriving",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "I'll celebrate by refusing to open my 401k for another fiscal year",
+          "mode": 2,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "KXUECL1H-26DEC17CSKTHU-THU",
+      "title": "Thun leads at halftime today",
+      "subtitle": "CSK vs THU (Dec 17)",
+      "yes_sub_title": "Thun wins 1st Half",
+      "no_sub_title": "Thun wins 1st Half",
+      "payout": 5.0,
+      "tier": "yellow",
+      "quip": "Swiss football is the Waffle House of Europe, open, consistent, nobody famous",
+      "yes_price": "0.2000",
+      "volume": 0.0,
+      "category": "Sports",
+      "close_time": "2026-12-19T20:00:00Z",
+      "url": "https://kalshi.com/markets/KXUECL1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 74.0,
+      "_specificity": 5,
+      "quip_alts": [
+        {
+          "quip": "Thun. say it out loud. THUN",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "neutral country, aggressive first half",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "I have now watched more Thun than my own team and I'm at peace with it",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "the cheese guy in row twelve fully loses the plot before the whistle",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "Swiss football is the Waffle House of Europe, open, consistent, nobody famous",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "five bucks for 45 minutes of work, best hourly rate in the country",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "the first twenty minutes of Up, if Carl played a false nine",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "my entire Saturday now orbits a Swiss town of 44,000 people",
+          "mode": 2,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "MOON-27DEC31",
+      "title": "NASA puts a person on the Moon before 2028",
+      "subtitle": "Moon landing",
+      "yes_sub_title": "Before 2028",
+      "no_sub_title": "Before 2028",
+      "payout": 9.35,
+      "tier": "orange",
+      "quip": "$9.35 says my nephew reaches the Moon before my package reaches my porch",
+      "yes_price": "0.1070",
+      "volume": 238738.74,
+      "category": "Science and Technology",
+      "close_time": "2027-12-31T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 124.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "I have been promised this since I was nine and I am no longer nine",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "flag goes up and immediately two agencies start arguing about who lands second",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "$9.35 says my nephew reaches the Moon before my package reaches my porch",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "we did it once with slide rules and now it takes a steering committee",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "boots, dust, deadline, sure",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "\"houston, be advised, there is a Starbucks up here\"",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "like the Jets guaranteeing a playoff run during the first padded practice",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "if somebody does the little bunny hop again I will weep openly at work",
+          "mode": 3,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXBTCPRICE-130000-27JUL08",
+      "title": "Bitcoin tops $130K by mid-2027",
+      "subtitle": "When will Bitcoin cross $130k?",
+      "yes_sub_title": "By Jul 8, 2027",
+      "no_sub_title": "By Jul 8, 2027",
+      "payout": 12.5,
+      "tier": "orange",
+      "quip": "the guy at my gym starts talking to me again",
+      "yes_price": "0.0800",
+      "volume": 356519.46,
+      "category": "Crypto",
+      "close_time": "2027-07-08T14:00:00Z",
+      "url": "https://kalshi.com/markets/KXBTCPRICE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 126.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "I still have a Coinbase password written on a napkin in a drawer somewhere",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the guy at my gym starts talking to me again",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "$130,000 and the laser eyes come out of retirement like a 90s band",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "number worship resumes shortly",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "crypto summer arriving like a Lions playoff run, late, loud, deeply unearned",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "2027 Bitcoin is going to be insufferable and I am ready to be there",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "the I'm Still Standing montage, except it's a candlestick chart",
+          "mode": 8,
+          "score": 7
+        },
+        {
+          "quip": "\"we're still early\" says the 42 year old in a rented Lambo",
+          "mode": 4,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1446256",
+      "title": "Pawel Pawlikowski lands a Best Director nomination",
+      "subtitle": "",
+      "payout": 20.0,
+      "tier": "red",
+      "quip": "$20 for knowing one Polish director, the only return my film minor ever gave me",
+      "yes_price": "0.0500",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-05T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/oscars-nom-bstdir-2027-01-21?marketSlug=tac-oscars-nom-bstdir-2027-01-21-pawpaw",
+      "platform": "polymarket_us",
+      "score": 53.0,
+      "quip_alts": [
+        {
+          "quip": "I have seen Cold War and I will mention it at parties until I die",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "Letterboxd goes down for twenty minutes and nobody can explain why",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "black and white, baby",
+          "mode": 9,
+          "score": 4.5
+        },
+        {
+          "quip": "$20 for knowing one Polish director, the only return my film minor ever gave me",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "shoots in 4:3, makes it look like a cathedral, every single time",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "somewhere a Criterion closet is being swept and lit",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "\"who?\" says the entire watch party, loudly, over my explanation",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "the Academy is required by treaty to nominate one Polish guy per decade",
+          "mode": 6,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3434238",
+      "title": "Bitcoin crashes to $25K by Friday",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "Miami has earned this one honestly",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Crypto",
+      "close_time": "2026-12-18T22:30:00Z",
+      "_specificity": 10,
+      "url": "https://polymarket.us/event/btc-hit-l-w-2026-12-18?marketSlug=cpc-btc-hit-l-w-2026-12-18-25000",
+      "platform": "polymarket_us",
+      "score": 50.0,
+      "quip_alts": [
+        {
+          "quip": "every podcast rebrands to \"long term conviction\" by Saturday morning",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "I would like to formally apologize to my cousin who sold at sixty",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "$100 on an 80 percent faceplant, which is a very normal sentence to write",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "cold December, colder wallet",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "Miami has earned this one honestly",
+          "mode": 7,
+          "score": 9
+        },
+        {
+          "quip": "the Titanic, except the violin guy is hosting a Twitter Space",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "like your RB1 getting benched in week 15 for a guy named Chad",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "I'd be the only happy person at the party and nobody would speak to me",
+          "mode": 2,
+          "score": 7.5
+        }
+      ]
+    }
+  ]
+}

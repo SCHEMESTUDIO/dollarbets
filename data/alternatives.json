@@ -1,120 +1,103 @@
 {
- "generated_at": "2026-12-16T03:33:50.818775+00:00",
+ "generated_at": "2026-12-17T02:07:55.998022+00:00",
  "markets": {
-  "pmus-3095588": {
-   "title": "Paul Rudd hosts SNL next January",
+  "pmus-1464728": {
+   "title": "Bruno Mars wins Best R&B Song",
    "platform": "polymarket_us",
    "payout": 2.04,
-   "url": "https://polymarket.us/event/snlhost-2027-01?marketSlug=phc-snlhost-2027-01-paurud",
+   "url": "https://polymarket.us/event/grammys-brbs-2027-02-07?marketSlug=tac-grammys-brbs-2027-02-07-danme",
    "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3095588",
-     "title": "Paul Rudd hosts SNL next January",
-     "url": "https://polymarket.us/event/snlhost-2027-01?marketSlug=phc-snlhost-2027-01-paurud",
+     "ticker": "pmus-1464728",
+     "title": "Bruno Mars wins Best R&B Song",
+     "url": "https://polymarket.us/event/grammys-brbs-2027-02-07?marketSlug=tac-grammys-brbs-2027-02-07-danme",
      "payout": 2.04,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3326520": {
-   "title": "Anthropic clears 18,950 big-ticket customers next year",
+  "pmus-3551149": {
+   "title": "Pacific Palisades homes stay above $3 million",
    "platform": "polymarket_us",
    "payout": 2.22,
-   "url": "https://polymarket.us/event/ant-q4cust100k-2027-03-31-above?marketSlug=kpic-ant-q4cust100k-2027-03-31-above-18950",
+   "url": "https://polymarket.us/event/palisadeszhvi-dec-2027-01-16?marketSlug=hpizlw-palisadeszhvi-dec-2027-01-16-gt3070k",
    "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3326520",
-     "title": "Anthropic clears 18,950 big-ticket customers next year",
-     "url": "https://polymarket.us/event/ant-q4cust100k-2027-03-31-above?marketSlug=kpic-ant-q4cust100k-2027-03-31-above-18950",
+     "ticker": "pmus-3551149",
+     "title": "Pacific Palisades homes stay above $3 million",
+     "url": "https://polymarket.us/event/palisadeszhvi-dec-2027-01-16?marketSlug=hpizlw-palisadeszhvi-dec-2027-01-16-gt3070k",
      "payout": 2.22,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXCOPPAITALIA1H-26DEC16NAPFIO-TIE": {
-   "title": "Tonight's first half ends in a tie",
+  "KXEARTHQUAKEJAPAN-30": {
+   "title": "Japan gets an 8.0 earthquake before 2030",
    "platform": "kalshi",
-   "payout": 2.56,
-   "url": "https://kalshi.com/markets/KXCOPPAITALIA1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Sports",
+   "payout": 2.94,
+   "url": "https://kalshi.com/markets/KXEARTHQUAKEJAPAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Climate and Weather",
    "alts": {
     "kalshi": {
-     "ticker": "KXCOPPAITALIA1H-26DEC16NAPFIO-TIE",
-     "title": "Tonight's first half ends in a tie",
-     "url": "https://kalshi.com/markets/KXCOPPAITALIA1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 2.56,
+     "ticker": "KXEARTHQUAKEJAPAN-30",
+     "title": "Japan gets an 8.0 earthquake before 2030",
+     "url": "https://kalshi.com/markets/KXEARTHQUAKEJAPAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 2.94,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXUECL1HSPREAD-26DEC17ATAMJA-ATA2": {
-   "title": "Atalanta leads by two at halftime",
-   "platform": "kalshi",
-   "payout": 3.03,
-   "url": "https://kalshi.com/markets/KXUECL1HSPREAD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Sports",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXUECL1HSPREAD-26DEC17ATAMJA-ATA2",
-     "title": "Atalanta leads by two at halftime",
-     "url": "https://kalshi.com/markets/KXUECL1HSPREAD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 3.03,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3312409": {
-   "title": "Jay-Z opens the Big Game halftime with Otis",
+  "pmus-2407966": {
+   "title": "RFK Jr gets impeached by mid-2027",
    "platform": "polymarket_us",
-   "payout": 4.17,
-   "url": "https://polymarket.us/event/biggame-firstsong-2027-02-14?marketSlug=sbhscd-biggame-firstsong-2027-02-14-otis",
-   "category": "Entertainment",
+   "payout": 4.55,
+   "url": "https://polymarket.us/event/congress-impeach-2027-06-30?marketSlug=pic-congress-impeach-2027-06-30-kennedy",
+   "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3312409",
-     "title": "Jay-Z opens the Big Game halftime with Otis",
-     "url": "https://polymarket.us/event/biggame-firstsong-2027-02-14?marketSlug=sbhscd-biggame-firstsong-2027-02-14-otis",
-     "payout": 4.17,
+     "ticker": "pmus-2407966",
+     "title": "RFK Jr gets impeached by mid-2027",
+     "url": "https://polymarket.us/event/congress-impeach-2027-06-30?marketSlug=pic-congress-impeach-2027-06-30-kennedy",
+     "payout": 4.55,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3094855": {
-   "title": "The 30-year Treasury yield tops 5.5% this month",
+  "pmus-2747018": {
+   "title": "GDP growth tops 2.5% late next year",
    "platform": "polymarket_us",
-   "payout": 6.67,
-   "url": "https://polymarket.us/event/30yr-hi-mth-12-2026?marketSlug=thryc-30yr-hi-mth-12-2026-gte5pt50",
+   "payout": 5.0,
+   "url": "https://polymarket.us/event/us-saa-q4-2027-01-28?marketSlug=gdpc-us-saa-q4-2027-01-28-gt2pt5",
    "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3094855",
-     "title": "The 30-year Treasury yield tops 5.5% this month",
-     "url": "https://polymarket.us/event/30yr-hi-mth-12-2026?marketSlug=thryc-30yr-hi-mth-12-2026-gte5pt50",
-     "payout": 6.67,
+     "ticker": "pmus-2747018",
+     "title": "GDP growth tops 2.5% late next year",
+     "url": "https://polymarket.us/event/us-saa-q4-2027-01-28?marketSlug=gdpc-us-saa-q4-2027-01-28-gt2pt5",
+     "payout": 5.0,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXMODELHIGH-27-1550-CLAU": {
-   "title": "Claude is first to hit 1550 on Text Arena",
+  "KXUECL1H-26DEC17CSKTHU-THU": {
+   "title": "Thun leads at halftime today",
    "platform": "kalshi",
-   "payout": 8.33,
-   "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Science and Technology",
+   "payout": 5.0,
+   "url": "https://kalshi.com/markets/KXUECL1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Sports",
    "alts": {
     "kalshi": {
-     "ticker": "KXMODELHIGH-27-1550-CLAU",
-     "title": "Claude is first to hit 1550 on Text Arena",
-     "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 8.33,
+     "ticker": "KXUECL1H-26DEC17CSKTHU-THU",
+     "title": "Thun leads at halftime today",
+     "url": "https://kalshi.com/markets/KXUECL1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 5.0,
      "same": true,
      "sim": 1.0
     }
@@ -123,7 +106,7 @@
   "MOON-27DEC31": {
    "title": "NASA puts a person on the Moon before 2028",
    "platform": "kalshi",
-   "payout": 14.29,
+   "payout": 9.35,
    "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Science and Technology",
    "alts": {
@@ -131,40 +114,57 @@
      "ticker": "MOON-27DEC31",
      "title": "NASA puts a person on the Moon before 2028",
      "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 14.29,
+     "payout": 9.35,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-1131753": {
-   "title": "Microsoft launches a dollar stablecoin next year",
+  "KXBTCPRICE-130000-27JUL08": {
+   "title": "Bitcoin tops $130K by mid-2027",
+   "platform": "kalshi",
+   "payout": 12.5,
+   "url": "https://kalshi.com/markets/KXBTCPRICE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Crypto",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXBTCPRICE-130000-27JUL08",
+     "title": "Bitcoin tops $130K by mid-2027",
+     "url": "https://kalshi.com/markets/KXBTCPRICE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 12.5,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-1446256": {
+   "title": "Pawel Pawlikowski lands a Best Director nomination",
    "platform": "polymarket_us",
-   "payout": 50.0,
-   "url": "https://polymarket.us/event/mag7-stablecoin-2026-12-31?marketSlug=tklc-mag7-stablecoin-2026-12-31-micros",
+   "payout": 20.0,
+   "url": "https://polymarket.us/event/oscars-nom-bstdir-2027-01-21?marketSlug=tac-oscars-nom-bstdir-2027-01-21-pawpaw",
+   "category": "Entertainment",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-1446256",
+     "title": "Pawel Pawlikowski lands a Best Director nomination",
+     "url": "https://polymarket.us/event/oscars-nom-bstdir-2027-01-21?marketSlug=tac-oscars-nom-bstdir-2027-01-21-pawpaw",
+     "payout": 20.0,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-3434238": {
+   "title": "Bitcoin crashes to $25K by Friday",
+   "platform": "polymarket_us",
+   "payout": 100.0,
+   "url": "https://polymarket.us/event/btc-hit-l-w-2026-12-18?marketSlug=cpc-btc-hit-l-w-2026-12-18-25000",
    "category": "Crypto",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1131753",
-     "title": "Microsoft launches a dollar stablecoin next year",
-     "url": "https://polymarket.us/event/mag7-stablecoin-2026-12-31?marketSlug=tklc-mag7-stablecoin-2026-12-31-micros",
-     "payout": 50.0,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-2407968": {
-   "title": "Marco Rubio gets impeached before mid-2027",
-   "platform": "polymarket_us",
-   "payout": 100.0,
-   "url": "https://polymarket.us/event/congress-impeach-2027-06-30?marketSlug=pic-congress-impeach-2027-06-30-rubio",
-   "category": "World",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2407968",
-     "title": "Marco Rubio gets impeached before mid-2027",
-     "url": "https://polymarket.us/event/congress-impeach-2027-06-30?marketSlug=pic-congress-impeach-2027-06-30-rubio",
+     "ticker": "pmus-3434238",
+     "title": "Bitcoin crashes to $25K by Friday",
+     "url": "https://polymarket.us/event/btc-hit-l-w-2026-12-18?marketSlug=cpc-btc-hit-l-w-2026-12-18-25000",
      "payout": 100.0,
      "same": true,
      "sim": 1.0

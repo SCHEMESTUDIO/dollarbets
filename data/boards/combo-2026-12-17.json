@@ -1,0 +1,436 @@
+{
+  "generated_at": "2026-12-17T02:08:43.484192+00:00",
+  "board_type": "combo-meal",
+  "board_name": "the combo meal",
+  "market_count": 10,
+  "source": "odds_api",
+  "tier_mix": {
+    "green": 10
+  },
+  "sport_mix": {
+    "Multi": 9,
+    "NBA": 1
+  },
+  "board": [
+    {
+      "ticker": "PARLAY-9EB55212",
+      "title": "Cleveland Cavaliers -25.5 + New York Jets wins",
+      "payout": 2.92,
+      "tier": "green",
+      "quip": "the sun also rises",
+      "yes_price": "0.34",
+      "category": "sports-parlay",
+      "platform": "fanduel",
+      "platform_display": "FanDuel",
+      "url": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633872521&selectionId=60424",
+      "sport": "basketball_nba",
+      "sport_display": "Multi",
+      "matchup": "Cleveland Cavaliers @ Orlando Magic + New England Patriots @ New York Jets",
+      "market_type": "2-leg parlay",
+      "american_odds": 192,
+      "implied_probability": 0.342,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Cleveland Cavaliers @ Orlando Magic",
+          "pick": "Cleveland Cavaliers -25.5",
+          "odds": -140,
+          "implied_prob": "58%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633872521&selectionId=60424",
+          "commence_time": "2026-12-17T00:11:00Z"
+        },
+        {
+          "matchup": "New England Patriots @ New York Jets",
+          "pick": "New York Jets wins",
+          "odds": -142,
+          "implied_prob": "59%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228770&selectionId=50202",
+          "commence_time": "2026-12-27T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-17T00:11:00Z"
+    },
+    {
+      "ticker": "PARLAY-8472BE7B",
+      "title": "Milwaukee Bucks +23.5 + New York Jets wins",
+      "payout": 2.92,
+      "tier": "green",
+      "quip": "as sure as gravity",
+      "yes_price": "0.34",
+      "category": "sports-parlay",
+      "platform": "fanduel",
+      "platform_display": "FanDuel",
+      "url": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633872540&selectionId=237477",
+      "sport": "basketball_nba",
+      "sport_display": "Multi",
+      "matchup": "Milwaukee Bucks @ Houston Rockets + New England Patriots @ New York Jets",
+      "market_type": "2-leg parlay",
+      "american_odds": 192,
+      "implied_probability": 0.342,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Milwaukee Bucks @ Houston Rockets",
+          "pick": "Milwaukee Bucks +23.5",
+          "odds": -140,
+          "implied_prob": "58%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633872540&selectionId=237477",
+          "commence_time": "2026-12-17T01:41:00Z"
+        },
+        {
+          "matchup": "New England Patriots @ New York Jets",
+          "pick": "New York Jets wins",
+          "odds": -142,
+          "implied_prob": "59%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228770&selectionId=50202",
+          "commence_time": "2026-12-27T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-17T01:41:00Z"
+    },
+    {
+      "ticker": "PARLAY-A065235E",
+      "title": "Calgary Flames +1.5 + New York Jets wins",
+      "payout": 2.92,
+      "tier": "green",
+      "quip": "the boring middle",
+      "yes_price": "0.34",
+      "category": "sports-parlay",
+      "platform": "fanduel",
+      "platform_display": "FanDuel",
+      "url": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634615638&selectionId=25601",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Calgary Flames @ Tampa Bay Lightning + New England Patriots @ New York Jets",
+      "market_type": "2-leg parlay",
+      "american_odds": 192,
+      "implied_probability": 0.342,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Calgary Flames @ Tampa Bay Lightning",
+          "pick": "Calgary Flames +1.5",
+          "odds": -140,
+          "implied_prob": "58%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634615638&selectionId=25601",
+          "commence_time": "2026-12-18T00:00:00Z"
+        },
+        {
+          "matchup": "New England Patriots @ New York Jets",
+          "pick": "New York Jets wins",
+          "odds": -142,
+          "implied_prob": "59%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228770&selectionId=50202",
+          "commence_time": "2026-12-27T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-18T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-A36D87E3",
+      "title": "Toronto Raptors +7.5 + New York Jets wins",
+      "payout": 2.94,
+      "tier": "green",
+      "quip": "the fundamentals",
+      "yes_price": "0.34",
+      "category": "sports-parlay",
+      "platform": "fanduel",
+      "platform_display": "FanDuel",
+      "url": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633872549&selectionId=237476",
+      "sport": "basketball_nba",
+      "sport_display": "Multi",
+      "matchup": "San Antonio Spurs @ Toronto Raptors + New England Patriots @ New York Jets",
+      "market_type": "2-leg parlay",
+      "american_odds": 194,
+      "implied_probability": 0.34,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "San Antonio Spurs @ Toronto Raptors",
+          "pick": "Toronto Raptors +7.5",
+          "odds": -138,
+          "implied_prob": "58%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633872549&selectionId=237476",
+          "commence_time": "2026-12-17T00:43:00Z"
+        },
+        {
+          "matchup": "New England Patriots @ New York Jets",
+          "pick": "New York Jets wins",
+          "odds": -142,
+          "implied_prob": "59%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228770&selectionId=50202",
+          "commence_time": "2026-12-27T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-17T00:43:00Z"
+    },
+    {
+      "ticker": "PARLAY-984A6F89",
+      "title": "Northern Arizona Lumberjacks +15.5 + New York Jets wins",
+      "payout": 2.94,
+      "tier": "green",
+      "quip": "routine maintenance",
+      "yes_price": "0.34",
+      "category": "sports-parlay",
+      "platform": "fanduel",
+      "platform_display": "FanDuel",
+      "url": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634278950&selectionId=727607",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Northern Arizona Lumberjacks @ West Virginia Mountaineers + New England Patriots @ New York Jets",
+      "market_type": "2-leg parlay",
+      "american_odds": 194,
+      "implied_probability": 0.34,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Northern Arizona Lumberjacks @ West Virginia Mountaineers",
+          "pick": "Northern Arizona Lumberjacks +15.5",
+          "odds": -138,
+          "implied_prob": "58%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634278950&selectionId=727607",
+          "commence_time": "2026-12-17T00:01:34Z"
+        },
+        {
+          "matchup": "New England Patriots @ New York Jets",
+          "pick": "New York Jets wins",
+          "odds": -142,
+          "implied_prob": "59%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228770&selectionId=50202",
+          "commence_time": "2026-12-27T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-17T00:01:34Z"
+    },
+    {
+      "ticker": "PARLAY-1862F343",
+      "title": "South Carolina Upstate Spartans +38.5 + New York Jets wins",
+      "payout": 2.94,
+      "tier": "green",
+      "quip": "rent money",
+      "yes_price": "0.34",
+      "category": "sports-parlay",
+      "platform": "fanduel",
+      "platform_display": "FanDuel",
+      "url": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634279514&selectionId=3715435",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "South Carolina Upstate Spartans @ Butler Bulldogs + New England Patriots @ New York Jets",
+      "market_type": "2-leg parlay",
+      "american_odds": 194,
+      "implied_probability": 0.34,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "South Carolina Upstate Spartans @ Butler Bulldogs",
+          "pick": "South Carolina Upstate Spartans +38.5",
+          "odds": -138,
+          "implied_prob": "58%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634279514&selectionId=3715435",
+          "commence_time": "2026-12-17T00:02:15Z"
+        },
+        {
+          "matchup": "New England Patriots @ New York Jets",
+          "pick": "New York Jets wins",
+          "odds": -142,
+          "implied_prob": "59%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228770&selectionId=50202",
+          "commence_time": "2026-12-27T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-17T00:02:15Z"
+    },
+    {
+      "ticker": "PARLAY-9F06A4F9",
+      "title": "Over 6.5 + New York Jets wins",
+      "payout": 2.94,
+      "tier": "green",
+      "quip": "no surprises here",
+      "yes_price": "0.34",
+      "category": "sports-parlay",
+      "platform": "fanduel",
+      "platform_display": "FanDuel",
+      "url": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634248224&selectionId=7017911",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "San Jose Sharks @ Vegas Golden Knights + New England Patriots @ New York Jets",
+      "market_type": "2-leg parlay",
+      "american_odds": 194,
+      "implied_probability": 0.34,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "San Jose Sharks @ Vegas Golden Knights",
+          "pick": "Over 6.5",
+          "odds": -138,
+          "implied_prob": "58%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634248224&selectionId=7017911",
+          "commence_time": "2026-12-17T03:10:00Z"
+        },
+        {
+          "matchup": "New England Patriots @ New York Jets",
+          "pick": "New York Jets wins",
+          "odds": -142,
+          "implied_prob": "59%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228770&selectionId=50202",
+          "commence_time": "2026-12-27T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-17T03:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-4BE56BBA",
+      "title": "Joshua Van wins + New York Jets wins",
+      "payout": 2.94,
+      "tier": "green",
+      "quip": "rent money",
+      "yes_price": "0.34",
+      "category": "sports-parlay",
+      "platform": "fanduel",
+      "platform_display": "FanDuel",
+      "url": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.620141373&selectionId=57310990",
+      "sport": "mma_mixed_martial_arts",
+      "sport_display": "Multi",
+      "matchup": "Manel Kape @ Joshua Van + New England Patriots @ New York Jets",
+      "market_type": "2-leg parlay",
+      "american_odds": 194,
+      "implied_probability": 0.34,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Manel Kape @ Joshua Van",
+          "pick": "Joshua Van wins",
+          "odds": -138,
+          "implied_prob": "58%",
+          "sport": "mma_mixed_martial_arts",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.620141373&selectionId=57310990",
+          "commence_time": "2027-01-31T05:00:00Z"
+        },
+        {
+          "matchup": "New England Patriots @ New York Jets",
+          "pick": "New York Jets wins",
+          "odds": -142,
+          "implied_prob": "59%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228770&selectionId=50202",
+          "commence_time": "2026-12-27T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T18:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-E569D386",
+      "title": "Cleveland Cavaliers -25.5 + Milwaukee Bucks +23.5",
+      "payout": 2.94,
+      "tier": "green",
+      "quip": "paint drying, but profitable",
+      "yes_price": "0.34",
+      "category": "sports-parlay",
+      "platform": "fanduel",
+      "platform_display": "FanDuel",
+      "url": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633872521&selectionId=60424",
+      "sport": "basketball_nba",
+      "sport_display": "NBA",
+      "matchup": "Cleveland Cavaliers @ Orlando Magic + Milwaukee Bucks @ Houston Rockets",
+      "market_type": "2-leg parlay",
+      "american_odds": 194,
+      "implied_probability": 0.34,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Cleveland Cavaliers @ Orlando Magic",
+          "pick": "Cleveland Cavaliers -25.5",
+          "odds": -140,
+          "implied_prob": "58%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633872521&selectionId=60424",
+          "commence_time": "2026-12-17T00:11:00Z"
+        },
+        {
+          "matchup": "Milwaukee Bucks @ Houston Rockets",
+          "pick": "Milwaukee Bucks +23.5",
+          "odds": -140,
+          "implied_prob": "58%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633872540&selectionId=237477",
+          "commence_time": "2026-12-17T01:41:00Z"
+        }
+      ],
+      "close_time": "2026-12-17T00:11:00Z"
+    },
+    {
+      "ticker": "PARLAY-C57E969D",
+      "title": "Cleveland Cavaliers -25.5 + Calgary Flames +1.5",
+      "payout": 2.94,
+      "tier": "green",
+      "quip": "the safe bet",
+      "yes_price": "0.34",
+      "category": "sports-parlay",
+      "platform": "fanduel",
+      "platform_display": "FanDuel",
+      "url": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633872521&selectionId=60424",
+      "sport": "basketball_nba",
+      "sport_display": "Multi",
+      "matchup": "Cleveland Cavaliers @ Orlando Magic + Calgary Flames @ Tampa Bay Lightning",
+      "market_type": "2-leg parlay",
+      "american_odds": 194,
+      "implied_probability": 0.34,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Cleveland Cavaliers @ Orlando Magic",
+          "pick": "Cleveland Cavaliers -25.5",
+          "odds": -140,
+          "implied_prob": "58%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633872521&selectionId=60424",
+          "commence_time": "2026-12-17T00:11:00Z"
+        },
+        {
+          "matchup": "Calgary Flames @ Tampa Bay Lightning",
+          "pick": "Calgary Flames +1.5",
+          "odds": -140,
+          "implied_prob": "58%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634615638&selectionId=25601",
+          "commence_time": "2026-12-18T00:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-17T00:11:00Z"
+    }
+  ]
+}
