@@ -135,10 +135,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-18T05:44:57.949981+00:00",
+          "tweet_id": "2133800666879377593",
+          "reply_tweet_id": "2133800668636807513"
         },
         "telegram_channel": {
           "posted": false,
@@ -149,6 +149,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "16155190",
+        "page": "https://www.pexels.com/photo/fog-over-house-at-night-16155190/",
+        "photographer": "Isaac Mitchell",
+        "license": "Pexels License",
+        "phrases": [
+          "empty cinema seats dusk",
+          "winter street fog streetlamp"
+        ],
+        "tokens": {
+          "input_tokens": 3875,
+          "output_tokens": 33
         }
       }
     }
