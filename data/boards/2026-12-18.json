@@ -1,0 +1,596 @@
+{
+  "generated_at": "2026-12-18T01:18:18.684330+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 3,
+    "polymarket_us": 7,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "KXFIRSTVETO120-28-27MAR01",
+      "title": "Trump vetoes a bill before March 2027",
+      "subtitle": "Before Jan 1, 2028",
+      "yes_sub_title": "Before Mar 1, 2027",
+      "no_sub_title": "Before Mar 1, 2027",
+      "payout": 2.0,
+      "tier": "green",
+      "quip": "sharpie, but for laws",
+      "yes_price": "0.5000",
+      "volume": 432.03,
+      "category": "Politics",
+      "close_time": "2027-03-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXFIRSTVETO120?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 90.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "the pen gets its own Truth Social account by Thursday",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "\"tremendous bill. horrible bill. i vetoed it twice, folks.\"",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "here's me relearning what a veto actually does at 34 years old",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "sharpie, but for laws",
+          "mode": 9,
+          "score": 8.5
+        },
+        {
+          "quip": "$2 payout, one pen, forty-four seconds of ceremony in the Oval",
+          "mode": 5,
+          "score": 6
+        },
+        {
+          "quip": "like a kicker who hasn't attempted a field goal since October",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "the Schoolhouse Rock episode where the bill gets dragged behind a golf cart",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "Congress finally passes something and it dies on a desk in Florida",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2209038",
+      "title": "Safe Superintelligence actually ships a model",
+      "subtitle": "",
+      "payout": 2.22,
+      "tier": "green",
+      "quip": "the Chinese Democracy of language models",
+      "yes_price": "0.4500",
+      "volume": 0,
+      "category": "Science and Technology",
+      "close_time": "2027-01-15T04:00:00Z",
+      "_specificity": 10,
+      "url": "https://polymarket.us/event/ssi-model?marketSlug=aimc-ssi-model-2026-12-31",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "i've been waiting on Ilya like he owes me money",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "release day is one blog post, no demo, and everyone nods anyway",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "a company made entirely of vibes finally produces an object",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "silence, then god",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "\"we are not releasing it. we have released it. both are safe.\"",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "like a band that signed the biggest deal in history and never toured",
+          "mode": 6,
+          "score": 7
+        },
+        {
+          "quip": "the Chinese Democracy of language models",
+          "mode": 8,
+          "score": 9
+        },
+        {
+          "quip": "three billion dollars raised and the docs page still says coming soon",
+          "mode": 5,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-268679",
+      "title": "Bitcoin hits a new low this year",
+      "subtitle": "",
+      "payout": 2.7,
+      "tier": "green",
+      "quip": "like a Jets season. you know how it ends, you watch every snap",
+      "yes_price": "0.3700",
+      "volume": 0,
+      "category": "Crypto",
+      "close_time": "2027-01-15T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/btc-hitprice-low-yr-12-31-2026?marketSlug=cpc-btc-hitprice-low-yr-12-31-2026-40k",
+      "platform": "polymarket_us",
+      "score": 38.0,
+      "quip_alts": [
+        {
+          "quip": "i check the chart the way you check a text from an ex",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "the laser eyes pfp returns and we all know what it means",
+          "mode": 1,
+          "score": 6.5
+        },
+        {
+          "quip": "i love when the internet money remembers it isn't money",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "number go down, famously",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "all of Miami holding its breath at once",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "like a Jets season. you know how it ends, you watch every snap",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "this is the part of Titanic where the violins keep playing",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "price down, my Celsius intake up 37 percent, balance maintained",
+          "mode": 5,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3321609",
+      "title": "Susana Mendoza makes the Chicago mayoral runoff",
+      "subtitle": "",
+      "payout": 3.23,
+      "tier": "yellow",
+      "quip": "the Chicago mayoral field is the Big Ten West of politics",
+      "yes_price": "0.3100",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-03-10T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/usmayor-chicag-adv-2027-02-23?marketSlug=erac-usmayor-chicag-adv-2027-02-23-susmen",
+      "platform": "polymarket_us",
+      "score": 40.0,
+      "quip_alts": [
+        {
+          "quip": "here i am learning the Illinois Comptroller's office exists",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "first act of the runoff is a pothole press conference in sleet",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "runoff weather in Chicago",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "the Chicago mayoral field is the Big Ten West of politics",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "a second round of this. Chicago, you did it to yourselves",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "\"i balanced a state budget. a city is just a small state.\"",
+          "mode": 4,
+          "score": 6.5
+        },
+        {
+          "quip": "every Chicago election is Dibs, but the lawn chair is City Hall",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "a comptroller with actual charisma is rare fauna and i'm watching",
+          "mode": 3,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "ticker": "KXSPACEXMARS-30",
+      "title": "SpaceX lands something on Mars before 2030",
+      "subtitle": "Before 2030",
+      "yes_sub_title": "Before 2030",
+      "no_sub_title": "Before 2030",
+      "payout": 3.85,
+      "tier": "yellow",
+      "quip": "$3.85 to watch a billionaire litter on a brand new planet",
+      "yes_price": "0.2600",
+      "volume": 107309.84,
+      "category": "Science and Technology",
+      "close_time": "2030-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXSPACEXMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 120.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "first photo back is a Cybertruck parked crooked on red dirt",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i will absolutely cry at the livestream and then deny it",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "anything includes debris, technically",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "putting a metal thing on another planet still rips, i'm sorry",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "$3.85 to watch a billionaire litter on a brand new planet",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "\"it lands in 2027. maybe sooner. possibly already landed.\" he said in 2019",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "like the Browns guaranteeing a parade, except this guy keeps delivering",
+          "mode": 6,
+          "score": 7
+        },
+        {
+          "quip": "Wall-E opens exactly like this and nobody at the company noticed",
+          "mode": 8,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXUAPFILES-26DEC14-27JAN01",
+      "title": "The feds release new UFO files this year",
+      "subtitle": "Before Mar 1, 2027",
+      "yes_sub_title": "Before Jan 1, 2027",
+      "no_sub_title": "Before Jan 1, 2027",
+      "payout": 6.67,
+      "tier": "yellow",
+      "quip": "847 pages, 840 of them solid black rectangles",
+      "yes_price": "0.1500",
+      "volume": 6041.76,
+      "category": "Politics",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXUAPFILES?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 124.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "847 pages, 840 of them solid black rectangles",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "i want to believe and i also want a Tuesday off work",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "weather balloon, extended cut",
+          "mode": 9,
+          "score": 8.5
+        },
+        {
+          "quip": "nothing gets me going like a declassified blurry triangle",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "\"i cannot confirm it was a craft. i can confirm it waved.\"",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "the X-Files if the budget were one county library scanner",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "Giorgio Tsoukalos about to have the greatest week of his entire life",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "they hold the hearing, release the files, then adjourn for golf",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1323117",
+      "title": "Beef prices fall to $6.70 by year's end",
+      "subtitle": "",
+      "payout": 7.69,
+      "tier": "orange",
+      "quip": "Texas Roadhouse quietly unlocks the free peanuts again",
+      "yes_price": "0.1300",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-28T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/usbeef-lw-yr-2026-12-31?marketSlug=gbapc-usbeef-lw-yr-2026-12-31-lte6pt70",
+      "platform": "polymarket_us",
+      "score": 60.0,
+      "quip_alts": [
+        {
+          "quip": "i'll believe it when my burrito stops costing a car payment",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "$6.70 a pound, $19 for the bun, still calling it a victory",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "Texas Roadhouse quietly unlocks the free peanuts again",
+          "mode": 1,
+          "score": 9
+        },
+        {
+          "quip": "steak night is back",
+          "mode": 9,
+          "score": 3.5
+        },
+        {
+          "quip": "cheap ground chuck is the only economic indicator i trust",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "my vegan coworker staring into my cart with real contempt",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "like gas under three bucks. nobody believes the sign until they pump",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "\"we have the best cows. tremendous cows. the cows called me.\"",
+          "mode": 4,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2506116",
+      "title": "Susana Mendoza becomes mayor of Chicago",
+      "subtitle": "",
+      "payout": 12.5,
+      "tier": "orange",
+      "quip": "swearing-in at the Billy Goat, two cheeseburgers, no fries, no Pepsi",
+      "yes_price": "0.0800",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-03-10T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/usmayor-chicag-2027-02-23?marketSlug=usmayewc-usmayor-chicag-2027-02-23-susmen",
+      "platform": "polymarket_us",
+      "score": 50.0,
+      "quip_alts": [
+        {
+          "quip": "swearing-in at the Billy Goat, two cheeseburgers, no fries, no Pepsi",
+          "mode": 1,
+          "score": 9
+        },
+        {
+          "quip": "my only Chicago opinion is about the pizza and i'm keeping it",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "twelve bucks, one mayor",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "the Cubs of this election. long wait, confusing parade, everyone sunburned",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "Chicago hiring its own comptroller to fix Chicago. genuinely, good luck",
+          "mode": 7,
+          "score": 7.5
+        },
+        {
+          "quip": "\"day one the trains run. day two the trains run again.\"",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "every movie about a Chicago mayor has a federal indictment in act three",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "a Chicago mayor named Susana sounds correct and i can't explain why",
+          "mode": 3,
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1446817",
+      "title": "La Bola Negra wins Best Film Editing",
+      "subtitle": "",
+      "payout": 20.0,
+      "tier": "red",
+      "quip": "the bathroom break category",
+      "yes_price": "0.0500",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-03-29T03:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/oscars-03-14-2027-bestedit?marketSlug=tac-oscars-03-14-2027-bestedit-blabal",
+      "platform": "polymarket_us",
+      "score": 53.0,
+      "quip_alts": [
+        {
+          "quip": "i haven't seen it and i will defend it to my grave",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "editor thanks three people, gets played off mid-sentence, cries in the lobby",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "the bathroom break category",
+          "mode": 9,
+          "score": 8.5
+        },
+        {
+          "quip": "finally a winner i can mispronounce with total confidence",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "a 14 seed category and this is Saint Peter's cutting the nets",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "Letterboxd about to drop nine hundred words on this, in Spanish",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "\"la bola negra? oh yeah. yeah. loved the cuts.\" i am lying",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "$20 for a trophy handed out during a Rolex commercial",
+          "mode": 5,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-521811",
+      "title": "All of a Sudden wins Best Picture",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "Warren Beatty reaching for that envelope in a cold sweat again",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-03-29T03:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/oscars-03-14-2027-bestpic?marketSlug=tac-oscars-03-14-2027-bestpic-allsud",
+      "platform": "polymarket_us",
+      "score": 38.0,
+      "quip_alts": [
+        {
+          "quip": "straight to the watchlist where films go to die",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "Warren Beatty reaching for that envelope in a cold sweat again",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "a hundred to one on a title that sounds like Hallmark",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "fine, i'll watch it",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "nothing beats a Best Picture nobody's cousin has even heard of",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "a 16 seed cutting down the nets inside the Dolby",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "the Academy would absolutely do this purely to spite Netflix",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "\"and the Oscar goes to... All of a Sudden.\" the room goes huh",
+          "mode": 4,
+          "score": 7.5
+        }
+      ]
+    }
+  ]
+}

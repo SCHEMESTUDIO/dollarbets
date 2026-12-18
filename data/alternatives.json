@@ -1,170 +1,178 @@
 {
- "generated_at": "2026-12-17T02:07:55.998022+00:00",
+ "generated_at": "2026-12-18T01:18:18.683723+00:00",
  "markets": {
-  "pmus-1464728": {
-   "title": "Bruno Mars wins Best R&B Song",
-   "platform": "polymarket_us",
-   "payout": 2.04,
-   "url": "https://polymarket.us/event/grammys-brbs-2027-02-07?marketSlug=tac-grammys-brbs-2027-02-07-danme",
-   "category": "Entertainment",
+  "KXFIRSTVETO120-28-27MAR01": {
+   "title": "Trump vetoes a bill before March 2027",
+   "platform": "kalshi",
+   "payout": 2.0,
+   "url": "https://kalshi.com/markets/KXFIRSTVETO120?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Politics",
    "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-1464728",
-     "title": "Bruno Mars wins Best R&B Song",
-     "url": "https://polymarket.us/event/grammys-brbs-2027-02-07?marketSlug=tac-grammys-brbs-2027-02-07-danme",
-     "payout": 2.04,
+    "kalshi": {
+     "ticker": "KXFIRSTVETO120-28-27MAR01",
+     "title": "Trump vetoes a bill before March 2027",
+     "url": "https://kalshi.com/markets/KXFIRSTVETO120?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 2.0,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3551149": {
-   "title": "Pacific Palisades homes stay above $3 million",
+  "pmus-2209038": {
+   "title": "Safe Superintelligence actually ships a model",
    "platform": "polymarket_us",
    "payout": 2.22,
-   "url": "https://polymarket.us/event/palisadeszhvi-dec-2027-01-16?marketSlug=hpizlw-palisadeszhvi-dec-2027-01-16-gt3070k",
-   "category": "Other",
+   "url": "https://polymarket.us/event/ssi-model?marketSlug=aimc-ssi-model-2026-12-31",
+   "category": "Science and Technology",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3551149",
-     "title": "Pacific Palisades homes stay above $3 million",
-     "url": "https://polymarket.us/event/palisadeszhvi-dec-2027-01-16?marketSlug=hpizlw-palisadeszhvi-dec-2027-01-16-gt3070k",
+     "ticker": "pmus-2209038",
+     "title": "Safe Superintelligence actually ships a model",
+     "url": "https://polymarket.us/event/ssi-model?marketSlug=aimc-ssi-model-2026-12-31",
      "payout": 2.22,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXEARTHQUAKEJAPAN-30": {
-   "title": "Japan gets an 8.0 earthquake before 2030",
-   "platform": "kalshi",
-   "payout": 2.94,
-   "url": "https://kalshi.com/markets/KXEARTHQUAKEJAPAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Climate and Weather",
+  "pmus-268679": {
+   "title": "Bitcoin hits a new low this year",
+   "platform": "polymarket_us",
+   "payout": 2.7,
+   "url": "https://polymarket.us/event/btc-hitprice-low-yr-12-31-2026?marketSlug=cpc-btc-hitprice-low-yr-12-31-2026-40k",
+   "category": "Crypto",
    "alts": {
-    "kalshi": {
-     "ticker": "KXEARTHQUAKEJAPAN-30",
-     "title": "Japan gets an 8.0 earthquake before 2030",
-     "url": "https://kalshi.com/markets/KXEARTHQUAKEJAPAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 2.94,
+    "polymarket_us": {
+     "ticker": "pmus-268679",
+     "title": "Bitcoin hits a new low this year",
+     "url": "https://polymarket.us/event/btc-hitprice-low-yr-12-31-2026?marketSlug=cpc-btc-hitprice-low-yr-12-31-2026-40k",
+     "payout": 2.7,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-2407966": {
-   "title": "RFK Jr gets impeached by mid-2027",
+  "pmus-3321609": {
+   "title": "Susana Mendoza makes the Chicago mayoral runoff",
    "platform": "polymarket_us",
-   "payout": 4.55,
-   "url": "https://polymarket.us/event/congress-impeach-2027-06-30?marketSlug=pic-congress-impeach-2027-06-30-kennedy",
+   "payout": 3.23,
+   "url": "https://polymarket.us/event/usmayor-chicag-adv-2027-02-23?marketSlug=erac-usmayor-chicag-adv-2027-02-23-susmen",
    "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-2407966",
-     "title": "RFK Jr gets impeached by mid-2027",
-     "url": "https://polymarket.us/event/congress-impeach-2027-06-30?marketSlug=pic-congress-impeach-2027-06-30-kennedy",
-     "payout": 4.55,
+     "ticker": "pmus-3321609",
+     "title": "Susana Mendoza makes the Chicago mayoral runoff",
+     "url": "https://polymarket.us/event/usmayor-chicag-adv-2027-02-23?marketSlug=erac-usmayor-chicag-adv-2027-02-23-susmen",
+     "payout": 3.23,
      "same": true,
      "sim": 1.0
-    }
-   }
-  },
-  "pmus-2747018": {
-   "title": "GDP growth tops 2.5% late next year",
-   "platform": "polymarket_us",
-   "payout": 5.0,
-   "url": "https://polymarket.us/event/us-saa-q4-2027-01-28?marketSlug=gdpc-us-saa-q4-2027-01-28-gt2pt5",
-   "category": "Other",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2747018",
-     "title": "GDP growth tops 2.5% late next year",
-     "url": "https://polymarket.us/event/us-saa-q4-2027-01-28?marketSlug=gdpc-us-saa-q4-2027-01-28-gt2pt5",
-     "payout": 5.0,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXUECL1H-26DEC17CSKTHU-THU": {
-   "title": "Thun leads at halftime today",
-   "platform": "kalshi",
-   "payout": 5.0,
-   "url": "https://kalshi.com/markets/KXUECL1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Sports",
-   "alts": {
+    },
     "kalshi": {
-     "ticker": "KXUECL1H-26DEC17CSKTHU-THU",
-     "title": "Thun leads at halftime today",
-     "url": "https://kalshi.com/markets/KXUECL1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 5.0,
-     "same": true,
-     "sim": 1.0
+     "ticker": "KXVOTEPRIMARY-CHIMAYOR1R27SMEN-30",
+     "title": "Chicago mayoral election: Susana Mendoza vote percent (1st Round)",
+     "url": "https://kalshi.com/markets/KXVOTEPRIMARY?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 12.5,
+     "same": false,
+     "sim": 0.4
     }
    }
   },
-  "MOON-27DEC31": {
-   "title": "NASA puts a person on the Moon before 2028",
+  "KXSPACEXMARS-30": {
+   "title": "SpaceX lands something on Mars before 2030",
    "platform": "kalshi",
-   "payout": 9.35,
-   "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "payout": 3.85,
+   "url": "https://kalshi.com/markets/KXSPACEXMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Science and Technology",
    "alts": {
     "kalshi": {
-     "ticker": "MOON-27DEC31",
-     "title": "NASA puts a person on the Moon before 2028",
-     "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 9.35,
+     "ticker": "KXSPACEXMARS-30",
+     "title": "SpaceX lands something on Mars before 2030",
+     "url": "https://kalshi.com/markets/KXSPACEXMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 3.85,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXBTCPRICE-130000-27JUL08": {
-   "title": "Bitcoin tops $130K by mid-2027",
+  "KXUAPFILES-26DEC14-27JAN01": {
+   "title": "The feds release new UFO files this year",
    "platform": "kalshi",
-   "payout": 12.5,
-   "url": "https://kalshi.com/markets/KXBTCPRICE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Crypto",
+   "payout": 6.67,
+   "url": "https://kalshi.com/markets/KXUAPFILES?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Politics",
    "alts": {
     "kalshi": {
-     "ticker": "KXBTCPRICE-130000-27JUL08",
-     "title": "Bitcoin tops $130K by mid-2027",
-     "url": "https://kalshi.com/markets/KXBTCPRICE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "ticker": "KXUAPFILES-26DEC14-27JAN01",
+     "title": "The feds release new UFO files this year",
+     "url": "https://kalshi.com/markets/KXUAPFILES?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 6.67,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-1323117": {
+   "title": "Beef prices fall to $6.70 by year's end",
+   "platform": "polymarket_us",
+   "payout": 7.69,
+   "url": "https://polymarket.us/event/usbeef-lw-yr-2026-12-31?marketSlug=gbapc-usbeef-lw-yr-2026-12-31-lte6pt70",
+   "category": "Other",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-1323117",
+     "title": "Beef prices fall to $6.70 by year's end",
+     "url": "https://polymarket.us/event/usbeef-lw-yr-2026-12-31?marketSlug=gbapc-usbeef-lw-yr-2026-12-31-lte6pt70",
+     "payout": 7.69,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-2506116": {
+   "title": "Susana Mendoza becomes mayor of Chicago",
+   "platform": "polymarket_us",
+   "payout": 12.5,
+   "url": "https://polymarket.us/event/usmayor-chicag-2027-02-23?marketSlug=usmayewc-usmayor-chicag-2027-02-23-susmen",
+   "category": "World",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-2506116",
+     "title": "Susana Mendoza becomes mayor of Chicago",
+     "url": "https://polymarket.us/event/usmayor-chicag-2027-02-23?marketSlug=usmayewc-usmayor-chicag-2027-02-23-susmen",
      "payout": 12.5,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-1446256": {
-   "title": "Pawel Pawlikowski lands a Best Director nomination",
+  "pmus-1446817": {
+   "title": "La Bola Negra wins Best Film Editing",
    "platform": "polymarket_us",
    "payout": 20.0,
-   "url": "https://polymarket.us/event/oscars-nom-bstdir-2027-01-21?marketSlug=tac-oscars-nom-bstdir-2027-01-21-pawpaw",
+   "url": "https://polymarket.us/event/oscars-03-14-2027-bestedit?marketSlug=tac-oscars-03-14-2027-bestedit-blabal",
    "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1446256",
-     "title": "Pawel Pawlikowski lands a Best Director nomination",
-     "url": "https://polymarket.us/event/oscars-nom-bstdir-2027-01-21?marketSlug=tac-oscars-nom-bstdir-2027-01-21-pawpaw",
+     "ticker": "pmus-1446817",
+     "title": "La Bola Negra wins Best Film Editing",
+     "url": "https://polymarket.us/event/oscars-03-14-2027-bestedit?marketSlug=tac-oscars-03-14-2027-bestedit-blabal",
      "payout": 20.0,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3434238": {
-   "title": "Bitcoin crashes to $25K by Friday",
+  "pmus-521811": {
+   "title": "All of a Sudden wins Best Picture",
    "platform": "polymarket_us",
    "payout": 100.0,
-   "url": "https://polymarket.us/event/btc-hit-l-w-2026-12-18?marketSlug=cpc-btc-hit-l-w-2026-12-18-25000",
-   "category": "Crypto",
+   "url": "https://polymarket.us/event/oscars-03-14-2027-bestpic?marketSlug=tac-oscars-03-14-2027-bestpic-allsud",
+   "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3434238",
-     "title": "Bitcoin crashes to $25K by Friday",
-     "url": "https://polymarket.us/event/btc-hit-l-w-2026-12-18?marketSlug=cpc-btc-hit-l-w-2026-12-18-25000",
+     "ticker": "pmus-521811",
+     "title": "All of a Sudden wins Best Picture",
+     "url": "https://polymarket.us/event/oscars-03-14-2027-bestpic?marketSlug=tac-oscars-03-14-2027-bestpic-allsud",
      "payout": 100.0,
      "same": true,
      "sim": 1.0

@@ -1,0 +1,436 @@
+{
+  "generated_at": "2026-12-18T01:19:01.542449+00:00",
+  "board_type": "combo-meal",
+  "board_name": "the combo meal",
+  "market_count": 10,
+  "source": "odds_api",
+  "tier_mix": {
+    "green": 10
+  },
+  "sport_mix": {
+    "NCAAF": 3,
+    "Multi": 7
+  },
+  "board": [
+    {
+      "ticker": "PARLAY-1FA84B68",
+      "title": "Delaware Blue Hens wins + Liberty Flames wins",
+      "payout": 2.71,
+      "tier": "green",
+      "quip": "steady hands",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52373-4929035-8296698&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "NCAAF",
+      "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks + Liberty Flames @ New Mexico Lobos",
+      "market_type": "2-leg parlay",
+      "american_odds": 171,
+      "implied_probability": 0.37,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks",
+          "pick": "Delaware Blue Hens wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52373-4929035-8296698&type=Single",
+          "commence_time": "2026-12-22T18:30:00Z"
+        },
+        {
+          "matchup": "Liberty Flames @ New Mexico Lobos",
+          "pick": "Liberty Flames wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+          "commence_time": "2026-12-24T02:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-22T18:30:00Z"
+    },
+    {
+      "ticker": "PARLAY-D3E34D15",
+      "title": "Delaware Blue Hens wins + UCF Knights wins",
+      "payout": 2.71,
+      "tier": "green",
+      "quip": "rent money",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52373-4929035-8296698&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "NCAAF",
+      "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks + Minnesota Golden Gophers @ UCF Knights",
+      "market_type": "2-leg parlay",
+      "american_odds": 171,
+      "implied_probability": 0.37,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks",
+          "pick": "Delaware Blue Hens wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52373-4929035-8296698&type=Single",
+          "commence_time": "2026-12-22T18:30:00Z"
+        },
+        {
+          "matchup": "Minnesota Golden Gophers @ UCF Knights",
+          "pick": "UCF Knights wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+          "commence_time": "2026-12-27T00:30:00Z"
+        }
+      ],
+      "close_time": "2026-12-22T18:30:00Z"
+    },
+    {
+      "ticker": "PARLAY-31CFEF5E",
+      "title": "Delaware Blue Hens wins + New York Giants wins",
+      "payout": 2.71,
+      "tier": "green",
+      "quip": "steady hands",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52373-4929035-8296698&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks + Cleveland Browns @ New York Giants",
+      "market_type": "2-leg parlay",
+      "american_odds": 171,
+      "implied_probability": 0.37,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks",
+          "pick": "Delaware Blue Hens wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52373-4929035-8296698&type=Single",
+          "commence_time": "2026-12-22T18:30:00Z"
+        },
+        {
+          "matchup": "Cleveland Browns @ New York Giants",
+          "pick": "New York Giants wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44110-3451380-5411439&type=Single",
+          "commence_time": "2026-12-20T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-20T18:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-4727BB02",
+      "title": "Delaware Blue Hens wins + Los Angeles Kings +1.5",
+      "payout": 2.71,
+      "tier": "green",
+      "quip": "like taking candy from a vending machine",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52373-4929035-8296698&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks + Los Angeles Kings @ Pittsburgh Penguins",
+      "market_type": "2-leg parlay",
+      "american_odds": 171,
+      "implied_probability": 0.37,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks",
+          "pick": "Delaware Blue Hens wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52373-4929035-8296698&type=Single",
+          "commence_time": "2026-12-22T18:30:00Z"
+        },
+        {
+          "matchup": "Los Angeles Kings @ Pittsburgh Penguins",
+          "pick": "Los Angeles Kings +1.5",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20179708-1585938300-2370838454&type=Single",
+          "commence_time": "2026-12-18T00:08:33Z"
+        }
+      ],
+      "close_time": "2026-12-18T00:08:33Z"
+    },
+    {
+      "ticker": "PARLAY-8BF6DCB3",
+      "title": "Delaware Blue Hens wins + Seattle Kraken +1.5",
+      "payout": 2.71,
+      "tier": "green",
+      "quip": "routine maintenance",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52373-4929035-8296698&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks + Seattle Kraken @ Pittsburgh Penguins",
+      "market_type": "2-leg parlay",
+      "american_odds": 171,
+      "implied_probability": 0.37,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks",
+          "pick": "Delaware Blue Hens wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52373-4929035-8296698&type=Single",
+          "commence_time": "2026-12-22T18:30:00Z"
+        },
+        {
+          "matchup": "Seattle Kraken @ Pittsburgh Penguins",
+          "pick": "Seattle Kraken +1.5",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180197-1586002600-2371005171&type=Single",
+          "commence_time": "2026-12-19T00:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-19T00:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-406AC63A",
+      "title": "Liberty Flames wins + UCF Knights wins",
+      "payout": 2.71,
+      "tier": "green",
+      "quip": "clock in, cash out",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "NCAAF",
+      "matchup": "Liberty Flames @ New Mexico Lobos + Minnesota Golden Gophers @ UCF Knights",
+      "market_type": "2-leg parlay",
+      "american_odds": 171,
+      "implied_probability": 0.37,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Liberty Flames @ New Mexico Lobos",
+          "pick": "Liberty Flames wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+          "commence_time": "2026-12-24T02:00:00Z"
+        },
+        {
+          "matchup": "Minnesota Golden Gophers @ UCF Knights",
+          "pick": "UCF Knights wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+          "commence_time": "2026-12-27T00:30:00Z"
+        }
+      ],
+      "close_time": "2026-12-24T02:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-EF3F3EBA",
+      "title": "Liberty Flames wins + New York Giants wins",
+      "payout": 2.71,
+      "tier": "green",
+      "quip": "no surprises here",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Liberty Flames @ New Mexico Lobos + Cleveland Browns @ New York Giants",
+      "market_type": "2-leg parlay",
+      "american_odds": 171,
+      "implied_probability": 0.37,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Liberty Flames @ New Mexico Lobos",
+          "pick": "Liberty Flames wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+          "commence_time": "2026-12-24T02:00:00Z"
+        },
+        {
+          "matchup": "Cleveland Browns @ New York Giants",
+          "pick": "New York Giants wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44110-3451380-5411439&type=Single",
+          "commence_time": "2026-12-20T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-20T18:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-3E3A6708",
+      "title": "Liberty Flames wins + Los Angeles Kings +1.5",
+      "payout": 2.71,
+      "tier": "green",
+      "quip": "the sun also rises",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Liberty Flames @ New Mexico Lobos + Los Angeles Kings @ Pittsburgh Penguins",
+      "market_type": "2-leg parlay",
+      "american_odds": 171,
+      "implied_probability": 0.37,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Liberty Flames @ New Mexico Lobos",
+          "pick": "Liberty Flames wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+          "commence_time": "2026-12-24T02:00:00Z"
+        },
+        {
+          "matchup": "Los Angeles Kings @ Pittsburgh Penguins",
+          "pick": "Los Angeles Kings +1.5",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20179708-1585938300-2370838454&type=Single",
+          "commence_time": "2026-12-18T00:08:33Z"
+        }
+      ],
+      "close_time": "2026-12-18T00:08:33Z"
+    },
+    {
+      "ticker": "PARLAY-A9719F85",
+      "title": "Liberty Flames wins + Seattle Kraken +1.5",
+      "payout": 2.71,
+      "tier": "green",
+      "quip": "the boring middle",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Liberty Flames @ New Mexico Lobos + Seattle Kraken @ Pittsburgh Penguins",
+      "market_type": "2-leg parlay",
+      "american_odds": 171,
+      "implied_probability": 0.37,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Liberty Flames @ New Mexico Lobos",
+          "pick": "Liberty Flames wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+          "commence_time": "2026-12-24T02:00:00Z"
+        },
+        {
+          "matchup": "Seattle Kraken @ Pittsburgh Penguins",
+          "pick": "Seattle Kraken +1.5",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180197-1586002600-2371005171&type=Single",
+          "commence_time": "2026-12-19T00:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-19T00:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-8D1956BE",
+      "title": "UCF Knights wins + New York Giants wins",
+      "payout": 2.71,
+      "tier": "green",
+      "quip": "the fundamentals",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Minnesota Golden Gophers @ UCF Knights + Cleveland Browns @ New York Giants",
+      "market_type": "2-leg parlay",
+      "american_odds": 171,
+      "implied_probability": 0.37,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Minnesota Golden Gophers @ UCF Knights",
+          "pick": "UCF Knights wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+          "commence_time": "2026-12-27T00:30:00Z"
+        },
+        {
+          "matchup": "Cleveland Browns @ New York Giants",
+          "pick": "New York Giants wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44110-3451380-5411439&type=Single",
+          "commence_time": "2026-12-20T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-20T18:00:00Z"
+    }
+  ]
+}
