@@ -1,0 +1,597 @@
+{
+  "generated_at": "2026-12-19T01:06:24.346417+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 4,
+    "polymarket_us": 6,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "KXNHLF10G-26DEC19UTAEDM-Y",
+      "title": "Somebody scores in the first ten minutes tonight",
+      "subtitle": "UTA vs EDM (Dec 19)",
+      "yes_sub_title": "Goal in first 10 min",
+      "no_sub_title": "Goal in first 10 min",
+      "payout": 1.69,
+      "tier": "green",
+      "quip": "McDavid scores at 0:47 and i spill the entire nacho tray",
+      "yes_price": "0.5900",
+      "volume": 0.0,
+      "category": "Sports",
+      "close_time": "2026-12-21T20:30:00Z",
+      "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 41.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "McDavid scores at 0:47 and i spill the entire nacho tray",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "i will be in the bathroom for this, guaranteed",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "hockey starts fast, allegedly",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "$1.69 is exactly what ten minutes of my attention is worth",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "like a Big 12 shootout where somebody punts in the third quarter",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "Flying V in Salt Lake, Gordon Bombay would hate the altitude",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "grown men on knives going full speed. the sport is undefeated",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "\"OH HE SCORES\" screams a man who has screamed since warmups",
+          "mode": 4,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2110935",
+      "title": "Marco Rubio announces a presidential run by 2027",
+      "subtitle": "",
+      "payout": 2.86,
+      "tier": "green",
+      "quip": "\"let's dispel with this fiction\" he says, to a Panera",
+      "yes_price": "0.3500",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-07-15T03:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/uspres28-marrub?marketSlug=cranc-uspres28-marrub-2027-06-30",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "the water bottle gets its own campaign manager this time",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i have been told Rubio is the future since i had hair",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "the 2016 reboot nobody greenlit",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "\"let's dispel with this fiction\" he says, to a Panera",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "a backup QB entering his age 35 season absolutely certain he starts",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "$2.86 and a Poland Spring, that's the entire platform",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "Florida keeps mailing us guys who peaked at a debate podium",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "i sincerely love a man who cannot read a room",
+          "mode": 3,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3372728",
+      "title": "Mike Waltz is out as Press Secretary by 2027",
+      "subtitle": "",
+      "payout": 3.85,
+      "tier": "yellow",
+      "quip": "like a Jets offensive coordinator. the job is a month to month lease",
+      "yes_price": "0.2600",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2028-01-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/mikwal-presssec?marketSlug=apdc-mikwal-presssec-2027-03-31",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "on cable by Friday calling it a mutual and amicable decision",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "i cannot hold this org chart in my head anymore",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "revolving door, now motorized",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "\"i am not leaving, i am being redeployed\" he told nobody",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "like a Jets offensive coordinator. the job is a month to month lease",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "$3.85 covers the whole briefing room coffee budget for the quarter",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "the group chat he was added to and then was the chat",
+          "mode": 8,
+          "score": 7
+        },
+        {
+          "quip": "i'm starting to think that podium is a timeshare",
+          "mode": 2,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3403282",
+      "title": "Core inflation runs hot in December",
+      "subtitle": "",
+      "payout": 4.55,
+      "tier": "yellow",
+      "quip": "a sandwich is $19 now and they call it a build",
+      "yes_price": "0.2200",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-28T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/uscpicore-dec-mom-2027-01-13?marketSlug=cpic-uscpicore-dec-mom-2027-01-13-gt0pt2pct",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "a sandwich is $19 now and they call it a build",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "i read my grocery receipt in the parking lot and sat there",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "number up, wallet down",
+          "mode": 9,
+          "score": 3.5
+        },
+        {
+          "quip": "Powell opens one more browser tab and gently closes his eyes",
+          "mode": 1,
+          "score": 6.5
+        },
+        {
+          "quip": "i am now a man who says egg prices out loud",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "the this is fine dog but he's reading the BLS release",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "0.2 percent, the most violent decimal in American life",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "\"transitory\" he whispers, into a jar of pasta sauce",
+          "mode": 4,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXLALIGA1H-26DEC20RVCMCF-MCF",
+      "title": "Malaga wins the first half today",
+      "subtitle": "RVC vs MCF (Dec 20)",
+      "yes_sub_title": "Malaga wins 1st Half",
+      "no_sub_title": "Malaga wins 1st Half",
+      "payout": 5.88,
+      "tier": "yellow",
+      "quip": "like a Conference USA team leading at the half on ESPN+",
+      "yes_price": "0.1700",
+      "volume": 0.0,
+      "category": "Sports",
+      "close_time": "2026-12-22T13:00:00Z",
+      "url": "https://kalshi.com/markets/KXLALIGA1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 69.0,
+      "_specificity": 5,
+      "quip_alts": [
+        {
+          "quip": "like a Conference USA team leading at the half on ESPN+",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "i have never watched Malaga and i am emotionally all in",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "45 minutes of joy, max",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "they celebrate at the whistle, concede twice after. i've seen this film",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "$5.88 split eleven ways is still a very nice gesture",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "the Any Given Sunday inches speech but he stops at halftime",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "the Costa del Sol has earned one good half of anything",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "\"MALA-GAAAA\" howls a man alone in a broadcast booth",
+          "mode": 4,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2863528",
+      "title": "Wale wins Best Melodic Rap Performance",
+      "subtitle": "",
+      "payout": 11.11,
+      "tier": "orange",
+      "quip": "Ambition era me is screaming inside a 2011 Honda Civic",
+      "yes_price": "0.0900",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-22T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/grammys-bmrp-2027-02-07?marketSlug=tac-grammys-bmrp-2027-02-07-watus",
+      "platform": "polymarket_us",
+      "score": 43.0,
+      "quip_alts": [
+        {
+          "quip": "a Wale Grammy would fix something broken in me personally",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "Wale tweets about this every February for the next nine years",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "DMV stand up",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "like a twelve year vet finally getting the All Star nod",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "$11.11 is also roughly how many Wale mixtapes live on my laptop",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "Leon Thomas is on the run of his life and i am thrilled",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "Ambition era me is screaming inside a 2011 Honda Civic",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "\"i told y'all\" he says, to a room already at the afterparty",
+          "mode": 4,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-795815",
+      "title": "Gas drops below $3.20 in 2026",
+      "subtitle": "",
+      "payout": 12.5,
+      "tier": "orange",
+      "quip": "\"it's under three twenty, Brenda\" he yells across the Costco lot",
+      "yes_price": "0.0800",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-15T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/usgas-low-2026-12-31?marketSlug=aaagaspc-usgas-low-2026-12-31-lt3pt20",
+      "platform": "polymarket_us",
+      "score": 50.0,
+      "quip_alts": [
+        {
+          "quip": "my dad drives twenty minutes across town to save four cents",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i will fill up and then tell everyone i have ever met",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the Suburban comes back out",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "$12.50 buys four gallons. a third of a tank and a Slim Jim",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "New Jersey guys sitting there getting it pumped for them like royalty",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "windows down, Tom Petty, nobody has anywhere to be",
+          "mode": 8,
+          "score": 6.5
+        },
+        {
+          "quip": "cheap gas is the last bipartisan joy in this country",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "\"it's under three twenty, Brenda\" he yells across the Costco lot",
+          "mode": 4,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXPOPESWIFT-27",
+      "title": "Taylor Swift meets Pope Leo before 2027",
+      "subtitle": "Before Jan 1, 2027",
+      "yes_sub_title": "Before Jan 1, 2027",
+      "no_sub_title": "Before Jan 1, 2027",
+      "payout": 16.67,
+      "tier": "red",
+      "quip": "\"we are a Chiefs household now\" says the Pope, in Latin",
+      "yes_price": "0.0600",
+      "volume": 22812.74,
+      "category": "Politics",
+      "close_time": "2027-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXPOPESWIFT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 125.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "Vatican gift shop stocking friendship bracelets by Lent",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "my mother would combust and she isn't even catholic",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "swifties enter the Vatican",
+          "mode": 9,
+          "score": 4.5
+        },
+        {
+          "quip": "\"we are a Chiefs household now\" says the Pope, in Latin",
+          "mode": 4,
+          "score": 9
+        },
+        {
+          "quip": "like a ceremonial first pitch except the whole world watches it bounce",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "sixteen dollars and sixty seven cents, about one candle at St Peter's",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "The Two Popes, except one of them wrote All Too Well",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "first American pope, first American popstar, i love it here",
+          "mode": 3,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXMODELHIGH-27-1550-OTHE",
+      "title": "Some unknown model hits 1550 on Text Arena first",
+      "subtitle": "Before 2027",
+      "yes_sub_title": "Other",
+      "no_sub_title": "Other",
+      "payout": 50.0,
+      "tier": "red",
+      "quip": "two guys in Hangzhou erase a trillion dollars of capex on a Tuesday",
+      "yes_price": "0.0200",
+      "volume": 41893.73,
+      "category": "Science and Technology",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 127.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "two guys in Hangzhou erase a trillion dollars of capex on a Tuesday",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i've been rooting for the unnamed guy my entire life",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "team Other, my beloved",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "a 15 seed in the Sweet Sixteen and every bracket is ash",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "50 to 1 on a model with no logo and no mercy",
+          "mode": 5,
+          "score": 5.5
+        },
+        {
+          "quip": "Rudy, if Rudy were a server rack nobody filed paperwork for",
+          "mode": 8,
+          "score": 7
+        },
+        {
+          "quip": "open weights, zero marketing budget, absolute menace to society",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "\"who?\" says Sam Altman, refreshing a leaderboard at 4am",
+          "mode": 4,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-276822",
+      "title": "Billie Eilish lands a number one album this year",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "i respect a pitcher who throws 82 and strikes out the side",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-01-10T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/bilbrd-1album-any2026?marketSlug=ccpc-bilbrd-1album-any2026-bileil",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "i was told whispering wasn't a career and i was dead wrong",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "Finneas builds another chart topper in a childhood bedroom with one mic",
+          "mode": 1,
+          "score": 6.5
+        },
+        {
+          "quip": "the bedroom still undefeated",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "number one at a comfortable fourteen decibels, nobody's ears bleeding",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "i respect a pitcher who throws 82 and strikes out the side",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "every other pop girl rushing a deluxe edition out in a panic",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "the Ocean Eyes to Oscars pipeline remains fully operational",
+          "mode": 8,
+          "score": 7
+        },
+        {
+          "quip": "only human alive who can mumble her way to the top",
+          "mode": 3,
+          "score": 7.5
+        }
+      ]
+    }
+  ]
+}
