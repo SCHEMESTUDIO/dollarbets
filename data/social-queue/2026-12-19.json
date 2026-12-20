@@ -135,10 +135,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-20T05:29:14.225293+00:00",
+          "tweet_id": "2134521484273996025",
+          "reply_tweet_id": "2134521485817508098"
         },
         "telegram_channel": {
           "posted": false,
@@ -149,6 +149,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "2746823",
+        "page": "https://www.pexels.com/photo/black-and-gray-vinyl-record-2746823/",
+        "photographer": "Brett Jordan",
+        "license": "Pexels License",
+        "phrases": [
+          "empty concert hall night",
+          "vinyl record player dusk"
+        ],
+        "tokens": {
+          "input_tokens": 3863,
+          "output_tokens": 29
         }
       }
     }
