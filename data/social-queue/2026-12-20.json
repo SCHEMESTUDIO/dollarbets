@@ -25,10 +25,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-20T17:56:24.810618+00:00",
+          "tweet_id": "2134709517396873519",
+          "reply_tweet_id": "2134709518881706160"
         },
         "telegram_channel": {
           "posted": false,
@@ -39,6 +39,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "3730652",
+        "page": "https://www.pexels.com/photo/old-photo-of-ocean-view-3730652/",
+        "photographer": "Suzy Hazelwood",
+        "license": "Pexels License",
+        "phrases": [
+          "cargo ship horizon dusk",
+          "shipping containers port night"
+        ],
+        "tokens": {
+          "input_tokens": 3385,
+          "output_tokens": 31
         }
       }
     },
