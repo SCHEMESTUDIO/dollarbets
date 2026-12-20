@@ -1,0 +1,437 @@
+{
+  "generated_at": "2026-12-20T00:33:47.484627+00:00",
+  "board_type": "combo-meal",
+  "board_name": "the combo meal",
+  "market_count": 10,
+  "source": "odds_api",
+  "tier_mix": {
+    "green": 10
+  },
+  "sport_mix": {
+    "NCAAF": 2,
+    "Multi": 7,
+    "NFL": 1
+  },
+  "board": [
+    {
+      "ticker": "PARLAY-DE47A946",
+      "title": "UCF Knights wins + Oklahoma Sooners wins",
+      "payout": 2.71,
+      "tier": "green",
+      "quip": "steady hands",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "NCAAF",
+      "matchup": "Minnesota Golden Gophers @ UCF Knights + Oklahoma Sooners @ Wisconsin Badgers",
+      "market_type": "2-leg parlay",
+      "american_odds": 171,
+      "implied_probability": 0.37,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Minnesota Golden Gophers @ UCF Knights",
+          "pick": "UCF Knights wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+          "commence_time": "2026-12-27T00:30:00Z"
+        },
+        {
+          "matchup": "Oklahoma Sooners @ Wisconsin Badgers",
+          "pick": "Oklahoma Sooners wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52398-4929065-8296753&type=Single",
+          "commence_time": "2027-01-02T17:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T00:30:00Z"
+    },
+    {
+      "ticker": "PARLAY-8D1956BE",
+      "title": "UCF Knights wins + New York Giants wins",
+      "payout": 2.71,
+      "tier": "green",
+      "quip": "the fundamentals",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Minnesota Golden Gophers @ UCF Knights + Cleveland Browns @ New York Giants",
+      "market_type": "2-leg parlay",
+      "american_odds": 171,
+      "implied_probability": 0.37,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Minnesota Golden Gophers @ UCF Knights",
+          "pick": "UCF Knights wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+          "commence_time": "2026-12-27T00:30:00Z"
+        },
+        {
+          "matchup": "Cleveland Browns @ New York Giants",
+          "pick": "New York Giants wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44110-3451380-5411439&type=Single",
+          "commence_time": "2026-12-20T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-20T18:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-AD1188A0",
+      "title": "Oklahoma Sooners wins + New York Giants wins",
+      "payout": 2.71,
+      "tier": "green",
+      "quip": "the sun also rises",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52398-4929065-8296753&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Oklahoma Sooners @ Wisconsin Badgers + Cleveland Browns @ New York Giants",
+      "market_type": "2-leg parlay",
+      "american_odds": 171,
+      "implied_probability": 0.37,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Oklahoma Sooners @ Wisconsin Badgers",
+          "pick": "Oklahoma Sooners wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52398-4929065-8296753&type=Single",
+          "commence_time": "2027-01-02T17:00:00Z"
+        },
+        {
+          "matchup": "Cleveland Browns @ New York Giants",
+          "pick": "New York Giants wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44110-3451380-5411439&type=Single",
+          "commence_time": "2026-12-20T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-20T18:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-F5CE329E",
+      "title": "Seattle Seahawks -7.5 + UCF Knights wins",
+      "payout": 2.74,
+      "tier": "green",
+      "quip": "the safe bet",
+      "yes_price": "0.36",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44106-5037254-8515609&type=Single",
+      "sport": "americanfootball_nfl",
+      "sport_display": "Multi",
+      "matchup": "Seattle Seahawks @ Philadelphia Eagles + Minnesota Golden Gophers @ UCF Knights",
+      "market_type": "2-leg parlay",
+      "american_odds": 174,
+      "implied_probability": 0.365,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Seattle Seahawks @ Philadelphia Eagles",
+          "pick": "Seattle Seahawks -7.5",
+          "odds": -150,
+          "implied_prob": "60%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44106-5037254-8515609&type=Single",
+          "commence_time": "2026-12-19T22:02:41Z"
+        },
+        {
+          "matchup": "Minnesota Golden Gophers @ UCF Knights",
+          "pick": "UCF Knights wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+          "commence_time": "2026-12-27T00:30:00Z"
+        }
+      ],
+      "close_time": "2026-12-19T22:02:41Z"
+    },
+    {
+      "ticker": "PARLAY-769F9842",
+      "title": "Seattle Seahawks -7.5 + Oklahoma Sooners wins",
+      "payout": 2.74,
+      "tier": "green",
+      "quip": "the safe bet",
+      "yes_price": "0.36",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44106-5037254-8515609&type=Single",
+      "sport": "americanfootball_nfl",
+      "sport_display": "Multi",
+      "matchup": "Seattle Seahawks @ Philadelphia Eagles + Oklahoma Sooners @ Wisconsin Badgers",
+      "market_type": "2-leg parlay",
+      "american_odds": 174,
+      "implied_probability": 0.365,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Seattle Seahawks @ Philadelphia Eagles",
+          "pick": "Seattle Seahawks -7.5",
+          "odds": -150,
+          "implied_prob": "60%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44106-5037254-8515609&type=Single",
+          "commence_time": "2026-12-19T22:02:41Z"
+        },
+        {
+          "matchup": "Oklahoma Sooners @ Wisconsin Badgers",
+          "pick": "Oklahoma Sooners wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52398-4929065-8296753&type=Single",
+          "commence_time": "2027-01-02T17:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-19T22:02:41Z"
+    },
+    {
+      "ticker": "PARLAY-AC2CE3A2",
+      "title": "Seattle Seahawks -7.5 + New York Giants wins",
+      "payout": 2.74,
+      "tier": "green",
+      "quip": "checking all the boxes",
+      "yes_price": "0.36",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44106-5037254-8515609&type=Single",
+      "sport": "americanfootball_nfl",
+      "sport_display": "NFL",
+      "matchup": "Seattle Seahawks @ Philadelphia Eagles + Cleveland Browns @ New York Giants",
+      "market_type": "2-leg parlay",
+      "american_odds": 174,
+      "implied_probability": 0.365,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Seattle Seahawks @ Philadelphia Eagles",
+          "pick": "Seattle Seahawks -7.5",
+          "odds": -150,
+          "implied_prob": "60%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44106-5037254-8515609&type=Single",
+          "commence_time": "2026-12-19T22:02:41Z"
+        },
+        {
+          "matchup": "Cleveland Browns @ New York Giants",
+          "pick": "New York Giants wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44110-3451380-5411439&type=Single",
+          "commence_time": "2026-12-20T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-19T22:02:41Z"
+    },
+    {
+      "ticker": "PARLAY-A34263C9",
+      "title": "Lipscomb Bisons +3.5 + UCF Knights wins",
+      "payout": 2.74,
+      "tier": "green",
+      "quip": "the fundamentals",
+      "yes_price": "0.36",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20200102-1588251520-2376895815&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "SE Missouri St Redhawks @ Lipscomb Bisons + Minnesota Golden Gophers @ UCF Knights",
+      "market_type": "2-leg parlay",
+      "american_odds": 174,
+      "implied_probability": 0.365,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "SE Missouri St Redhawks @ Lipscomb Bisons",
+          "pick": "Lipscomb Bisons +3.5",
+          "odds": -150,
+          "implied_prob": "60%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20200102-1588251520-2376895815&type=Single",
+          "commence_time": "2026-12-19T22:00:00Z"
+        },
+        {
+          "matchup": "Minnesota Golden Gophers @ UCF Knights",
+          "pick": "UCF Knights wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+          "commence_time": "2026-12-27T00:30:00Z"
+        }
+      ],
+      "close_time": "2026-12-19T22:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-0D7A2357",
+      "title": "Lipscomb Bisons +3.5 + Oklahoma Sooners wins",
+      "payout": 2.74,
+      "tier": "green",
+      "quip": "checking all the boxes",
+      "yes_price": "0.36",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20200102-1588251520-2376895815&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "SE Missouri St Redhawks @ Lipscomb Bisons + Oklahoma Sooners @ Wisconsin Badgers",
+      "market_type": "2-leg parlay",
+      "american_odds": 174,
+      "implied_probability": 0.365,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "SE Missouri St Redhawks @ Lipscomb Bisons",
+          "pick": "Lipscomb Bisons +3.5",
+          "odds": -150,
+          "implied_prob": "60%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20200102-1588251520-2376895815&type=Single",
+          "commence_time": "2026-12-19T22:00:00Z"
+        },
+        {
+          "matchup": "Oklahoma Sooners @ Wisconsin Badgers",
+          "pick": "Oklahoma Sooners wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52398-4929065-8296753&type=Single",
+          "commence_time": "2027-01-02T17:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-19T22:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-BFA38399",
+      "title": "Lipscomb Bisons +3.5 + New York Giants wins",
+      "payout": 2.74,
+      "tier": "green",
+      "quip": "steady hands",
+      "yes_price": "0.36",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20200102-1588251520-2376895815&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "SE Missouri St Redhawks @ Lipscomb Bisons + Cleveland Browns @ New York Giants",
+      "market_type": "2-leg parlay",
+      "american_odds": 174,
+      "implied_probability": 0.365,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "SE Missouri St Redhawks @ Lipscomb Bisons",
+          "pick": "Lipscomb Bisons +3.5",
+          "odds": -150,
+          "implied_prob": "60%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20200102-1588251520-2376895815&type=Single",
+          "commence_time": "2026-12-19T22:00:00Z"
+        },
+        {
+          "matchup": "Cleveland Browns @ New York Giants",
+          "pick": "New York Giants wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44110-3451380-5411439&type=Single",
+          "commence_time": "2026-12-20T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-19T22:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-D3E34D15",
+      "title": "Delaware Blue Hens wins + UCF Knights wins",
+      "payout": 2.78,
+      "tier": "green",
+      "quip": "rent money",
+      "yes_price": "0.36",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52373-4929035-8296698&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "NCAAF",
+      "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks + Minnesota Golden Gophers @ UCF Knights",
+      "market_type": "2-leg parlay",
+      "american_odds": 178,
+      "implied_probability": 0.36,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Delaware Blue Hens @ Miami (OH) RedHawks",
+          "pick": "Delaware Blue Hens wins",
+          "odds": -145,
+          "implied_prob": "59%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52373-4929035-8296698&type=Single",
+          "commence_time": "2026-12-22T18:30:00Z"
+        },
+        {
+          "matchup": "Minnesota Golden Gophers @ UCF Knights",
+          "pick": "UCF Knights wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+          "commence_time": "2026-12-27T00:30:00Z"
+        }
+      ],
+      "close_time": "2026-12-22T18:30:00Z"
+    }
+  ]
+}

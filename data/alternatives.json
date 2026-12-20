@@ -1,35 +1,18 @@
 {
- "generated_at": "2026-12-19T01:06:24.345796+00:00",
+ "generated_at": "2026-12-20T00:33:04.568257+00:00",
  "markets": {
-  "KXNHLF10G-26DEC19UTAEDM-Y": {
-   "title": "Somebody scores in the first ten minutes tonight",
-   "platform": "kalshi",
-   "payout": 1.69,
-   "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Sports",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXNHLF10G-26DEC19UTAEDM-Y",
-     "title": "Somebody scores in the first ten minutes tonight",
-     "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 1.69,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
   "pmus-2110935": {
-   "title": "Marco Rubio announces a presidential run by 2027",
+   "title": "Rubio announces a 2028 presidential run",
    "platform": "polymarket_us",
-   "payout": 2.86,
+   "payout": 2.17,
    "url": "https://polymarket.us/event/uspres28-marrub?marketSlug=cranc-uspres28-marrub-2027-06-30",
    "category": "World",
    "alts": {
     "polymarket_us": {
      "ticker": "pmus-2110935",
-     "title": "Marco Rubio announces a presidential run by 2027",
+     "title": "Rubio announces a 2028 presidential run",
      "url": "https://polymarket.us/event/uspres28-marrub?marketSlug=cranc-uspres28-marrub-2027-06-30",
-     "payout": 2.86,
+     "payout": 2.17,
      "same": true,
      "sim": 1.0
     },
@@ -37,158 +20,159 @@
      "ticker": "KXRUBIORUN-28-27JAN01",
      "title": "Will Marco Rubio announce a presidential run?",
      "url": "https://kalshi.com/markets/KXRUBIORUN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 50.0,
-     "same": false,
-     "sim": 0.67
-    }
-   }
-  },
-  "pmus-3372728": {
-   "title": "Mike Waltz is out as Press Secretary by 2027",
-   "platform": "polymarket_us",
-   "payout": 3.85,
-   "url": "https://polymarket.us/event/mikwal-presssec?marketSlug=apdc-mikwal-presssec-2027-03-31",
-   "category": "World",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3372728",
-     "title": "Mike Waltz is out as Press Secretary by 2027",
-     "url": "https://polymarket.us/event/mikwal-presssec?marketSlug=apdc-mikwal-presssec-2027-03-31",
-     "payout": 3.85,
-     "same": true,
-     "sim": 1.0
-    },
-    "kalshi": {
-     "ticker": "KXWALTZANNOUNCEOUT-29-27FEB01",
-     "title": "Mike Waltz out as White House Press Secretary?",
-     "url": "https://kalshi.com/markets/KXWALTZANNOUNCEOUT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 50.0,
-     "same": false,
-     "sim": 0.67
-    }
-   }
-  },
-  "pmus-3403282": {
-   "title": "Core inflation runs hot in December",
-   "platform": "polymarket_us",
-   "payout": 4.55,
-   "url": "https://polymarket.us/event/uscpicore-dec-mom-2027-01-13?marketSlug=cpic-uscpicore-dec-mom-2027-01-13-gt0pt2pct",
-   "category": "Other",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3403282",
-     "title": "Core inflation runs hot in December",
-     "url": "https://polymarket.us/event/uscpicore-dec-mom-2027-01-13?marketSlug=cpic-uscpicore-dec-mom-2027-01-13-gt0pt2pct",
-     "payout": 4.55,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXLALIGA1H-26DEC20RVCMCF-MCF": {
-   "title": "Malaga wins the first half today",
-   "platform": "kalshi",
-   "payout": 5.88,
-   "url": "https://kalshi.com/markets/KXLALIGA1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Sports",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXLALIGA1H-26DEC20RVCMCF-MCF",
-     "title": "Malaga wins the first half today",
-     "url": "https://kalshi.com/markets/KXLALIGA1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 5.88,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-2863528": {
-   "title": "Wale wins Best Melodic Rap Performance",
-   "platform": "polymarket_us",
-   "payout": 11.11,
-   "url": "https://polymarket.us/event/grammys-bmrp-2027-02-07?marketSlug=tac-grammys-bmrp-2027-02-07-watus",
-   "category": "Entertainment",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2863528",
-     "title": "Wale wins Best Melodic Rap Performance",
-     "url": "https://polymarket.us/event/grammys-bmrp-2027-02-07?marketSlug=tac-grammys-bmrp-2027-02-07-watus",
-     "payout": 11.11,
-     "same": true,
-     "sim": 1.0
-    },
-    "kalshi": {
-     "ticker": "KXGRAMMY-BMRP69-TIE",
-     "title": "Grammy Winner: Best Melodic Rap Performance",
-     "url": "https://kalshi.com/markets/KXGRAMMY?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 50.0,
+     "payout": 52.63,
      "same": false,
      "sim": 0.5
     }
    }
   },
-  "pmus-795815": {
-   "title": "Gas drops below $3.20 in 2026",
+  "pmus-3089945": {
+   "title": "Red Sea ship traffic climbs back to 28 a day",
    "platform": "polymarket_us",
-   "payout": 12.5,
-   "url": "https://polymarket.us/event/usgas-low-2026-12-31?marketSlug=aaagaspc-usgas-low-2026-12-31-lt3pt20",
+   "payout": 2.38,
+   "url": "https://polymarket.us/event/bab-el-mandeb-avgm-2027-01-31?marketSlug=stsc-bab-el-mandeb-avgm-2027-01-31-ge28",
+   "category": "World",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-3089945",
+     "title": "Red Sea ship traffic climbs back to 28 a day",
+     "url": "https://polymarket.us/event/bab-el-mandeb-avgm-2027-01-31?marketSlug=stsc-bab-el-mandeb-avgm-2027-01-31-ge28",
+     "payout": 2.38,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-2857637": {
+   "title": "Jensen Huang ends the year above $120 billion",
+   "platform": "polymarket_us",
+   "payout": 2.78,
+   "url": "https://polymarket.us/event/jenhua-2026-12-31-above?marketSlug=pnwpc-jenhua-2026-12-31-above-120b",
    "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-795815",
-     "title": "Gas drops below $3.20 in 2026",
-     "url": "https://polymarket.us/event/usgas-low-2026-12-31?marketSlug=aaagaspc-usgas-low-2026-12-31-lt3pt20",
+     "ticker": "pmus-2857637",
+     "title": "Jensen Huang ends the year above $120 billion",
+     "url": "https://polymarket.us/event/jenhua-2026-12-31-above?marketSlug=pnwpc-jenhua-2026-12-31-above-120b",
+     "payout": 2.78,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXTRUMPFIRSTENDORSE-28SEP01-AL1": {
+   "title": "Trump's first 2028 endorsement loses the nomination",
+   "platform": "kalshi",
+   "payout": 3.7,
+   "url": "https://kalshi.com/markets/KXTRUMPFIRSTENDORSE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Elections",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXTRUMPFIRSTENDORSE-28SEP01-AL1",
+     "title": "Trump's first 2028 endorsement loses the nomination",
+     "url": "https://kalshi.com/markets/KXTRUMPFIRSTENDORSE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 3.7,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXSCOTTISHPREM1HBTTS-26DEC20RFCHOM-BTTS": {
+   "title": "Both teams score in the first half at Ibrox",
+   "platform": "kalshi",
+   "payout": 4.0,
+   "url": "https://kalshi.com/markets/KXSCOTTISHPREM1HBTTS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Sports",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXSCOTTISHPREM1HBTTS-26DEC20RFCHOM-BTTS",
+     "title": "Both teams score in the first half at Ibrox",
+     "url": "https://kalshi.com/markets/KXSCOTTISHPREM1HBTTS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 4.0,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXNEXTOUTBENELUX-26NOV28-LFRI": {
+   "title": "Luxembourg's prime minister is the first to go",
+   "platform": "kalshi",
+   "payout": 6.67,
+   "url": "https://kalshi.com/markets/KXNEXTOUTBENELUX?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Politics",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXNEXTOUTBENELUX-26NOV28-LFRI",
+     "title": "Luxembourg's prime minister is the first to go",
+     "url": "https://kalshi.com/markets/KXNEXTOUTBENELUX?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 6.67,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-1449294": {
+   "title": "The End of Oak Street gets a Best Sound nod",
+   "platform": "polymarket_us",
+   "payout": 7.69,
+   "url": "https://polymarket.us/event/oscars-nom-bstsound-2027-01-21?marketSlug=tac-oscars-nom-bstsound-2027-01-21-endof",
+   "category": "Entertainment",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-1449294",
+     "title": "The End of Oak Street gets a Best Sound nod",
+     "url": "https://polymarket.us/event/oscars-nom-bstsound-2027-01-21?marketSlug=tac-oscars-nom-bstsound-2027-01-21-endof",
+     "payout": 7.69,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-2714923": {
+   "title": "GTA VI sells at least 45 million copies",
+   "platform": "polymarket_us",
+   "payout": 12.5,
+   "url": "https://polymarket.us/event/ttwo-gta6units-2026-12-31?marketSlug=kpic-ttwo-gta6units-2026-12-31-gte45m",
+   "category": "Other",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-2714923",
+     "title": "GTA VI sells at least 45 million copies",
+     "url": "https://polymarket.us/event/ttwo-gta6units-2026-12-31?marketSlug=kpic-ttwo-gta6units-2026-12-31-gte45m",
      "payout": 12.5,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXPOPESWIFT-27": {
-   "title": "Taylor Swift meets Pope Leo before 2027",
-   "platform": "kalshi",
-   "payout": 16.67,
-   "url": "https://kalshi.com/markets/KXPOPESWIFT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Politics",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXPOPESWIFT-27",
-     "title": "Taylor Swift meets Pope Leo before 2027",
-     "url": "https://kalshi.com/markets/KXPOPESWIFT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 16.67,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXMODELHIGH-27-1550-OTHE": {
-   "title": "Some unknown model hits 1550 on Text Arena first",
+  "KXAUCTIONRECORD-27-CLA-110747000": {
+   "title": "A Monet breaks his auction record this year",
    "platform": "kalshi",
    "payout": 50.0,
-   "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Science and Technology",
+   "url": "https://kalshi.com/markets/KXAUCTIONRECORD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Entertainment",
    "alts": {
     "kalshi": {
-     "ticker": "KXMODELHIGH-27-1550-OTHE",
-     "title": "Some unknown model hits 1550 on Text Arena first",
-     "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "ticker": "KXAUCTIONRECORD-27-CLA-110747000",
+     "title": "A Monet breaks his auction record this year",
+     "url": "https://kalshi.com/markets/KXAUCTIONRECORD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
      "payout": 50.0,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-276822": {
-   "title": "Billie Eilish lands a number one album this year",
-   "platform": "polymarket_us",
+  "KXHURRLANDNE3-31DEC26-YES": {
+   "title": "A Category 3 hurricane hits the Northeast this year",
+   "platform": "kalshi",
    "payout": 100.0,
-   "url": "https://polymarket.us/event/bilbrd-1album-any2026?marketSlug=ccpc-bilbrd-1album-any2026-bileil",
-   "category": "Entertainment",
+   "url": "https://kalshi.com/markets/KXHURRLANDNE3?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Climate and Weather",
    "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-276822",
-     "title": "Billie Eilish lands a number one album this year",
-     "url": "https://polymarket.us/event/bilbrd-1album-any2026?marketSlug=ccpc-bilbrd-1album-any2026-bileil",
+    "kalshi": {
+     "ticker": "KXHURRLANDNE3-31DEC26-YES",
+     "title": "A Category 3 hurricane hits the Northeast this year",
+     "url": "https://kalshi.com/markets/KXHURRLANDNE3?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
      "payout": 100.0,
      "same": true,
      "sim": 1.0

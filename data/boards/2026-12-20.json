@@ -1,0 +1,598 @@
+{
+  "generated_at": "2026-12-20T00:33:04.568869+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 5,
+    "polymarket_us": 5,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "pmus-2110935",
+      "title": "Rubio announces a 2028 presidential run",
+      "subtitle": "",
+      "payout": 2.17,
+      "tier": "green",
+      "quip": "little Marco returns",
+      "yes_price": "0.4600",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-07-15T03:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/uspres28-marrub?marketSlug=cranc-uspres28-marrub-2027-06-30",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "i still think about the water bottle. we all still think about the water bottle",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "\"and let me say this about Venezuela\" he says, reaching for a Poland Spring",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "little Marco returns",
+          "mode": 9,
+          "score": 9
+        },
+        {
+          "quip": "JD Vance unfollows him within the hour",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "46 cents says Secretary of State was always just a long layover",
+          "mode": 5,
+          "score": 6.5
+        },
+        {
+          "quip": "just when he thought he was out, Florida pulls him back in",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "like a backup QB restructuring his deal to go start somewhere worse",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "Florida man declares, and i rise from my chair",
+          "mode": 3,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3089945",
+      "title": "Red Sea ship traffic climbs back to 28 a day",
+      "subtitle": "",
+      "payout": 2.38,
+      "tier": "green",
+      "quip": "your Temu order finally clears Yemen",
+      "yes_price": "0.4200",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-02-16T14:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/bab-el-mandeb-avgm-2027-01-31?marketSlug=stsc-bab-el-mandeb-avgm-2027-01-31-ge28",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "i did not have a favorite strait until this year and now i do",
+          "mode": 2,
+          "score": 6.5
+        },
+        {
+          "quip": "your Temu order finally clears Yemen",
+          "mode": 1,
+          "score": 9
+        },
+        {
+          "quip": "boats. so many boats",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "28 ships, 27 of them carrying PlayStation controllers",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "shipping lanes are the only league where nobody watches the regular season",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "maritime freight is so hot right now",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "the Ever Given walked so these 28 could run",
+          "mode": 8,
+          "score": 7
+        },
+        {
+          "quip": "i have refreshed a vessel tracking site completely sober. that's where we are",
+          "mode": 2,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2857637",
+      "title": "Jensen Huang ends the year above $120 billion",
+      "subtitle": "",
+      "payout": 2.78,
+      "tier": "green",
+      "quip": "\"the more you buy, the more you save\" he says, signing another chest",
+      "yes_price": "0.3600",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-15T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/jenhua-2026-12-31-above?marketSlug=pnwpc-jenhua-2026-12-31-above-120b",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "new jacket. same jacket. always the jacket",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "i own three shares and i consider us business partners",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "leather jacket money",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "$120 billion and my cousin still asks if it's a bubble",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "\"the more you buy, the more you save\" he says, signing another chest",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "this is LeBron dropping 30 in year 23 and nobody blinking",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "a man selling shovels in a gold rush he personally invented. incredible",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "Willy Wonka if the chocolate was a rectangle that costs forty grand",
+          "mode": 8,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXTRUMPFIRSTENDORSE-28SEP01-AL1",
+      "title": "Trump's first 2028 endorsement loses the nomination",
+      "subtitle": "2028 Republican nomination",
+      "yes_sub_title": "Yes",
+      "no_sub_title": "Yes",
+      "payout": 3.7,
+      "tier": "yellow",
+      "quip": "like a Madden cover curse but for men in ill-fitting suits",
+      "yes_price": "0.2700",
+      "volume": 500.9,
+      "category": "Elections",
+      "close_time": "2028-09-30T13:59:00Z",
+      "url": "https://kalshi.com/markets/KXTRUMPFIRSTENDORSE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 65.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "i would like to see a king lose exactly once, purely for the content",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "\"i barely knew him. people are saying i never endorsed him at all\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "the kiss of death, maybe",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "Truth Social post deleted at 3am, replaced with a completely different guy",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "like a Madden cover curse but for men in ill-fitting suits",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "i'll take 27 cents on the GOP growing a spine, sure",
+          "mode": 2,
+          "score": 5.5
+        },
+        {
+          "quip": "Frankenstein getting bit by the monster in a Des Moines ballroom",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "the primary debate stage would be ELITE television",
+          "mode": 3,
+          "score": 4
+        }
+      ]
+    },
+    {
+      "ticker": "KXSCOTTISHPREM1HBTTS-26DEC20RFCHOM-BTTS",
+      "title": "Both teams score in the first half at Ibrox",
+      "subtitle": "RFC vs HOM (Dec 20)",
+      "yes_sub_title": "1st Half: Both Teams To Score",
+      "no_sub_title": "1st Half: Both Teams To Score",
+      "payout": 4.0,
+      "tier": "yellow",
+      "quip": "Braveheart, except everyone is slightly bad at defending set pieces",
+      "yes_price": "0.2500",
+      "volume": 0.0,
+      "category": "Sports",
+      "close_time": "2026-12-22T14:30:00Z",
+      "url": "https://kalshi.com/markets/KXSCOTTISHPREM1HBTTS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 89.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "i have started caring about Scottish football and my family is worried",
+          "mode": 2,
+          "score": 6.5
+        },
+        {
+          "quip": "45 minutes, two goals, done",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "both nets bulge before halftime and the pie stand sells out from joy",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "early goals in Scotland is just a bowl game where nobody tackles",
+          "mode": 6,
+          "score": 7
+        },
+        {
+          "quip": "four dollars says Ibrox is already hoarse by the 40th minute",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "Hearts scoring at Ibrox is my favorite genre of inconvenience",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "Braveheart, except everyone is slightly bad at defending set pieces",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "i did not know Heart of Midlothian existed and now i'm emotionally involved",
+          "mode": 2,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXNEXTOUTBENELUX-26NOV28-LFRI",
+      "title": "Luxembourg's prime minister is the first to go",
+      "subtitle": "Benelux prime ministers",
+      "yes_sub_title": "Luc Frieden",
+      "no_sub_title": "Luc Frieden",
+      "payout": 6.67,
+      "tier": "yellow",
+      "quip": "like Vermont deciding an election i did not know was happening",
+      "yes_price": "0.1500",
+      "volume": 0.0,
+      "category": "Politics",
+      "close_time": "2035-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXNEXTOUTBENELUX?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 59.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "i had to look up where Luxembourg is and i regret everything",
+          "mode": 2,
+          "score": 6.5
+        },
+        {
+          "quip": "Luxembourg, famously volatile",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "the entire country fits in one group chat and it has turned on him",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "like Vermont deciding an election i did not know was happening",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "finally. Luxembourg content",
+          "mode": 3,
+          "score": 5.5
+        },
+        {
+          "quip": "6.67 to 1 that 600,000 people get genuinely spicy",
+          "mode": 5,
+          "score": 5.5
+        },
+        {
+          "quip": "\"i resign\" he announces, to the four people standing in the room",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "Grand Duchy palace intrigue. the Succession spinoff nobody greenlit",
+          "mode": 8,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1449294",
+      "title": "The End of Oak Street gets a Best Sound nod",
+      "subtitle": "",
+      "payout": 7.69,
+      "tier": "orange",
+      "quip": "Best Sound is the long snapper of the Oscars and i respect the craft",
+      "yes_price": "0.1300",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-05T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/oscars-nom-bstsound-2027-01-21?marketSlug=tac-oscars-nom-bstsound-2027-01-21-endof",
+      "platform": "polymarket_us",
+      "score": 53.0,
+      "quip_alts": [
+        {
+          "quip": "i have not seen it and i will be defending it loudly by March",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "big year for doors creaking",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "two guys get thirty seconds and then the orchestra executes them",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "Best Sound is the long snapper of the Oscars and i respect the craft",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "somebody mic'd one street for a year. absolute legend",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "seven dollars on a movie i will never watch. feels correct",
+          "mode": 5,
+          "score": 6
+        },
+        {
+          "quip": "\"we recorded every single car on that street\" he says, visibly weeping",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "this is the category where Dune won twice and nobody told anyone",
+          "mode": 8,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2714923",
+      "title": "GTA VI sells at least 45 million copies",
+      "subtitle": "",
+      "payout": 12.5,
+      "tier": "orange",
+      "quip": "national productivity drops four percent and the Fed blames Vice City",
+      "yes_price": "0.0800",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/ttwo-gta6units-2026-12-31?marketSlug=kpic-ttwo-gta6units-2026-12-31-gte45m",
+      "platform": "polymarket_us",
+      "score": 55.0,
+      "quip_alts": [
+        {
+          "quip": "i will be calling in sick and so will you",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "nobody works in November",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "national productivity drops four percent and the Fed blames Vice City",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "45 million copies, 44 million of them played slightly drunk",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "this is the Super Bowl if the Super Bowl ran eleven straight months",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "i'm driving a boat into a helicopter and feeling ALIVE",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "one more delay and i'm playing this from an assisted living facility",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "my brother already took the PTO. he told our mother before he told me",
+          "mode": 2,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXAUCTIONRECORD-27-CLA-110747000",
+      "title": "A Monet breaks his auction record this year",
+      "subtitle": "Monet",
+      "yes_sub_title": "Above $110,747,000",
+      "no_sub_title": "Above $110,747,000",
+      "payout": 50.0,
+      "tier": "red",
+      "quip": "$110,747,000 and i'd still ask whether the frame is included",
+      "yes_price": "0.0200",
+      "volume": 138513.52,
+      "category": "Entertainment",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXAUCTIONRECORD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 139.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "i could paint that, i say, to nobody, having never painted",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "water lilies, blood money",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "a guy in Geneva nods once and a pond costs 111 million dollars",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "$110,747,000 and i'd still ask whether the frame is included",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "art auctions are just the trade deadline for guys with yachts",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "\"do i hear one hundred and eleven\" he says, to a phone in Qatar",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "the man painted the same pond 250 times and he was RIGHT",
+          "mode": 3,
+          "score": 8.5
+        },
+        {
+          "quip": "Ferris Bueller's friend staring into the dots, except the dots are nine figures",
+          "mode": 8,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXHURRLANDNE3-31DEC26-YES",
+      "title": "A Category 3 hurricane hits the Northeast this year",
+      "subtitle": "in the Northeast United States \u00b7 Oct 6, 2026 through Dec 31, 2026",
+      "yes_sub_title": "Category 3 or higher landfall",
+      "no_sub_title": "Category 3 or higher landfall",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "Dunkin closes. that's when New England knows it's actually real",
+      "yes_price": "0.0100",
+      "volume": 79008.62,
+      "category": "Climate and Weather",
+      "close_time": "2027-01-01T04:58:00Z",
+      "url": "https://kalshi.com/markets/KXHURRLANDNE3?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 129.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "Boston could use a little humility and the Atlantic agrees",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "the Hamptons, finally underwater",
+          "mode": 9,
+          "score": 8.5
+        },
+        {
+          "quip": "Dunkin closes. that's when New England knows it's actually real",
+          "mode": 1,
+          "score": 9
+        },
+        {
+          "quip": "i keep a go bag and it is just chargers and beef jerky",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "100 to 1 and the Jersey Shore boardwalk doesn't even flinch",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "the Northeast's first home playoff game in a hundred years",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "The Perfect Storm, but George Clooney is a guy from Providence",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "i would watch Jim Cantore stand on a Connecticut beach forever",
+          "mode": 3,
+          "score": 8.5
+        }
+      ]
+    }
+  ]
+}
