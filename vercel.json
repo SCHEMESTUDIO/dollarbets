@@ -48,6 +48,16 @@
       "source": "/kalshi-alternative/",
       "destination": "/crazy-kalshi-bets/",
       "permanent": true
+    },
+    {
+      "source": "/kalshi-vs-polymarket",
+      "destination": "/polymarket-vs-kalshi-craziest-markets/",
+      "permanent": true
+    },
+    {
+      "source": "/kalshi-vs-polymarket/",
+      "destination": "/polymarket-vs-kalshi-craziest-markets/",
+      "permanent": true
     }
   ],
   "rewrites": [
