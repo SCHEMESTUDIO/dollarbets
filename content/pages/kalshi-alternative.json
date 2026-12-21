@@ -2,13 +2,13 @@
   "slug": "kalshi-alternative",
   "format": "comparison",
   "seo": {
-    "title": "Best Kalshi Alternative by Use Case 2026 | Dollar Bets",
-    "h1": "Kalshi Alternatives 2026: Best Platforms by Use Case",
-    "meta_description": "Nine states still can't access all of Kalshi's sports contracts. Here's where to go instead, broken down by fees, availability, crypto funding, and use case.",
+    "title": "8 Kalshi Alternatives Worth Trying in 2026 | Dollar Bets",
+    "h1": "8 Kalshi Alternatives Worth Trying in 2026 (Apps Like Kalshi, Compared)",
+    "meta_description": "Polymarket US, Robinhood, Crypto.com, Gemini, Interactive Brokers, and PredictIt compared as Kalshi alternatives, plus fees, state restrictions, and free options.",
     "canonical": "/kalshi-alternative/"
   },
-  "summary": "Nine states still can't access all of Kalshi's sports contracts, and the list keeps shifting as lawsuits move. This breaks down the real alternatives — Polymarket, Novig, ProphetX, FanDuel Predicts, Crypto.com, OG.com — by fees, availability, and what each one actually does better.",
-  "quick_answer": "The best Kalshi alternative depends on why you're leaving: Polymarket is the closest Kalshi-style exchange for US traders, Novig has the lowest sports trading fees, ProphetX suits peer-to-peer parlay traders, and Crypto.com or Gemini Predictions work best for crypto-funded accounts. Availability varies by state, so check before assuming any of them are open where you live.",
+  "summary": "Polymarket US, Robinhood, Crypto.com, Gemini, Interactive Brokers, and PredictIt are the main apps like Kalshi right now, each with different regulation, fees, and state availability. Polymarket undercuts Kalshi on fees; PredictIt's 10% profit cut plus 5% withdrawal fee makes it the priciest of the bunch.",
+  "quick_answer": "The best Kalshi alternative overall is Polymarket US, structurally the closest match with CFTC-regulated exchange status and similar penny-to-99-cent pricing. For brokerage simplicity, Robinhood and Interactive Brokers route to Kalshi's own or similar regulated markets, while Gemini and Crypto.com suit crypto-native traders, and PredictIt remains the politics-only option under a no-action letter rather than full exchange status.",
   "internal_links": [
     {
       "text": "today's board",
@@ -22,92 +22,113 @@
   "body": [
     {
       "type": "heading",
-      "content": "why people leave kalshi"
-    },
-    {
-      "type": "text",
-      "content": "The most common reason is geography. There are currently nine states where Kalshi is unavailable and/or limited, with sports trading prohibited outright in Michigan, Nevada, and Ohio. Other trackers put the number closer to five or eight depending on how recently the litigation moved. Massachusetts sued Kalshi directly, and in January 2026 won a preliminary injunction blocking the company from offering sports contracts there unless it complies with the state's sports gaming law. Arizona's case went the other direction: the state filed criminal charges against Kalshi, but a federal judge later paused the case and temporarily blocked the state from enforcing its gambling laws against the company."
-    },
-    {
-      "type": "text",
-      "content": "Availability varies by jurisdiction, and the fact that a platform showed up in a search last week doesn't mean it's cleared for your address this week. The second reason is fees — taker and maker spreads differ meaningfully across platforms, and the gap compounds on anyone trading more than a handful of contracts a month. The third reason is market mix: Kalshi leans toward economic data, elections, and culture tickers, while sports liquidity, peer-to-peer pricing, or crypto-funded accounts are often better served elsewhere."
-    },
-    {
-      "type": "heading",
-      "content": "alternatives ranked by use case"
+      "content": "best apps like kalshi at a glance"
     },
     {
       "type": "list",
       "content": [
-        "US traders wanting the closest Kalshi-style exchange: Polymarket, which built the largest prediction market internationally and returned to the US through CFTC-regulated Polymarket US, launched December 2025",
-        "Sports-first trading: Novig, offering zero-fee pregame trades and live in-game markets",
-        "Parlay-style sports contracts: ProphetX, a peer-to-peer exchange built around custom parlays",
-        "Sportsbook-familiar interface: FanDuel Predicts, best for beginners coming from a traditional sportsbook background",
-        "Crypto-native funding: Crypto.com or Gemini Predictions, brokerage-style accounts with crypto deposit rails",
-        "Niche or social-flavored markets: OG.com, with a friendly user experience and strong social integration"
+        "Polymarket US — closest overall experience to Kalshi, CFTC-regulated exchange (QCX LLC)",
+        "Robinhood — brokerage simplicity, routes to Kalshi's own markets, CFTC-regulated via partner exchange",
+        "Crypto.com — traders who already hold crypto, CFTC-regulated derivatives",
+        "Gemini — crypto-native, fee-conscious traders, CFTC-regulated",
+        "Interactive Brokers — reaching Kalshi, CME Group, and ForecastEx from one account, brokerage access to regulated exchanges",
+        "PredictIt — US politics only, small-stakes, CFTC no-action letter (not a DCM)"
       ]
     },
     {
+      "type": "heading",
+      "content": "polymarket us, the closest alternative to kalshi"
+    },
+    {
       "type": "text",
-      "content": "None of these are a straight upgrade on Kalshi in every category. Polymarket wins on liquidity and brand recognition, Novig wins on fee structure for sports traders, and OG wins on vibe over volume. Pick by the column that matters to you, not by whichever name shows up first in a search result."
+      "content": "Polymarket is the closest alternative you'll find to Kalshi, mainly because of its extensive global markets and overall coverage. The two platforms are structurally similar: both run CFTC-regulated exchanges, price contracts between 1 cent and 99 cents, and cover sports along with other event categories."
+    },
+    {
+      "type": "text",
+      "content": "It's worth being precise about which Polymarket you mean. Polymarket US is a designated contract market and clearing organization under CFTC oversight, built for US residents, while the international site, polymarket.com, does not let people in the US open new positions. Polymarket US is open to US residents on iOS, Android and the web with full KYC, after the waitlist was dropped in May 2026."
+    },
+    {
+      "type": "text",
+      "content": "The catch is state-level pushback. A Nevada judge sided with the state against Polymarket US, New York is suing it, and it has agreed to stop offering sports contracts in Michigan. Louisiana has also issued a state court order blocking sports contracts there. Check your state before funding an account, availability genuinely varies."
+    },
+    {
+      "type": "text",
+      "content": "On cost, Polymarket tends to undercut Kalshi on trading fees: it's fee-free for maker orders and doesn't charge withdrawal fees, unlike Kalshi."
     },
     {
       "type": "heading",
-      "content": "fee and payout comparison"
+      "content": "robinhood, if you already have a brokerage account"
     },
     {
       "type": "text",
-      "content": "Prices on live markets move by the minute, so here's how the structural costs compare on a tested fee table: Polymarket charges up to $1.50 per 100 contracts, Novig up to $0.75, ProphetX up to $1.00, OG.com up to $1.75 (plus $1.99 bank withdrawals), FanDuel Predicts up to $2.00, and Crypto.com up to $1.75 (plus $1.99 bank withdrawals). None of them charge a maker fee."
-    },
-    {
-      "type": "text",
-      "content": "On a $1 position, these differences barely register. On a few hundred dollars spread across a season of markets, the spread between Novig's roughly seventy-five cent fee and FanDuel Predicts' two-dollar fee on the same 100-lot size adds up fast. Treat any specific payout you see quoted anywhere, including on this site, as a snapshot, not a promise."
+      "content": "Robinhood's prediction markets are powered by Kalshi's own CFTC-regulated exchange, featuring selected high-interest markets from Kalshi. That means you're trading Kalshi contracts through a familiar brokerage interface rather than a separate exchange. If you appreciate simplicity and want everything in one place, Robinhood has a lot going for it and is easy to get the hang of."
     },
     {
       "type": "heading",
-      "content": "platform features at a glance"
+      "content": "crypto.com and gemini, for crypto-native traders"
     },
     {
       "type": "text",
-      "content": "Kalshi and Polymarket both offer charting/order-book tools and API access alongside mobile apps. Novig and ProphetX have apps with limited desktop tools and no API. FanDuel Predicts and OG.com are mobile-first with no desktop tools or API. All six let you browse markets without an account. Apps that feature limit orders include Kalshi, Polymarket, Novig, ProphetX, and Crypto.com — if order-type control matters to how you trade, that shortens the list considerably before you even get to fees."
+      "content": "Crypto.com works similarly to Kalshi, letting you trade Yes or No contracts based on real-world outcomes in politics, economics, sports, financials, and culture. It's best suited if you already have experience with cryptocurrencies, since it handles deposits, trades, and withdrawals through digital assets. The tradeoff: compared with Kalshi, market depth can be lighter in some cases and the fee structure takes some understanding."
+    },
+    {
+      "type": "text",
+      "content": "Gemini might be the best alternative to Kalshi if you're already familiar with Gemini Exchange and primarily want to trade crypto. It's also one of the few platforms live in states where Kalshi itself has run into trouble: Louisiana, Michigan, Nevada, Utah, and Washington."
     },
     {
       "type": "heading",
-      "content": "how to pick your kalshi alternative"
+      "content": "interactive brokers, webull, and predictit, the brokerage and politics-only routes"
     },
     {
-      "type": "list",
-      "content": [
-        "Are you in a state where Kalshi's sports contracts are currently restricted or disputed? Check availability before assuming any named alternative is cleared for you either — several states have active lawsuits against more than one platform at once",
-        "Do you want to fund with crypto, or strictly fiat? Crypto.com and Gemini Predictions lean crypto-forward; Polymarket, Novig, and FanDuel Predicts are fiat-first for US accounts",
-        "Are you chasing longshot payouts or hedging a position you already hold? Peer-to-peer exchanges like ProphetX let you set your own price",
-        "Do you need an API or desktop charting, or are you trading from a phone during a game? That alone rules out two or three names from the table"
-      ]
+      "type": "text",
+      "content": "Interactive Brokers' ForecastTrader gives eligible clients contracts from Kalshi, CME Group and ForecastEx in one IBKR account, from $0.01 per contract, a way to reach Kalshi's own markets without opening a Kalshi account directly. Webull offers a comparable brokerage-based route."
+    },
+    {
+      "type": "text",
+      "content": "PredictIt is the oldest name on this list, and the one with the murkiest legal footing. It's currently operating under an amended CFTC no-action letter (Letter No. 25-20, issued July 2025) after surviving a multi-year legal battle that began with a 2022 CFTC attempt to shut it down. It charges 10% on earnings in excess of the original investment, plus a 5% withdrawal fee, notably steeper than Kalshi's per-contract trading fee."
+    },
+    {
+      "type": "heading",
+      "content": "free, no-money alternatives"
+    },
+    {
+      "type": "text",
+      "content": "Not everyone wants to fund an account. Manifold (play-money prediction markets) and Metaculus (reputation-based forecasting, no stakes at all) give you the forecasting mechanics without real money on the line."
+    },
+    {
+      "type": "heading",
+      "content": "how the fees actually compare"
+    },
+    {
+      "type": "text",
+      "content": "Kalshi charges takers 1.75 cents per contract at a price of 50 cents, using a taker fee formula of 0.07 times price times (1 minus price) per contract, rounded up. ACH transfers are free in both directions, and holding a contract to resolution costs nothing, since winners are paid $1.00 per contract with no settlement fee. Against that baseline: Polymarket undercuts Kalshi on maker fees and withdrawals, Robinhood and Interactive Brokers largely inherit Kalshi's own fee schedule, and PredictIt's percentage-of-profit model can cost more on a winning position than Kalshi's flat per-contract fee would."
     }
   ],
   "faqs": [
     {
-      "q": "What is the best Kalshi alternative for sports trading?",
-      "a": "Novig, for its zero-fee pregame trades and live in-game markets, with ProphetX as a peer-to-peer option for custom parlays."
+      "q": "What is the closest app to Kalshi?",
+      "a": "Polymarket is the closest alternative to Kalshi. It shares the same CFTC-regulated structure, penny-to-99-cent contract pricing, and broad category coverage. The main differences are state availability and fee structure, not the basic mechanics."
     },
     {
-      "q": "Is Polymarket a good Kalshi alternative in the US?",
-      "a": "Yes — Polymarket US launched in December 2025 as a separate CFTC-regulated exchange, making it the closest Kalshi-style option for US traders in terms of liquidity and brand recognition."
+      "q": "Is Kalshi's biggest competitor Polymarket?",
+      "a": "Yes. Polymarket is Kalshi's biggest competitor."
     },
     {
-      "q": "Which Kalshi alternative has the lowest fees?",
-      "a": "Novig, at up to $0.75 per 100 contracts, compared to FanDuel Predicts at up to $2.00 for the same size."
+      "q": "Are apps like Kalshi legal in every state?",
+      "a": "Not uniformly. Several states have challenged prediction-market platforms in court, including Kalshi and Polymarket US. The Ninth Circuit ruled in August 2026 that Kalshi's sports contracts are sports bets, so Nevada can likely apply its gaming rules, and similar disputes have played out in Michigan, Louisiana, and New York. Always confirm your own state's status directly in the app before funding an account, it changes with ongoing litigation."
     },
     {
-      "q": "Which Kalshi alternatives support crypto funding?",
-      "a": "Crypto.com and Gemini Predictions are the crypto-forward options, offering brokerage-style accounts with crypto deposit rails alongside event contracts."
+      "q": "What's the best Kalshi alternative for sports markets specifically?",
+      "a": "Among sports-focused platforms, Novig and ProphetX are the two names most frequently cited for exchange-style, peer-to-peer sports trading, distinct from Kalshi and Polymarket's broader politics-and-culture mix."
+    },
+    {
+      "q": "Is there a free way to try prediction markets without real money?",
+      "a": "Yes. Manifold and Metaculus both run no-stakes forecasting communities, which are a reasonable way to learn the format before putting money into Kalshi, Polymarket, or any other real-money platform."
     }
   ],
-  "compliance": "Dollar Bets is an editorial and entertainment site. We do not operate prediction markets, and this comparison is not betting advice, investment advice, or a guarantee that any platform outperforms another over time. Availability, fees, and legal status vary by state and change often — verify directly with each platform before funding an account. Risk only what you can afford to lose, and if gambling stops being fun, visit our responsible gambling page for resources, including 1-800-GAMBLER.",
+  "compliance": "Dollar Bets is an editorial and entertainment site. We do not operate prediction markets, brokerages, or exchanges, and we don't take wagers. Prediction market availability and legality vary by state and are subject to ongoing litigation; confirm your own jurisdiction's rules directly with any platform before funding an account.",
   "publish_date": "2026-11-07",
-  "last_updated": "2026-11-07",
+  "last_updated": "2026-12-21",
   "cluster": "Platform Comparisons",
-  "priority": 7,
-  "noindex": true,
-  "noindex_reason": "Commodity comparison page (254 impr/28d, 0 clicks). Redirect to franchise entry point."
+  "priority": 7
 }
