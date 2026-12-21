@@ -1,0 +1,597 @@
+{
+  "generated_at": "2026-12-21T01:02:07.398501+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 4,
+    "polymarket_us": 6,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "pmus-3557540",
+      "title": "Trump gets impeached before 2028",
+      "subtitle": "",
+      "payout": 2.0,
+      "tier": "green",
+      "quip": "like ejecting a guy who's already pitching the ninth",
+      "yes_price": "0.5000",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-07-15T03:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/congress-trump?marketSlug=pic-congress-trump-2027-12-31",
+      "platform": "polymarket_us",
+      "score": 43.0,
+      "quip_alts": [
+        {
+          "quip": "$2 payout for a third impeachment. inflation touched everything except this",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "the House clerk opens impeach_FINAL_v3.docx and does a find and replace on the year",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "the trilogy nobody greenlit",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "\"nobody's been impeached more than me. people say it's a record. tremendous record.\"",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "i've sat through two of these and i know exactly how the Senate part ends",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "here's me pretending to understand committee procedure again",
+          "mode": 2,
+          "score": 5
+        },
+        {
+          "quip": "like ejecting a guy who's already pitching the ninth",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "Groundhog Day, except Bill Murray is the Senate parliamentarian",
+          "mode": 8,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3228132",
+      "title": "Alphabet guides 2027 capex above $325 billion",
+      "subtitle": "",
+      "payout": 2.17,
+      "tier": "green",
+      "quip": "that's a thousand dollars per American and we get a worse search engine",
+      "yes_price": "0.4600",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-02-19T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/googl-fy27capexg-2027-02-04-above?marketSlug=kpic-googl-fy27capexg-2027-02-04-above-325b",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "that's a thousand dollars per American and we get a worse search engine",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "a nuclear plant in Ohio now exists solely to autocomplete emails",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "my 401k is just an Nvidia invoice with extra steps",
+          "mode": 2,
+          "score": 6.5
+        },
+        {
+          "quip": "spend first, ask never",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "Sundar building the Death Star and calling it a product surface",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "i love watching a trillion dollar company go full degenerate",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "the Dodgers payroll, if the payroll were cooling fans",
+          "mode": 6,
+          "score": 7
+        },
+        {
+          "quip": "\"we're seeing incredible demand signals.\" sir, that is a fan spinning",
+          "mode": 4,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1131752",
+      "title": "Alphabet launches a dollar stablecoin next year",
+      "subtitle": "",
+      "payout": 2.5,
+      "tier": "green",
+      "quip": "a currency from the company that has killed 293 products",
+      "yes_price": "0.4000",
+      "volume": 0,
+      "category": "Crypto",
+      "close_time": "2027-01-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/mag7-stablecoin-2026-12-31?marketSlug=tklc-mag7-stablecoin-2026-12-31-alphab",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "Google Pay quietly grows a tab called Chain and nobody takes credit for it",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "i will spend GoogleBucks at Chipotle and complain the entire time",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "deprecated by 2029, obviously",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "a currency from the company that has killed 293 products",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "golden ticket energy, except it's pegged to the dollar",
+          "mode": 8,
+          "score": 4
+        },
+        {
+          "quip": "\"it's not crypto, it's a programmable value layer.\" Sundar. buddy.",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "like the Yankees opening a lemonade stand and winning the lemonade pennant",
+          "mode": 6,
+          "score": 7
+        },
+        {
+          "quip": "finally a currency backed by my own search history",
+          "mode": 3,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "KXEARTHQUAKEJAPAN-30",
+      "title": "Japan gets an 8.0 earthquake before 2030",
+      "subtitle": "Before 2030",
+      "yes_sub_title": "Before 2030",
+      "no_sub_title": "Before 2030",
+      "payout": 3.03,
+      "tier": "yellow",
+      "quip": "the tower sways eleven feet and the vending machine keeps selling hot corn soup",
+      "yes_price": "0.3300",
+      "volume": 47208.91,
+      "category": "Climate and Weather",
+      "close_time": "2030-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXEARTHQUAKEJAPAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 86.0,
+      "_specificity": 10,
+      "quip_alts": [
+        {
+          "quip": "i've watched enough Japanese shake footage to know the ramen guy doesn't flinch",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the tower sways eleven feet and the vending machine keeps selling hot corn soup",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "tectonics remain undefeated",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "i rearranged my bookshelf after one documentary and i'd do it again",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "this is how Godzilla gets his origin story rebooted",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "Japanese engineering versus plate tectonics is the heavyweight bout of the century",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "the only road crowd that moves the stadium itself",
+          "mode": 6,
+          "score": 7
+        },
+        {
+          "quip": "NHK anchor puts the blue helmet on mid sentence without blinking",
+          "mode": 4,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3370710",
+      "title": "Tim Burchett takes Blackburn's Senate seat",
+      "subtitle": "",
+      "payout": 3.57,
+      "tier": "yellow",
+      "quip": "Mulder finally gets a committee assignment",
+      "yes_price": "0.2800",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-04-15T03:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/blackburnseat-2027-03-31?marketSlug=nphc-blackburnseat-2027-03-31-timbur",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "\"they got bodies. i've seen the drawings.\" and now he's got a Senate office",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "i will watch every minute of his first hearing and you know why",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "first bill introduced: subpoena the little guys",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "Tennessee's UFO guy, promoted",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "like handing the closer job to the guy who talks to the moon",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "Mulder finally gets a committee assignment",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "the Senate dignity floor drops another eleven feet",
+          "mode": 7,
+          "score": 6.5
+        },
+        {
+          "quip": "i want him sworn in on an X-Files box set",
+          "mode": 2,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1450140",
+      "title": "32B lands a Best Live Action Short nomination",
+      "subtitle": "",
+      "payout": 6.67,
+      "tier": "yellow",
+      "quip": "the Division II title game of awards season",
+      "yes_price": "0.1500",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-05T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/oscars-nom-bstlashort-2027-01-21?marketSlug=tac-oscars-nom-bstlashort-2027-01-21-32b",
+      "platform": "polymarket_us",
+      "score": 43.0,
+      "quip_alts": [
+        {
+          "quip": "i have never seen a live action short and i lie about it every February",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "$6.67 payout, roughly the film's entire box office",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "nobody has seen this",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "ruins exactly one office pool and that guy brings it up for years",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "32B is either a bra or a middle seat and both deserve the statue",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "the Division II title game of awards season",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "\"and the nominees are...\" entire room googling under the table",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "shorts respect my attention span and deserve every trophy in the building",
+          "mode": 3,
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXSNOWNYE-31DEC26-TTN",
+      "title": "It snows in Trenton on New Year's Eve",
+      "subtitle": "New Year's Eve 2026",
+      "yes_sub_title": "Trenton",
+      "no_sub_title": "Trenton",
+      "payout": 10.0,
+      "tier": "orange",
+      "quip": "the Wawa parking lot becomes a snow globe at 11:58",
+      "yes_price": "0.1000",
+      "volume": 11487.63,
+      "category": "Climate and Weather",
+      "close_time": "2027-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXSNOWNYE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 134.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "the Wawa parking lot becomes a snow globe at 11:58",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i will drive through it in a Civic with one working wiper",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "Trenton, briefly beautiful",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "ten dollars for one flake over Mercer County",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "Washington crossed the Delaware in worse. respect the bit",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "Jersey finally covered in something it can't be blamed for",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "like a Jets playoff push except the snow actually shows up",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "i'd take the train in just to see it, i'm serious",
+          "mode": 2,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "KXMODELHIGH-27-1550-CLAU",
+      "title": "Claude hits 1550 on Text Arena first",
+      "subtitle": "Before 2027",
+      "yes_sub_title": "Claude",
+      "no_sub_title": "Claude",
+      "payout": 14.29,
+      "tier": "orange",
+      "quip": "Jarvis beating whatever Elon named his kid after",
+      "yes_price": "0.0700",
+      "volume": 161655.46,
+      "category": "Science and Technology",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 129.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "Claude wins and immediately apologizes for winning",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "\"I should flag that I may be hallucinating this leaderboard position.\"",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "the polite one wins",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "my therapist is a Claude window at 2am and he just got a raise",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "the Spurs of chatbots. boring, fundamentally sound, suddenly 1550",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "Jarvis beating whatever Elon named his kid after",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "an OpenAI slack channel goes completely silent for eleven minutes",
+          "mode": 7,
+          "score": 7.5
+        },
+        {
+          "quip": "i only use it for emails and i'm acting like i coach the team",
+          "mode": 2,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXTRUMPPARDON-27JAN01-BHWA",
+      "title": "Bill Hwang gets a presidential pardon",
+      "subtitle": "Before Jan 1, 2027",
+      "yes_sub_title": "Bill Hwang",
+      "no_sub_title": "Bill Hwang",
+      "payout": 31.25,
+      "tier": "red",
+      "quip": "i lost 400 bucks on leverage in 2021 and nobody has called me",
+      "yes_price": "0.0320",
+      "volume": 14635.49,
+      "category": "Politics",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXTRUMPPARDON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 126.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "lost twenty billion dollars in two days and does two years",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "i lost 400 bucks on leverage in 2021 and nobody has called me",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "day one out: total return swaps, but patriotic this time",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "white collar, white glove",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "\"tremendous investor. the banks loved him. they treated him very unfairly.\"",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "Margin Call ends and then there's a post credits scene",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "Credit Suisse died for this and got no flowers",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "like reinstating a pitcher who threw at nine different hitters",
+          "mode": 6,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2709002",
+      "title": "Bruno Mars is America's #2 artist next year",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "every wedding DJ in America receives a small quiet bonus",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-12-16T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/sptfy-2-artst-us-yr-2027?marketSlug=ccrc-sptfy-2-artst-us-yr-2027-brumar",
+      "platform": "polymarket_us",
+      "score": 52.0,
+      "quip_alts": [
+        {
+          "quip": "my gym playlist is sixty percent this man and i refuse treatment",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "100 dollars says he can still do the splits in a cummerbund",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "every wedding DJ in America receives a small quiet bonus",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "Bruno never left, obviously",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "like a six seed quietly walking into the Finals and nobody complaining",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "no notes. the man sings, dances and plays every instrument on stage",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "somewhere a bedroom guitarist with a loop pedal quietly logs off",
+          "mode": 7,
+          "score": 7.5
+        },
+        {
+          "quip": "i put Uptown Funk on at a cookout and instantly regained everyone's respect",
+          "mode": 2,
+          "score": 8.5
+        }
+      ]
+    }
+  ]
+}

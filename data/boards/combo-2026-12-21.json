@@ -1,0 +1,436 @@
+{
+  "generated_at": "2026-12-21T01:02:48.152831+00:00",
+  "board_type": "combo-meal",
+  "board_name": "the combo meal",
+  "market_count": 10,
+  "source": "odds_api",
+  "tier_mix": {
+    "green": 10
+  },
+  "sport_mix": {
+    "NCAAF": 3,
+    "Multi": 7
+  },
+  "board": [
+    {
+      "ticker": "PARLAY-A272C0D5",
+      "title": "Liberty Flames wins + Oregon Ducks wins",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "rent money",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "NCAAF",
+      "matchup": "Liberty Flames @ New Mexico Lobos + Houston Cougars @ Oregon Ducks",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Liberty Flames @ New Mexico Lobos",
+          "pick": "Liberty Flames wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+          "commence_time": "2026-12-24T02:00:00Z"
+        },
+        {
+          "matchup": "Houston Cougars @ Oregon Ducks",
+          "pick": "Oregon Ducks wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52393-4929060-8296744&type=Single",
+          "commence_time": "2026-12-30T02:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-24T02:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-0E76DD4D",
+      "title": "Liberty Flames wins + New York Jets wins",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "the safe bet",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Liberty Flames @ New Mexico Lobos + New England Patriots @ New York Jets",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Liberty Flames @ New Mexico Lobos",
+          "pick": "Liberty Flames wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+          "commence_time": "2026-12-24T02:00:00Z"
+        },
+        {
+          "matchup": "New England Patriots @ New York Jets",
+          "pick": "New York Jets wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44128-3451400-5411476&type=Single",
+          "commence_time": "2026-12-27T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-24T02:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-9587C103",
+      "title": "Liberty Flames wins + Tulsa Golden Hurricane wins",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "bread and butter",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Liberty Flames @ New Mexico Lobos + Tulsa Golden Hurricane @ San Francisco Dons",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Liberty Flames @ New Mexico Lobos",
+          "pick": "Liberty Flames wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+          "commence_time": "2026-12-24T02:00:00Z"
+        },
+        {
+          "matchup": "Tulsa Golden Hurricane @ San Francisco Dons",
+          "pick": "Tulsa Golden Hurricane wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20204424-1588430792-2377342244&type=Single",
+          "commence_time": "2026-12-21T21:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-21T21:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-8DD0947A",
+      "title": "Oregon Ducks wins + New York Jets wins",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "bread and butter",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52393-4929060-8296744&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Houston Cougars @ Oregon Ducks + New England Patriots @ New York Jets",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Houston Cougars @ Oregon Ducks",
+          "pick": "Oregon Ducks wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52393-4929060-8296744&type=Single",
+          "commence_time": "2026-12-30T02:00:00Z"
+        },
+        {
+          "matchup": "New England Patriots @ New York Jets",
+          "pick": "New York Jets wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44128-3451400-5411476&type=Single",
+          "commence_time": "2026-12-27T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T18:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-FEBE4DD9",
+      "title": "Oregon Ducks wins + Tulsa Golden Hurricane wins",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "another day at the office",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52393-4929060-8296744&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Houston Cougars @ Oregon Ducks + Tulsa Golden Hurricane @ San Francisco Dons",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Houston Cougars @ Oregon Ducks",
+          "pick": "Oregon Ducks wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52393-4929060-8296744&type=Single",
+          "commence_time": "2026-12-30T02:00:00Z"
+        },
+        {
+          "matchup": "Tulsa Golden Hurricane @ San Francisco Dons",
+          "pick": "Tulsa Golden Hurricane wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20204424-1588430792-2377342244&type=Single",
+          "commence_time": "2026-12-21T21:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-21T21:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-52C48187",
+      "title": "New York Jets wins + Tulsa Golden Hurricane wins",
+      "payout": 2.64,
+      "tier": "green",
+      "quip": "just showing up",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44128-3451400-5411476&type=Single",
+      "sport": "americanfootball_nfl",
+      "sport_display": "Multi",
+      "matchup": "New England Patriots @ New York Jets + Tulsa Golden Hurricane @ San Francisco Dons",
+      "market_type": "2-leg parlay",
+      "american_odds": 164,
+      "implied_probability": 0.378,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "New England Patriots @ New York Jets",
+          "pick": "New York Jets wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44128-3451400-5411476&type=Single",
+          "commence_time": "2026-12-27T18:00:00Z"
+        },
+        {
+          "matchup": "Tulsa Golden Hurricane @ San Francisco Dons",
+          "pick": "Tulsa Golden Hurricane wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20204424-1588430792-2377342244&type=Single",
+          "commence_time": "2026-12-21T21:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-21T21:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-406AC63A",
+      "title": "UCF Knights wins + Liberty Flames wins",
+      "payout": 2.67,
+      "tier": "green",
+      "quip": "clock in, cash out",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "NCAAF",
+      "matchup": "Minnesota Golden Gophers @ UCF Knights + Liberty Flames @ New Mexico Lobos",
+      "market_type": "2-leg parlay",
+      "american_odds": 167,
+      "implied_probability": 0.374,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Minnesota Golden Gophers @ UCF Knights",
+          "pick": "UCF Knights wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+          "commence_time": "2026-12-27T00:30:00Z"
+        },
+        {
+          "matchup": "Liberty Flames @ New Mexico Lobos",
+          "pick": "Liberty Flames wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52382-4929046-8296718&type=Single",
+          "commence_time": "2026-12-24T02:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-24T02:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-5912BDA9",
+      "title": "UCF Knights wins + Oregon Ducks wins",
+      "payout": 2.67,
+      "tier": "green",
+      "quip": "no surprises here",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "NCAAF",
+      "matchup": "Minnesota Golden Gophers @ UCF Knights + Houston Cougars @ Oregon Ducks",
+      "market_type": "2-leg parlay",
+      "american_odds": 167,
+      "implied_probability": 0.374,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Minnesota Golden Gophers @ UCF Knights",
+          "pick": "UCF Knights wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+          "commence_time": "2026-12-27T00:30:00Z"
+        },
+        {
+          "matchup": "Houston Cougars @ Oregon Ducks",
+          "pick": "Oregon Ducks wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52393-4929060-8296744&type=Single",
+          "commence_time": "2026-12-30T02:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T00:30:00Z"
+    },
+    {
+      "ticker": "PARLAY-284A5A21",
+      "title": "UCF Knights wins + New York Jets wins",
+      "payout": 2.67,
+      "tier": "green",
+      "quip": "steady hands",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Minnesota Golden Gophers @ UCF Knights + New England Patriots @ New York Jets",
+      "market_type": "2-leg parlay",
+      "american_odds": 167,
+      "implied_probability": 0.374,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Minnesota Golden Gophers @ UCF Knights",
+          "pick": "UCF Knights wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+          "commence_time": "2026-12-27T00:30:00Z"
+        },
+        {
+          "matchup": "New England Patriots @ New York Jets",
+          "pick": "New York Jets wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44128-3451400-5411476&type=Single",
+          "commence_time": "2026-12-27T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T00:30:00Z"
+    },
+    {
+      "ticker": "PARLAY-40DF2C2A",
+      "title": "UCF Knights wins + Tulsa Golden Hurricane wins",
+      "payout": 2.67,
+      "tier": "green",
+      "quip": "tuesday energy",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Minnesota Golden Gophers @ UCF Knights + Tulsa Golden Hurricane @ San Francisco Dons",
+      "market_type": "2-leg parlay",
+      "american_odds": 167,
+      "implied_probability": 0.374,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Minnesota Golden Gophers @ UCF Knights",
+          "pick": "UCF Knights wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52391-4929056-8296738&type=Single",
+          "commence_time": "2026-12-27T00:30:00Z"
+        },
+        {
+          "matchup": "Tulsa Golden Hurricane @ San Francisco Dons",
+          "pick": "Tulsa Golden Hurricane wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20204424-1588430792-2377342244&type=Single",
+          "commence_time": "2026-12-21T21:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-21T21:00:00Z"
+    }
+  ]
+}
