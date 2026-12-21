@@ -135,10 +135,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-21T06:01:41.834596+00:00",
+          "tweet_id": "2134892041163403488",
+          "reply_tweet_id": "2134892042438537724"
         },
         "telegram_channel": {
           "posted": false,
@@ -149,6 +149,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "31034508",
+        "page": "https://www.pexels.com/photo/soft-brown-fabric-with-elegant-folds-31034508/",
+        "photographer": "HS Studio By Hussnain",
+        "license": "Pexels License",
+        "phrases": [
+          "empty campaign stage night",
+          "folding chairs gymnasium dusk"
+        ],
+        "tokens": {
+          "input_tokens": 3865,
+          "output_tokens": 34
         }
       }
     }
