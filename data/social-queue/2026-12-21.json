@@ -80,10 +80,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-21T23:44:54.260289+00:00",
+          "tweet_id": "2135159605785182299",
+          "reply_tweet_id": "2135159607395778939"
         },
         "telegram_channel": {
           "posted": false,
@@ -94,6 +94,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "13706564",
+        "page": "https://www.pexels.com/photo/full-moon-in-the-night-sky-13706564/",
+        "photographer": "Tom Fisk",
+        "license": "Pexels License",
+        "phrases": [
+          "state capitol dome dusk",
+          "mountain highway fog night"
+        ],
+        "tokens": {
+          "input_tokens": 3617,
+          "output_tokens": 30
         }
       }
     },
