@@ -80,10 +80,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-22T22:18:04.576725+00:00",
+          "tweet_id": "2135500142690148724",
+          "reply_tweet_id": "2135500144434897004"
         },
         "telegram_channel": {
           "posted": false,
@@ -94,6 +94,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "33372777",
+        "page": "https://www.pexels.com/photo/modern-urban-scene-with-elevated-train-in-black-and-white-33372777/",
+        "photographer": "Haberdoedas Photography",
+        "license": "Pexels License",
+        "phrases": [
+          "empty parking lot night",
+          "charging cables dusk rain"
+        ],
+        "tokens": {
+          "input_tokens": 3859,
+          "output_tokens": 29
         }
       }
     },
