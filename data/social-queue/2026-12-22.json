@@ -25,10 +25,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-22T20:01:16.345642+00:00",
+          "tweet_id": "2135465714744012884",
+          "reply_tweet_id": "2135465716379762828"
         },
         "telegram_channel": {
           "posted": false,
@@ -39,6 +39,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "18665841",
+        "page": "https://www.pexels.com/photo/dark-railway-station-18665841/",
+        "photographer": "Yi\u011fit  KARAAL\u0130O\u011eLU",
+        "license": "Pexels License",
+        "phrases": [
+          "warehouse aisle night",
+          "cardboard boxes doorstep rain"
+        ],
+        "tokens": {
+          "input_tokens": 4103,
+          "output_tokens": 34
         }
       }
     },
