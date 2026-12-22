@@ -1,178 +1,186 @@
 {
- "generated_at": "2026-12-21T01:02:07.397904+00:00",
+ "generated_at": "2026-12-22T03:08:08.810969+00:00",
  "markets": {
-  "pmus-3557540": {
-   "title": "Trump gets impeached before 2028",
+  "pmus-3749469": {
+   "title": "Natural gas goes up in the next 15 minutes",
    "platform": "polymarket_us",
-   "payout": 2.0,
-   "url": "https://polymarket.us/event/congress-trump?marketSlug=pic-congress-trump-2027-12-31",
-   "category": "World",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3557540",
-     "title": "Trump gets impeached before 2028",
-     "url": "https://polymarket.us/event/congress-trump?marketSlug=pic-congress-trump-2027-12-31",
-     "payout": 2.0,
-     "same": true,
-     "sim": 1.0
-    },
-    "polymarket": {
-     "ticker": "0x74883eeea4046456b70d7c7ec3d753c705b8b5b6b9f9888baadd71aca37a439d",
-     "title": "Trump impeached and removed by June 30, 2027?",
-     "url": "https://polymarket.com/event/trump-impeached-and-removed-before-2028",
-     "payout": 8.7,
-     "same": false,
-     "sim": 0.4
-    }
-   }
-  },
-  "pmus-3228132": {
-   "title": "Alphabet guides 2027 capex above $325 billion",
-   "platform": "polymarket_us",
-   "payout": 2.17,
-   "url": "https://polymarket.us/event/googl-fy27capexg-2027-02-04-above?marketSlug=kpic-googl-fy27capexg-2027-02-04-above-325b",
+   "payout": 2.04,
+   "url": "https://polymarket.us/event/natgas-updown-15m-2026-12-22-0300z?marketSlug=cpngf-natgas-updown-15m-2026-12-22-0300z",
    "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3228132",
-     "title": "Alphabet guides 2027 capex above $325 billion",
-     "url": "https://polymarket.us/event/googl-fy27capexg-2027-02-04-above?marketSlug=kpic-googl-fy27capexg-2027-02-04-above-325b",
-     "payout": 2.17,
+     "ticker": "pmus-3749469",
+     "title": "Natural gas goes up in the next 15 minutes",
+     "url": "https://polymarket.us/event/natgas-updown-15m-2026-12-22-0300z?marketSlug=cpngf-natgas-updown-15m-2026-12-22-0300z",
+     "payout": 2.04,
      "same": true,
      "sim": 1.0
+    },
+    "kalshi": {
+     "ticker": "KXNATGAS15M-26DEC212215-15",
+     "title": "Natural Gas Up or Down - 15 minutes",
+     "url": "https://kalshi.com/markets/KXNATGAS15M?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 1.03,
+     "same": false,
+     "sim": 0.44
     }
    }
   },
-  "pmus-1131752": {
-   "title": "Alphabet launches a dollar stablecoin next year",
+  "pmus-1131751": {
+   "title": "Amazon launches its own stablecoin by next year",
    "platform": "polymarket_us",
    "payout": 2.5,
-   "url": "https://polymarket.us/event/mag7-stablecoin-2026-12-31?marketSlug=tklc-mag7-stablecoin-2026-12-31-alphab",
+   "url": "https://polymarket.us/event/mag7-stablecoin-2026-12-31?marketSlug=tklc-mag7-stablecoin-2026-12-31-amazon",
    "category": "Crypto",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1131752",
-     "title": "Alphabet launches a dollar stablecoin next year",
-     "url": "https://polymarket.us/event/mag7-stablecoin-2026-12-31?marketSlug=tklc-mag7-stablecoin-2026-12-31-alphab",
+     "ticker": "pmus-1131751",
+     "title": "Amazon launches its own stablecoin by next year",
+     "url": "https://polymarket.us/event/mag7-stablecoin-2026-12-31?marketSlug=tklc-mag7-stablecoin-2026-12-31-amazon",
      "payout": 2.5,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXEARTHQUAKEJAPAN-30": {
-   "title": "Japan gets an 8.0 earthquake before 2030",
+  "KXSNOWXMASMKE-25DEC26-0": {
+   "title": "Milwaukee gets snow on Christmas",
    "platform": "kalshi",
-   "payout": 3.03,
-   "url": "https://kalshi.com/markets/KXEARTHQUAKEJAPAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "payout": 3.12,
+   "url": "https://kalshi.com/markets/KXSNOWXMASMKE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Climate and Weather",
    "alts": {
     "kalshi": {
-     "ticker": "KXEARTHQUAKEJAPAN-30",
-     "title": "Japan gets an 8.0 earthquake before 2030",
-     "url": "https://kalshi.com/markets/KXEARTHQUAKEJAPAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 3.03,
+     "ticker": "KXSNOWXMASMKE-25DEC26-0",
+     "title": "Milwaukee gets snow on Christmas",
+     "url": "https://kalshi.com/markets/KXSNOWXMASMKE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 3.12,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3370710": {
-   "title": "Tim Burchett takes Blackburn's Senate seat",
+  "pmus-3082680": {
+   "title": "Red Sea ship traffic climbs back above 40 a day",
    "platform": "polymarket_us",
-   "payout": 3.57,
-   "url": "https://polymarket.us/event/blackburnseat-2027-03-31?marketSlug=nphc-blackburnseat-2027-03-31-timbur",
+   "payout": 4.35,
+   "url": "https://polymarket.us/event/bab-el-mandeb-highavg-2027-01-31?marketSlug=stsc-bab-el-mandeb-highavg-2027-01-31-ge40",
    "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3370710",
-     "title": "Tim Burchett takes Blackburn's Senate seat",
-     "url": "https://polymarket.us/event/blackburnseat-2027-03-31?marketSlug=nphc-blackburnseat-2027-03-31-timbur",
-     "payout": 3.57,
+     "ticker": "pmus-3082680",
+     "title": "Red Sea ship traffic climbs back above 40 a day",
+     "url": "https://polymarket.us/event/bab-el-mandeb-highavg-2027-01-31?marketSlug=stsc-bab-el-mandeb-highavg-2027-01-31-ge40",
+     "payout": 4.35,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-1450140": {
-   "title": "32B lands a Best Live Action Short nomination",
+  "pmus-2709038": {
+   "title": "Bruno Mars is the #2 artist in the world in 2027",
    "platform": "polymarket_us",
-   "payout": 6.67,
-   "url": "https://polymarket.us/event/oscars-nom-bstlashort-2027-01-21?marketSlug=tac-oscars-nom-bstlashort-2027-01-21-32b",
+   "payout": 4.35,
+   "url": "https://polymarket.us/event/sptfy-2-artst-glbl-yr-2027?marketSlug=ccrc-sptfy-2-artst-glbl-yr-2027-brumar",
    "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1450140",
-     "title": "32B lands a Best Live Action Short nomination",
-     "url": "https://polymarket.us/event/oscars-nom-bstlashort-2027-01-21?marketSlug=tac-oscars-nom-bstlashort-2027-01-21-32b",
-     "payout": 6.67,
+     "ticker": "pmus-2709038",
+     "title": "Bruno Mars is the #2 artist in the world in 2027",
+     "url": "https://polymarket.us/event/sptfy-2-artst-glbl-yr-2027?marketSlug=ccrc-sptfy-2-artst-glbl-yr-2027-brumar",
+     "payout": 4.35,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXSNOWNYE-31DEC26-TTN": {
-   "title": "It snows in Trenton on New Year's Eve",
-   "platform": "kalshi",
-   "payout": 10.0,
-   "url": "https://kalshi.com/markets/KXSNOWNYE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Climate and Weather",
+  "pmus-3656567": {
+   "title": "Bitcoin dips to $40K by Christmas",
+   "platform": "polymarket_us",
+   "payout": 7.14,
+   "url": "https://polymarket.us/event/btc-hit-l-w-2026-12-25?marketSlug=cpc-btc-hit-l-w-2026-12-25-40000",
+   "category": "Crypto",
    "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-3656567",
+     "title": "Bitcoin dips to $40K by Christmas",
+     "url": "https://polymarket.us/event/btc-hit-l-w-2026-12-25?marketSlug=cpc-btc-hit-l-w-2026-12-25-40000",
+     "payout": 7.14,
+     "same": true,
+     "sim": 1.0
+    },
     "kalshi": {
-     "ticker": "KXSNOWNYE-31DEC26-TTN",
-     "title": "It snows in Trenton on New Year's Eve",
-     "url": "https://kalshi.com/markets/KXSNOWNYE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 10.0,
+     "ticker": "KXBTCHITBY-25DEC260000-7500000-YES",
+     "title": "Will Bitcoin exceed $75,000 before Christmas?",
+     "url": "https://kalshi.com/markets/KXBTCHITBY?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 100.0,
+     "same": false,
+     "sim": 0.4
+    }
+   }
+  },
+  "pmus-3404607": {
+   "title": "Tesla delivers 450k to 475k cars next Q4",
+   "platform": "polymarket_us",
+   "payout": 9.09,
+   "url": "https://polymarket.us/event/tsla-q4deliv-2027-01-02?marketSlug=kpic-tsla-q4deliv-2027-01-02-450k-475k",
+   "category": "Other",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-3404607",
+     "title": "Tesla delivers 450k to 475k cars next Q4",
+     "url": "https://polymarket.us/event/tsla-q4deliv-2027-01-02?marketSlug=kpic-tsla-q4deliv-2027-01-02-450k-475k",
+     "payout": 9.09,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXMODELHIGH-27-1550-CLAU": {
-   "title": "Claude hits 1550 on Text Arena first",
+  "KXMODELHIGH-27-1550-GEMI": {
+   "title": "Gemini hits 1550 on Text Arena first",
    "platform": "kalshi",
-   "payout": 14.29,
+   "payout": 16.67,
    "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Science and Technology",
    "alts": {
     "kalshi": {
-     "ticker": "KXMODELHIGH-27-1550-CLAU",
-     "title": "Claude hits 1550 on Text Arena first",
+     "ticker": "KXMODELHIGH-27-1550-GEMI",
+     "title": "Gemini hits 1550 on Text Arena first",
      "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 14.29,
+     "payout": 16.67,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXTRUMPPARDON-27JAN01-BHWA": {
-   "title": "Bill Hwang gets a presidential pardon",
+  "MOON-27DEC31": {
+   "title": "NASA puts a person on the Moon before 2028",
    "platform": "kalshi",
-   "payout": 31.25,
-   "url": "https://kalshi.com/markets/KXTRUMPPARDON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Politics",
+   "payout": 37.04,
+   "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Science and Technology",
    "alts": {
     "kalshi": {
-     "ticker": "KXTRUMPPARDON-27JAN01-BHWA",
-     "title": "Bill Hwang gets a presidential pardon",
-     "url": "https://kalshi.com/markets/KXTRUMPPARDON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 31.25,
+     "ticker": "MOON-27DEC31",
+     "title": "NASA puts a person on the Moon before 2028",
+     "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 37.04,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-2709002": {
-   "title": "Bruno Mars is America's #2 artist next year",
+  "pmus-287316": {
+   "title": "Cry to Heaven lands a Best Picture nomination",
    "platform": "polymarket_us",
    "payout": 100.0,
-   "url": "https://polymarket.us/event/sptfy-2-artst-us-yr-2027?marketSlug=ccrc-sptfy-2-artst-us-yr-2027-brumar",
+   "url": "https://polymarket.us/event/oscars-nom-2027-01-31-bestpic?marketSlug=tac-oscars-nom-2027-01-31-bestpic-cryhea",
    "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-2709002",
-     "title": "Bruno Mars is America's #2 artist next year",
-     "url": "https://polymarket.us/event/sptfy-2-artst-us-yr-2027?marketSlug=ccrc-sptfy-2-artst-us-yr-2027-brumar",
+     "ticker": "pmus-287316",
+     "title": "Cry to Heaven lands a Best Picture nomination",
+     "url": "https://polymarket.us/event/oscars-nom-2027-01-31-bestpic?marketSlug=tac-oscars-nom-2027-01-31-bestpic-cryhea",
      "payout": 100.0,
      "same": true,
      "sim": 1.0

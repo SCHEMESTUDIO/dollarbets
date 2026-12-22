@@ -1,0 +1,596 @@
+{
+  "generated_at": "2026-12-22T03:08:08.811428+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 3,
+    "polymarket_us": 7,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "pmus-3749469",
+      "title": "Natural gas goes up in the next 15 minutes",
+      "subtitle": "",
+      "payout": 2.04,
+      "tier": "green",
+      "quip": "$2.04 for fifteen minutes works out to $8.16 an hour",
+      "yes_price": "0.4900",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2026-12-22T03:45:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/natgas-updown-15m-2026-12-22-0300z?marketSlug=cpngf-natgas-updown-15m-2026-12-22-0300z",
+      "platform": "polymarket_us",
+      "score": 50.0,
+      "quip_alts": [
+        {
+          "quip": "i have never thought about natural gas for fifteen straight minutes in my life",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "somewhere a guy in Tulsa is watching a pipe and sweating",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "this is just weather",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "$2.04 for fifteen minutes works out to $8.16 an hour",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "boiler room energy except the ticker is a thermostat",
+          "mode": 8,
+          "score": 4
+        },
+        {
+          "quip": "\"heat the home. heat the HOME\"",
+          "mode": 4,
+          "score": 5
+        },
+        {
+          "quip": "like a coin flip where the coin is on fire",
+          "mode": 6,
+          "score": 6.5
+        },
+        {
+          "quip": "i set a timer and became a commodities guy",
+          "mode": 2,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1131751",
+      "title": "Amazon launches its own stablecoin by next year",
+      "subtitle": "",
+      "payout": 2.5,
+      "tier": "green",
+      "quip": "\"alexa, what's my seed phrase\" \"i have added seeds to your cart\"",
+      "yes_price": "0.4000",
+      "volume": 0,
+      "category": "Crypto",
+      "close_time": "2027-01-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/mag7-stablecoin-2026-12-31?marketSlug=tklc-mag7-stablecoin-2026-12-31-amazon",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "Prime members get 2% back in AmazonCoin, spendable at Whole Foods only",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "i will hold my entire net worth in whatever that man prints",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "company scrip is back",
+          "mode": 9,
+          "score": 4.5
+        },
+        {
+          "quip": "\"alexa, what's my seed phrase\" \"i have added seeds to your cart\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "forty cents buys you a future where your paycheck is a coupon",
+          "mode": 5,
+          "score": 6.5
+        },
+        {
+          "quip": "somewhere a Walmart executive is screaming into a blue vest",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "the company town, except the company also owns your doorbell",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "genuinely cannot wait to buy toilet paper with a coin named after a river",
+          "mode": 3,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXSNOWXMASMKE-25DEC26-0",
+      "title": "Milwaukee gets snow on Christmas",
+      "subtitle": "On Dec 25, 2026",
+      "yes_sub_title": "Above 0 inches",
+      "no_sub_title": "Above 0 inches",
+      "payout": 3.12,
+      "tier": "yellow",
+      "quip": "give me 3.12 inches and i'll call the whole year a success",
+      "yes_price": "0.3200",
+      "volume": 729.46,
+      "category": "Climate and Weather",
+      "close_time": "2026-12-26T05:59:00Z",
+      "url": "https://kalshi.com/markets/KXSNOWXMASMKE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 99.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "i'll take any excuse to skip the drive to my aunt's",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "it's Milwaukee in December and this is somehow still in question",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "full Hallmark conditions, minus the guy who inherited a tree farm",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "Wisconsin doing Wisconsin things",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "a white Christmas in the Midwest gets me every single time, every year",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "Packers fans shoveling the driveway in shorts, as nature intended",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "give me 3.12 inches and i'll call the whole year a success",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "like a Waffle House staying open. it's supposed to happen",
+          "mode": 6,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3082680",
+      "title": "Red Sea ship traffic climbs back above 40 a day",
+      "subtitle": "",
+      "payout": 4.35,
+      "tier": "yellow",
+      "quip": "the Ever Given would like everyone to know it has moved on",
+      "yes_price": "0.2300",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-02-16T14:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/bab-el-mandeb-highavg-2027-01-31?marketSlug=stsc-bab-el-mandeb-highavg-2027-01-31-ge40",
+      "platform": "polymarket_us",
+      "score": 40.0,
+      "quip_alts": [
+        {
+          "quip": "i now check strait traffic like a box score and i hate that",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "the Maersk guys cracking tallboys at nine in the morning",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "boats are back",
+          "mode": 9,
+          "score": 3.5
+        },
+        {
+          "quip": "the Ever Given would like everyone to know it has moved on",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "tell the Houthis the weather is beautiful and the fishing is great",
+          "mode": 7,
+          "score": 6.5
+        },
+        {
+          "quip": "forty ships a day is the most beautiful number in all of logistics",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "40 ships, $4.35, and your PlayStation shows up eleven days early",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "like the second drive-thru lane opening at lunch rush",
+          "mode": 6,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2709038",
+      "title": "Bruno Mars is the #2 artist in the world in 2027",
+      "subtitle": "",
+      "payout": 4.35,
+      "tier": "yellow",
+      "quip": "a career .310 hitter nobody has ever argued about",
+      "yes_price": "0.2300",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-12-16T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/sptfy-2-artst-glbl-yr-2027?marketSlug=ccrc-sptfy-2-artst-glbl-yr-2027-brumar",
+      "platform": "polymarket_us",
+      "score": 52.0,
+      "quip_alts": [
+        {
+          "quip": "i have never once skipped this man in a car, not a single time",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "somebody has to stop number one and it's a 5'4\" man in a bowling shirt",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "silver medal, gold voice",
+          "mode": 9,
+          "score": 4.5
+        },
+        {
+          "quip": "2027, he features with some guy nobody knows, we all fold immediately",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "a career .310 hitter nobody has ever argued about",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "the man has not made a bad song and i consider that legally established",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "number two on earth and still not allowed to host anything",
+          "mode": 5,
+          "score": 6.5
+        },
+        {
+          "quip": "Elvis, if Elvis had cleared the samples first",
+          "mode": 8,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3656567",
+      "title": "Bitcoin dips to $40K by Christmas",
+      "subtitle": "",
+      "payout": 7.14,
+      "tier": "orange",
+      "quip": "half of Austin goes back to having an actual job",
+      "yes_price": "0.1400",
+      "volume": 0,
+      "category": "Crypto",
+      "close_time": "2026-12-25T22:30:00Z",
+      "_specificity": 10,
+      "url": "https://polymarket.us/event/btc-hit-l-w-2026-12-25?marketSlug=cpc-btc-hit-l-w-2026-12-25-40000",
+      "platform": "polymarket_us",
+      "score": 55.0,
+      "quip_alts": [
+        {
+          "quip": "i would be devastated and also sleep better than i have in years",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "Miami condo listings quietly going up on December 26",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "the laser eyes dim",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "Red Wedding, but everyone bleeding out owns a podcast mic",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "$40,000 on Christmas morning is the worst thing ever left in a stocking",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "half of Austin goes back to having an actual job",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "\"we are still so early,\" he says, eating cereal for dinner",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "like your team firing the coach on Christmas Eve",
+          "mode": 6,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3404607",
+      "title": "Tesla delivers 450k to 475k cars next Q4",
+      "subtitle": "",
+      "payout": 9.09,
+      "tier": "orange",
+      "quip": "every one handed to a man who will mention it unprompted",
+      "yes_price": "0.1100",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-17T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/tsla-q4deliv-2027-01-02?marketSlug=kpic-tsla-q4deliv-2027-01-02-450k-475k",
+      "platform": "polymarket_us",
+      "score": 58.0,
+      "quip_alts": [
+        {
+          "quip": "i have never cared about a 25,000 car window and yet here i am",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "narrow band, wide panic",
+          "mode": 9,
+          "score": 4.5
+        },
+        {
+          "quip": "Elon posts the number at 3am and two analysts change careers",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "\"deliveries were, i would say, incredible. maybe the greatest deliveries ever\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "25,000 cars of wiggle room, which is roughly all of Delaware",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "every one handed to a man who will mention it unprompted",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "like calling a field goal to the exact yard",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "half a million cars in three months is genuinely insane, i'm sorry",
+          "mode": 3,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXMODELHIGH-27-1550-GEMI",
+      "title": "Gemini hits 1550 on Text Arena first",
+      "subtitle": "Before 2027",
+      "yes_sub_title": "Gemini",
+      "no_sub_title": "Gemini",
+      "payout": 16.67,
+      "tier": "red",
+      "quip": "1550 was also my SAT and nobody threw me a parade",
+      "yes_price": "0.0600",
+      "volume": 121973.92,
+      "category": "Science and Technology",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 126.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "Sundar does a small restrained dance in a quarter zip",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "i asked it for a wedding toast and it cooked, so honestly, yeah",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "Google remembered it's Google",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "the Empire Strikes Back arc, but for a search box",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "1550 was also my SAT and nobody threw me a parade",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "a lot of people in San Francisco not sleeping tonight",
+          "mode": 7,
+          "score": 7.5
+        },
+        {
+          "quip": "like Gonzaga finally cutting down the nets while Duke watches",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "a robot named after a star sign out-arguing everyone, i love it here",
+          "mode": 3,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "MOON-27DEC31",
+      "title": "NASA puts a person on the Moon before 2028",
+      "subtitle": "Moon landing",
+      "yes_sub_title": "Before 2028",
+      "no_sub_title": "Before 2028",
+      "payout": 37.04,
+      "tier": "red",
+      "quip": "first words on the surface are a read for a mattress company",
+      "yes_price": "0.0270",
+      "volume": 243599.56,
+      "category": "Science and Technology",
+      "close_time": "2027-12-31T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 134.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "first words on the surface are a read for a mattress company",
+          "mode": 1,
+          "score": 9
+        },
+        {
+          "quip": "i will take a personal day and i will absolutely cry",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "one small step, eventually",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "the lander has 11 subcontractors and 4 of them are a guy named Dale",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "Kubrick's estate quietly putting the soundstage back on the market",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "flag goes up and three guys immediately file mineral claims",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "\"we are going back. the moon has been very unfair to us, frankly\"",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "like a franchise going 55 years between playoff trips and winning it all",
+          "mode": 6,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-287316",
+      "title": "Cry to Heaven lands a Best Picture nomination",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "an Anne Rice castrato novel, in theaters, in this economy",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/oscars-nom-2027-01-31-bestpic?marketSlug=tac-oscars-nom-2027-01-31-bestpic-cryhea",
+      "platform": "polymarket_us",
+      "score": 48.0,
+      "quip_alts": [
+        {
+          "quip": "i have not seen it and i will lie about having seen it",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "everyone on film twitter suddenly caught it at Telluride, sure they did",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "a title and a vibe",
+          "mode": 9,
+          "score": 3.5
+        },
+        {
+          "quip": "an Anne Rice castrato novel, in theaters, in this economy",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "my mom will call it \"the opera one\" until the day she dies",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "Academy voters nominating the one they slept through at the screening",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "sincerely rooting for the weird long one with subtitles and screaming",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "like a 14 seed crashing a bracket everybody already printed",
+          "mode": 6,
+          "score": 8.5
+        }
+      ]
+    }
+  ]
+}
