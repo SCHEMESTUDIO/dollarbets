@@ -1,0 +1,597 @@
+{
+  "generated_at": "2026-12-23T02:04:35.096771+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 4,
+    "polymarket_us": 6,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "KXMETEOR-30",
+      "title": "A major meteor hits Earth before 2030",
+      "subtitle": "Large meteor strike",
+      "yes_sub_title": "Before 2030",
+      "no_sub_title": "Before 2030",
+      "payout": 1.96,
+      "tier": "green",
+      "quip": "Orlando's turn in the barrel",
+      "yes_price": "0.5100",
+      "volume": 164230.36,
+      "category": "Science and Technology",
+      "close_time": "2030-02-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMETEOR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 89.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "Bruce Willis retired and this is immediately what happens",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "i'm requesting it target my gym parking lot, specifically the Tesla",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "Discovery Channel already has the countdown special edited and sitting in a drawer",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "the dinosaurs get company",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "Orlando's turn in the barrel",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "a dollar ninety six for the sky opening, cheaper than my parking garage",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "\"it's a big beautiful rock. the biggest. people are telling me this\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "honestly i want to see it, just a little, from far away",
+          "mode": 3,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3326520",
+      "title": "Anthropic clears 18,950 six-figure customers next year",
+      "subtitle": "",
+      "payout": 2.86,
+      "tier": "green",
+      "quip": "customer 18,951 is a dental office automating its birthday texts",
+      "yes_price": "0.3500",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-04-15T03:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/ant-q4cust100k-2027-03-31-above?marketSlug=kpic-ant-q4cust100k-2027-03-31-above-18950",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "customer 18,951 is a dental office automating its birthday texts",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "my company bought seats and i use it to argue with my landlord",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "18,950 enterprises, 18,949 of them shipped the exact same chatbot",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "Claude has a quota now",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "Dunder Mifflin signed an enterprise agreement, Michael is thrilled",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "i love that the robot has a sales guy taking it golfing",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "somewhere a consulting firm just billed for this sentence",
+          "mode": 7,
+          "score": 6.5
+        },
+        {
+          "quip": "enterprise software is the offensive line of tech, nobody claps until it fails",
+          "mode": 6,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2750061",
+      "title": "Werwulf wins Best Costume Design at Critics Choice",
+      "subtitle": "",
+      "payout": 4.0,
+      "tier": "yellow",
+      "quip": "costume design is the long snapper of awards season",
+      "yes_price": "0.2500",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-01-18T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/cca-01-03-2027-bestcostume?marketSlug=tac-cca-01-03-2027-bestcostume-werwul",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "Eggers wrapped everyone in wet burlap and it absolutely RULES",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "mud-stained hoods hit Urban Outfitters by March, you watch",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i will be dressing like a 13th century peasant this fall, respectfully",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "big night for pelts",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "the Nosferatu tailor got promoted and went feral",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "\"more fur,\" said the man who had already used every animal in Europe",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "costume design is the long snapper of awards season",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "$4 payout, roughly what i'd pay for one sleeve of that hood",
+          "mode": 5,
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3321617",
+      "title": "Maria Pappas makes the Chicago mayoral runoff",
+      "subtitle": "",
+      "payout": 6.25,
+      "tier": "yellow",
+      "quip": "$6.25 is also what Chicago charges you to pay a parking ticket online",
+      "yes_price": "0.1600",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-03-10T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/usmayor-chicag-adv-2027-02-23?marketSlug=erac-usmayor-chicag-adv-2027-02-23-marpap",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "i cannot name a single Chicago alderman and i'm doing fine",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "property tax bill arrives with a campaign selfie stapled to the front",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "Chicago asking the treasurer to fix Chicago, bleak and perfect",
+          "mode": 7,
+          "score": 6.5
+        },
+        {
+          "quip": "Cook County forever",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "she has been treasurer since 1998 and she is still FIRED UP",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "my cousin in Logan Square has already blocked me over this",
+          "mode": 2,
+          "score": 5.5
+        },
+        {
+          "quip": "this is a career backup getting the start in Week 17",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "$6.25 is also what Chicago charges you to pay a parking ticket online",
+          "mode": 5,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXVETOCOUNT-28JAN-30",
+      "title": "Trump vetoes at least 30 bills before 2028",
+      "subtitle": "Before 2028",
+      "yes_sub_title": "At least 30",
+      "no_sub_title": "At least 30",
+      "payout": 6.67,
+      "tier": "yellow",
+      "quip": "the Sharpie gets its own Secret Service detail by veto twelve",
+      "yes_price": "0.1500",
+      "volume": 1389.65,
+      "category": "Politics",
+      "close_time": "2028-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXVETOCOUNT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 61.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "\"veto. veto. you in the back, with the hat. veto\"",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "the Sharpie gets its own Secret Service detail by veto twelve",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i genuinely did not know Congress was still passing things",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "thirty sharpies, one desk",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "30 vetoes, 28 of them announced at 6pm on a Friday",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "the legislative version of spiking the ball on first down",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "nothing gets me going like a veto message read on live television",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "Schoolhouse Rock but the bill never makes it up the stairs",
+          "mode": 8,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3404611",
+      "title": "Tesla delivers 500k to 525k cars next Q4",
+      "subtitle": "",
+      "payout": 7.14,
+      "tier": "orange",
+      "quip": "threading that window is a 48 yarder in Buffalo wind",
+      "yes_price": "0.1400",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-17T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/tsla-q4deliv-2027-01-02?marketSlug=kpic-tsla-q4deliv-2027-01-02-500k-525k",
+      "platform": "polymarket_us",
+      "score": 58.0,
+      "quip_alts": [
+        {
+          "quip": "525,000 cars and 524,000 of them are white",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "my neighbor owns three of them and still cannot park",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "Elon posts the number before anyone in accounting finishes counting",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "a very specific amount of cars",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "threading that window is a 48 yarder in Buffalo wind",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "i am now emotionally invested in a 25,000 car range, send help",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "Office Space energy, except the rounding error is a quarter million cars",
+          "mode": 8,
+          "score": 6.5
+        },
+        {
+          "quip": "\"deliveries were approximately a lot,\" says man currently filming on Mars",
+          "mode": 4,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2362106",
+      "title": "Ray Gunn wins Best Animated Film at the Globes",
+      "subtitle": "",
+      "payout": 11.11,
+      "tier": "orange",
+      "quip": "Illumination can go eat gravel in the parking lot",
+      "yes_price": "0.0900",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-01-25T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/globes-ani-2027-01-10?marketSlug=tac-globes-ani-2027-01-10-raygun",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "Brad Bird finally made the noir cartoon and i'm a little emotional",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "Pixar executives quietly leaving the ballroom to make phone calls",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "i will watch any cartoon that has a private detective in it. any",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "take that, talking animals",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "the Incredibles guy walks in and starts flipping tables",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "$11.11 and a loss for four separate movies about singing",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "a 14 seed walking into Lawrence and leaving with the net",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "Illumination can go eat gravel in the parking lot",
+          "mode": 7,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXSATOSHIBTCYEAR-27",
+      "title": "Satoshi moves Bitcoin before 2027",
+      "subtitle": "Before 2027",
+      "yes_sub_title": "Before 2027",
+      "no_sub_title": "Before 2027",
+      "payout": 33.33,
+      "tier": "red",
+      "quip": "\"hey guys. long time. quick question about taxes\"",
+      "yes_price": "0.0300",
+      "volume": 4542901.94,
+      "category": "Crypto",
+      "close_time": "2027-01-01T05:00:00Z",
+      "url": "https://kalshi.com/markets/KXSATOSHIBTCYEAR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 136.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "one wallet twitch and every Discord on earth becomes a crime scene",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "my portfolio does not survive that man waking up and stretching",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "\"hey guys. long time. quick question about taxes\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "the ghost logs on",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "like Andy Dufresne's poster coming off the wall, except everyone's broke",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "33 bucks and i get to watch a million coins blink awake",
+          "mode": 5,
+          "score": 6.5
+        },
+        {
+          "quip": "Craig Wright furiously updating a resume nobody requested",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "a wallet untouched since 2010 moving an inch would be the whole sport",
+          "mode": 3,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXBTCMINY-27JAN01-20000.00",
+      "title": "Bitcoin falls under $20K by next New Year",
+      "subtitle": "In 2026",
+      "yes_sub_title": "Below $20,000",
+      "no_sub_title": "Below $20,000",
+      "payout": 50.0,
+      "tier": "red",
+      "quip": "the Lambo dealership becomes a Dave and Buster's by February",
+      "yes_price": "0.0200",
+      "volume": 139080.98,
+      "category": "Crypto",
+      "close_time": "2027-01-01T05:00:00Z",
+      "url": "https://kalshi.com/markets/KXBTCMINY?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 131.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "i'd finally delete the app i check at red lights",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "the Lambo dealership becomes a Dave and Buster's by February",
+          "mode": 1,
+          "score": 9
+        },
+        {
+          "quip": "50 dollars if the number does something it hasn't done since 2020",
+          "mode": 5,
+          "score": 6.5
+        },
+        {
+          "quip": "laser eyes get LASIK",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "Miami quietly rebrands as a normal city with humidity problems",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "\"we're still early,\" says guy eating a gas station hot dog in the rain",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "honestly i would respect a fall that clean, it's almost choreography",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "the Titanic violinists but every one of them has a podcast",
+          "mode": 8,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-276881",
+      "title": "Crypto market structure bill becomes law",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "Schoolhouse Rock, except the bill on the steps is wearing a Rolex",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-01-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/cryptoleg?marketSlug=lawec-cryptoleg-2026-12-31",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "the Senate floor suddenly smells like a Miami pool party",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "i read the bill. that's a lie, nobody read the bill",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "regulatory clarity, allegedly",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "100 dollars for a bill that's been arriving next quarter since 2022",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "\"we have crafted a framework,\" says man who thinks a wallet is leather",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "Schoolhouse Rock, except the bill on the steps is wearing a Rolex",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "lobbyists in Patagonia vests storming the Capitol Hill steakhouse",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "stablecoin legislative text is doing numbers on me and i'm not proud",
+          "mode": 3,
+          "score": 6.5
+        }
+      ]
+    }
+  ]
+}
