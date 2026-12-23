@@ -135,10 +135,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-23T06:23:48.666221+00:00",
+          "tweet_id": "2135622381745906110",
+          "reply_tweet_id": "2135622383373336901"
         },
         "telegram_channel": {
           "posted": false,
@@ -149,6 +149,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "5982829",
+        "page": "https://www.pexels.com/photo/dark-forest-in-cloudy-day-5982829/",
+        "photographer": "Jamie Saw",
+        "license": "Pexels License",
+        "phrases": [
+          "empty opera house balcony night",
+          "venice canal fog dusk"
+        ],
+        "tokens": {
+          "input_tokens": 3863,
+          "output_tokens": 31
         }
       }
     }
