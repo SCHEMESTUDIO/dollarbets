@@ -25,10 +25,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-24T19:40:08.293069+00:00",
+          "tweet_id": "2136185172030636269",
+          "reply_tweet_id": "2136185173561471466"
         },
         "telegram_channel": {
           "posted": false,
@@ -39,6 +39,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "28962928",
+        "page": "https://www.pexels.com/photo/cozy-office-with-warm-sunset-lighting-28962928/",
+        "photographer": "Leandro Queiroz",
+        "license": "Pexels License",
+        "phrases": [
+          "empty office desk night",
+          "server room corridor dusk"
+        ],
+        "tokens": {
+          "input_tokens": 3390,
+          "output_tokens": 27
         }
       }
     },
