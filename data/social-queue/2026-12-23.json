@@ -135,10 +135,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-24T06:32:56.070439+00:00",
+          "tweet_id": "2135987065682534454",
+          "reply_tweet_id": "2135987067360329800"
         },
         "telegram_channel": {
           "posted": false,
@@ -149,6 +149,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "17317671",
+        "page": "https://www.pexels.com/photo/vault-of-pantheon-in-rome-17317671/",
+        "photographer": "Soner Arkan",
+        "license": "Pexels License",
+        "phrases": [
+          "capitol steps dusk",
+          "empty marble corridor night"
+        ],
+        "tokens": {
+          "input_tokens": 3628,
+          "output_tokens": 29
         }
       }
     }
