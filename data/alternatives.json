@@ -1,197 +1,181 @@
 {
- "generated_at": "2026-12-23T02:04:35.095987+00:00",
+ "generated_at": "2026-12-24T02:21:15.862531+00:00",
  "markets": {
-  "KXMETEOR-30": {
-   "title": "A major meteor hits Earth before 2030",
+  "KXSNOWXMASDET-25DEC26-0": {
+   "title": "Detroit gets snow on Christmas",
    "platform": "kalshi",
-   "payout": 1.96,
-   "url": "https://kalshi.com/markets/KXMETEOR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Science and Technology",
+   "payout": 1.72,
+   "url": "https://kalshi.com/markets/KXSNOWXMASDET?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Climate and Weather",
    "alts": {
     "kalshi": {
-     "ticker": "KXMETEOR-30",
-     "title": "A major meteor hits Earth before 2030",
-     "url": "https://kalshi.com/markets/KXMETEOR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 1.96,
+     "ticker": "KXSNOWXMASDET-25DEC26-0",
+     "title": "Detroit gets snow on Christmas",
+     "url": "https://kalshi.com/markets/KXSNOWXMASDET?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 1.72,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3326520": {
-   "title": "Anthropic clears 18,950 six-figure customers next year",
+  "pmus-3089945": {
+   "title": "Ship traffic through Bab el-Mandeb climbs back to 28",
    "platform": "polymarket_us",
-   "payout": 2.86,
-   "url": "https://polymarket.us/event/ant-q4cust100k-2027-03-31-above?marketSlug=kpic-ant-q4cust100k-2027-03-31-above-18950",
-   "category": "Other",
+   "payout": 2.38,
+   "url": "https://polymarket.us/event/bab-el-mandeb-avgm-2027-01-31?marketSlug=stsc-bab-el-mandeb-avgm-2027-01-31-ge28",
+   "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3326520",
-     "title": "Anthropic clears 18,950 six-figure customers next year",
-     "url": "https://polymarket.us/event/ant-q4cust100k-2027-03-31-above?marketSlug=kpic-ant-q4cust100k-2027-03-31-above-18950",
+     "ticker": "pmus-3089945",
+     "title": "Ship traffic through Bab el-Mandeb climbs back to 28",
+     "url": "https://polymarket.us/event/bab-el-mandeb-avgm-2027-01-31?marketSlug=stsc-bab-el-mandeb-avgm-2027-01-31-ge28",
+     "payout": 2.38,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-2709037": {
+   "title": "Bad Bunny finishes 2027 as the #2 global artist",
+   "platform": "polymarket_us",
+   "payout": 2.86,
+   "url": "https://polymarket.us/event/sptfy-2-artst-glbl-yr-2027?marketSlug=ccrc-sptfy-2-artst-glbl-yr-2027-badbun",
+   "category": "Entertainment",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-2709037",
+     "title": "Bad Bunny finishes 2027 as the #2 global artist",
+     "url": "https://polymarket.us/event/sptfy-2-artst-glbl-yr-2027?marketSlug=ccrc-sptfy-2-artst-glbl-yr-2027-badbun",
      "payout": 2.86,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-2750061": {
-   "title": "Werwulf wins Best Costume Design at Critics Choice",
+  "pmus-1464631": {
+   "title": "Tems wins Best R&B Solo Performance",
    "platform": "polymarket_us",
-   "payout": 4.0,
-   "url": "https://polymarket.us/event/cca-01-03-2027-bestcostume?marketSlug=tac-cca-01-03-2027-bestcostume-werwul",
+   "payout": 3.45,
+   "url": "https://polymarket.us/event/grammys-brbsp-2027-02-07?marketSlug=tac-grammys-brbsp-2027-02-07-whayou",
    "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-2750061",
-     "title": "Werwulf wins Best Costume Design at Critics Choice",
-     "url": "https://polymarket.us/event/cca-01-03-2027-bestcostume?marketSlug=tac-cca-01-03-2027-bestcostume-werwul",
-     "payout": 4.0,
+     "ticker": "pmus-1464631",
+     "title": "Tems wins Best R&B Solo Performance",
+     "url": "https://polymarket.us/event/grammys-brbsp-2027-02-07?marketSlug=tac-grammys-brbsp-2027-02-07-whayou",
+     "payout": 3.45,
      "same": true,
      "sim": 1.0
     },
     "kalshi": {
-     "ticker": "KXCRITICSCOST-27-TIE",
-     "title": "Critics Choice Awards: Best Costume Design",
-     "url": "https://kalshi.com/markets/KXCRITICSCOST?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "ticker": "KXGRAMMY-BRBSP69-TIE",
+     "title": "Grammy Winner: Best R&B Solo Performance",
+     "url": "https://kalshi.com/markets/KXGRAMMY?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
      "payout": 50.0,
      "same": false,
-     "sim": 0.62
+     "sim": 0.5
     }
    }
   },
-  "pmus-3321617": {
-   "title": "Maria Pappas makes the Chicago mayoral runoff",
+  "pmus-3619748": {
+   "title": "Sangam Chettinad cracks Austin's top 10 restaurants",
    "platform": "polymarket_us",
-   "payout": 6.25,
-   "url": "https://polymarket.us/event/usmayor-chicag-adv-2027-02-23?marketSlug=erac-usmayor-chicag-adv-2027-02-23-marpap",
-   "category": "World",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3321617",
-     "title": "Maria Pappas makes the Chicago mayoral runoff",
-     "url": "https://polymarket.us/event/usmayor-chicag-adv-2027-02-23?marketSlug=erac-usmayor-chicag-adv-2027-02-23-marpap",
-     "payout": 6.25,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXVETOCOUNT-28JAN-30": {
-   "title": "Trump vetoes at least 30 bills before 2028",
-   "platform": "kalshi",
-   "payout": 6.67,
-   "url": "https://kalshi.com/markets/KXVETOCOUNT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Politics",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXVETOCOUNT-28JAN-30",
-     "title": "Trump vetoes at least 30 bills before 2028",
-     "url": "https://kalshi.com/markets/KXVETOCOUNT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 6.67,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3404611": {
-   "title": "Tesla delivers 500k to 525k cars next Q4",
-   "platform": "polymarket_us",
-   "payout": 7.14,
-   "url": "https://polymarket.us/event/tsla-q4deliv-2027-01-02?marketSlug=kpic-tsla-q4deliv-2027-01-02-500k-525k",
+   "payout": 3.57,
+   "url": "https://polymarket.us/event/aas-top10-2027-11-30?marketSlug=ccrc-aas-top10-2027-11-30-sangam",
    "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3404611",
-     "title": "Tesla delivers 500k to 525k cars next Q4",
-     "url": "https://polymarket.us/event/tsla-q4deliv-2027-01-02?marketSlug=kpic-tsla-q4deliv-2027-01-02-500k-525k",
-     "payout": 7.14,
+     "ticker": "pmus-3619748",
+     "title": "Sangam Chettinad cracks Austin's top 10 restaurants",
+     "url": "https://polymarket.us/event/aas-top10-2027-11-30?marketSlug=ccrc-aas-top10-2027-11-30-sangam",
+     "payout": 3.57,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-2362106": {
-   "title": "Ray Gunn wins Best Animated Film at the Globes",
+  "pmus-3541529": {
+   "title": "24 ships push through the Strait of Hormuz this week",
    "platform": "polymarket_us",
-   "payout": 11.11,
-   "url": "https://polymarket.us/event/globes-ani-2027-01-10?marketSlug=tac-globes-ani-2027-01-10-raygun",
-   "category": "Entertainment",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2362106",
-     "title": "Ray Gunn wins Best Animated Film at the Globes",
-     "url": "https://polymarket.us/event/globes-ani-2027-01-10?marketSlug=tac-globes-ani-2027-01-10-raygun",
-     "payout": 11.11,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXSATOSHIBTCYEAR-27": {
-   "title": "Satoshi moves Bitcoin before 2027",
-   "platform": "kalshi",
-   "payout": 33.33,
-   "url": "https://kalshi.com/markets/KXSATOSHIBTCYEAR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Crypto",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXSATOSHIBTCYEAR-27",
-     "title": "Satoshi moves Bitcoin before 2027",
-     "url": "https://kalshi.com/markets/KXSATOSHIBTCYEAR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 33.33,
-     "same": true,
-     "sim": 1.0
-    },
-    "polymarket": {
-     "ticker": "0xf36edb44b661bacc57be95ed6a7062809e91a0aec6802f16aac62398dbbce69e",
-     "title": "Will Satoshi move any Bitcoin by June 30, 2027?",
-     "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
-     "payout": 5.41,
-     "same": false,
-     "sim": 0.4
-    }
-   }
-  },
-  "KXBTCMINY-27JAN01-20000.00": {
-   "title": "Bitcoin falls under $20K by next New Year",
-   "platform": "kalshi",
-   "payout": 50.0,
-   "url": "https://kalshi.com/markets/KXBTCMINY?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Crypto",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXBTCMINY-27JAN01-20000.00",
-     "title": "Bitcoin falls under $20K by next New Year",
-     "url": "https://kalshi.com/markets/KXBTCMINY?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 50.0,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-276881": {
-   "title": "Crypto market structure bill becomes law",
-   "platform": "polymarket_us",
-   "payout": 100.0,
-   "url": "https://polymarket.us/event/cryptoleg?marketSlug=lawec-cryptoleg-2026-12-31",
+   "payout": 5.26,
+   "url": "https://polymarket.us/event/hormuz-week-2026-12-27?marketSlug=stsc-hormuz-week-2026-12-27-ge24",
    "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-276881",
-     "title": "Crypto market structure bill becomes law",
-     "url": "https://polymarket.us/event/cryptoleg?marketSlug=lawec-cryptoleg-2026-12-31",
+     "ticker": "pmus-3541529",
+     "title": "24 ships push through the Strait of Hormuz this week",
+     "url": "https://polymarket.us/event/hormuz-week-2026-12-27?marketSlug=stsc-hormuz-week-2026-12-27-ge24",
+     "payout": 5.26,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXOAIPERSONALAGENT-27JAN01-27JAN01": {
+   "title": "OpenAI ships a personal AI agent next year",
+   "platform": "kalshi",
+   "payout": 8.33,
+   "url": "https://kalshi.com/markets/KXOAIPERSONALAGENT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Science and Technology",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXOAIPERSONALAGENT-27JAN01-27JAN01",
+     "title": "OpenAI ships a personal AI agent next year",
+     "url": "https://kalshi.com/markets/KXOAIPERSONALAGENT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 8.33,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-3411731": {
+   "title": "De Beers rough diamond prices stay above 65",
+   "platform": "polymarket_us",
+   "payout": 10.0,
+   "url": "https://polymarket.us/event/aal-q4dbindex-2027-02-04-above?marketSlug=kpic-aal-q4dbindex-2027-02-04-above-65",
+   "category": "Other",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-3411731",
+     "title": "De Beers rough diamond prices stay above 65",
+     "url": "https://polymarket.us/event/aal-q4dbindex-2027-02-04-above?marketSlug=kpic-aal-q4dbindex-2027-02-04-above-65",
+     "payout": 10.0,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXTRADEDEALCUBA-27-B270101": {
+   "title": "Trump announces a trade deal with Cuba",
+   "platform": "kalshi",
+   "payout": 34.48,
+   "url": "https://kalshi.com/markets/KXTRADEDEALCUBA?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Politics",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXTRADEDEALCUBA-27-B270101",
+     "title": "Trump announces a trade deal with Cuba",
+     "url": "https://kalshi.com/markets/KXTRADEDEALCUBA?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 34.48,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-3657205": {
+   "title": "Solana hits $80 by Christmas",
+   "platform": "polymarket_us",
+   "payout": 100.0,
+   "url": "https://polymarket.us/event/sol-hit-h-w-2026-12-25?marketSlug=cpcsol-sol-hit-h-w-2026-12-25-80",
+   "category": "Crypto",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-3657205",
+     "title": "Solana hits $80 by Christmas",
+     "url": "https://polymarket.us/event/sol-hit-h-w-2026-12-25?marketSlug=cpcsol-sol-hit-h-w-2026-12-25-80",
      "payout": 100.0,
      "same": true,
      "sim": 1.0
-    },
-    "polymarket": {
-     "ticker": "0x8ab4ef09c4d357811b4250f8fd9acfb662c3cfdee847188800873c8c23aefdd3",
-     "title": "Crypto Market Structure legislation becomes law in 2026?",
-     "url": "https://polymarket.com/event/crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088",
-     "payout": 400.0,
-     "same": false,
-     "sim": 0.71
     }
    }
   }

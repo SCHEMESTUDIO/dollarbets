@@ -1,0 +1,436 @@
+{
+  "generated_at": "2026-12-24T02:21:51.561749+00:00",
+  "board_type": "combo-meal",
+  "board_name": "the combo meal",
+  "market_count": 10,
+  "source": "odds_api",
+  "tier_mix": {
+    "green": 10
+  },
+  "sport_mix": {
+    "Multi": 8,
+    "NHL": 2
+  },
+  "board": [
+    {
+      "ticker": "PARLAY-E4C3F38C",
+      "title": "Texas Longhorns wins + Vegas Golden Knights wins",
+      "payout": 2.55,
+      "tier": "green",
+      "quip": "like taking candy from a vending machine",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:53418-5131987-8711240&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Texas Longhorns @ Wake Forest Demon Deacons + Vegas Golden Knights @ San Jose Sharks",
+      "market_type": "2-leg parlay",
+      "american_odds": 155,
+      "implied_probability": 0.392,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Texas Longhorns @ Wake Forest Demon Deacons",
+          "pick": "Texas Longhorns wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:53418-5131987-8711240&type=Single",
+          "commence_time": "2027-01-02T01:00:00Z"
+        },
+        {
+          "matchup": "Vegas Golden Knights @ San Jose Sharks",
+          "pick": "Vegas Golden Knights wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180813-1586049027-2371148286&type=Single",
+          "commence_time": "2026-12-27T03:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T03:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-E2E18039",
+      "title": "Baltimore Ravens wins + Vegas Golden Knights wins",
+      "payout": 2.55,
+      "tier": "green",
+      "quip": "autopilot engaged",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44121-3451390-5411459&type=Single",
+      "sport": "americanfootball_nfl",
+      "sport_display": "Multi",
+      "matchup": "Cleveland Browns @ Baltimore Ravens + Vegas Golden Knights @ San Jose Sharks",
+      "market_type": "2-leg parlay",
+      "american_odds": 155,
+      "implied_probability": 0.392,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Cleveland Browns @ Baltimore Ravens",
+          "pick": "Baltimore Ravens wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44121-3451390-5411459&type=Single",
+          "commence_time": "2026-12-27T18:00:00Z"
+        },
+        {
+          "matchup": "Vegas Golden Knights @ San Jose Sharks",
+          "pick": "Vegas Golden Knights wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180813-1586049027-2371148286&type=Single",
+          "commence_time": "2026-12-27T03:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T03:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-7FDE4DF3",
+      "title": "Minnesota Timberwolves wins + Vegas Golden Knights wins",
+      "payout": 2.55,
+      "tier": "green",
+      "quip": "water is wet",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:53610-5182439-8821439&type=Single",
+      "sport": "basketball_nba",
+      "sport_display": "Multi",
+      "matchup": "Oklahoma City Thunder @ Minnesota Timberwolves + Vegas Golden Knights @ San Jose Sharks",
+      "market_type": "2-leg parlay",
+      "american_odds": 155,
+      "implied_probability": 0.392,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Oklahoma City Thunder @ Minnesota Timberwolves",
+          "pick": "Minnesota Timberwolves wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:53610-5182439-8821439&type=Single",
+          "commence_time": "2026-12-26T01:00:00Z"
+        },
+        {
+          "matchup": "Vegas Golden Knights @ San Jose Sharks",
+          "pick": "Vegas Golden Knights wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180813-1586049027-2371148286&type=Single",
+          "commence_time": "2026-12-27T03:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-26T01:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-BAA6C7D8",
+      "title": "Toronto Maple Leafs +1.5 + Vegas Golden Knights wins",
+      "payout": 2.55,
+      "tier": "green",
+      "quip": "tuesday energy",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20181292-1586077720-2371239034&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "NHL",
+      "matchup": "Toronto Maple Leafs @ Montr\u00e9al Canadiens + Vegas Golden Knights @ San Jose Sharks",
+      "market_type": "2-leg parlay",
+      "american_odds": 155,
+      "implied_probability": 0.392,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Toronto Maple Leafs @ Montr\u00e9al Canadiens",
+          "pick": "Toronto Maple Leafs +1.5",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20181292-1586077720-2371239034&type=Single",
+          "commence_time": "2026-12-27T00:00:00Z"
+        },
+        {
+          "matchup": "Vegas Golden Knights @ San Jose Sharks",
+          "pick": "Vegas Golden Knights wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180813-1586049027-2371148286&type=Single",
+          "commence_time": "2026-12-27T03:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-46831B82",
+      "title": "Vancouver Canucks +1.5 + Vegas Golden Knights wins",
+      "payout": 2.55,
+      "tier": "green",
+      "quip": "the fundamentals",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20180811-1586048723-2371147295&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "NHL",
+      "matchup": "Vancouver Canucks @ Calgary Flames + Vegas Golden Knights @ San Jose Sharks",
+      "market_type": "2-leg parlay",
+      "american_odds": 155,
+      "implied_probability": 0.392,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Vancouver Canucks @ Calgary Flames",
+          "pick": "Vancouver Canucks +1.5",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180811-1586048723-2371147295&type=Single",
+          "commence_time": "2026-12-27T03:00:00Z"
+        },
+        {
+          "matchup": "Vegas Golden Knights @ San Jose Sharks",
+          "pick": "Vegas Golden Knights wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180813-1586049027-2371148286&type=Single",
+          "commence_time": "2026-12-27T03:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T03:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-E91B2F50",
+      "title": "Gabriel Bonfim wins + Vegas Golden Knights wins",
+      "payout": 2.55,
+      "tier": "green",
+      "quip": "the boring middle",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20193244-1587182051-2374115927&type=Single",
+      "sport": "mma_mixed_martial_arts",
+      "sport_display": "Multi",
+      "matchup": "Sean Brady @ Gabriel Bonfim + Vegas Golden Knights @ San Jose Sharks",
+      "market_type": "2-leg parlay",
+      "american_odds": 155,
+      "implied_probability": 0.392,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Sean Brady @ Gabriel Bonfim",
+          "pick": "Gabriel Bonfim wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "mma_mixed_martial_arts",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20193244-1587182051-2374115927&type=Single",
+          "commence_time": "2027-01-24T01:00:00Z"
+        },
+        {
+          "matchup": "Vegas Golden Knights @ San Jose Sharks",
+          "pick": "Vegas Golden Knights wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180813-1586049027-2371148286&type=Single",
+          "commence_time": "2026-12-27T03:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T03:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-63C207CA",
+      "title": "Oregon Ducks wins + Vegas Golden Knights wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "the boring middle",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52393-4929060-8296744&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Houston Cougars @ Oregon Ducks + Vegas Golden Knights @ San Jose Sharks",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.387,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Houston Cougars @ Oregon Ducks",
+          "pick": "Oregon Ducks wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52393-4929060-8296744&type=Single",
+          "commence_time": "2026-12-30T02:00:00Z"
+        },
+        {
+          "matchup": "Vegas Golden Knights @ San Jose Sharks",
+          "pick": "Vegas Golden Knights wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180813-1586049027-2371148286&type=Single",
+          "commence_time": "2026-12-27T03:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T03:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-0185CCD1",
+      "title": "Carolina Panthers wins + Vegas Golden Knights wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "paint drying, but profitable",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44131-3451403-5411481&type=Single",
+      "sport": "americanfootball_nfl",
+      "sport_display": "Multi",
+      "matchup": "Carolina Panthers @ Pittsburgh Steelers + Vegas Golden Knights @ San Jose Sharks",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.387,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Carolina Panthers @ Pittsburgh Steelers",
+          "pick": "Carolina Panthers wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44131-3451403-5411481&type=Single",
+          "commence_time": "2026-12-27T18:00:00Z"
+        },
+        {
+          "matchup": "Vegas Golden Knights @ San Jose Sharks",
+          "pick": "Vegas Golden Knights wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180813-1586049027-2371148286&type=Single",
+          "commence_time": "2026-12-27T03:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T03:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-DD03B1A8",
+      "title": "Charlotte Hornets -5.5 + Vegas Golden Knights wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "another day at the office",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:53420-5211049-8880654&type=Single",
+      "sport": "basketball_nba",
+      "sport_display": "Multi",
+      "matchup": "Charlotte Hornets @ Orlando Magic + Vegas Golden Knights @ San Jose Sharks",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.387,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Charlotte Hornets @ Orlando Magic",
+          "pick": "Charlotte Hornets -5.5",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:53420-5211049-8880654&type=Single",
+          "commence_time": "2026-12-24T00:10:00Z"
+        },
+        {
+          "matchup": "Vegas Golden Knights @ San Jose Sharks",
+          "pick": "Vegas Golden Knights wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180813-1586049027-2371148286&type=Single",
+          "commence_time": "2026-12-27T03:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-24T00:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-93F73E76",
+      "title": "Cleveland Cavaliers -9.5 + Vegas Golden Knights wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "tuesday energy",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:53421-5211218-8881038&type=Single",
+      "sport": "basketball_nba",
+      "sport_display": "Multi",
+      "matchup": "Cleveland Cavaliers @ Washington Wizards + Vegas Golden Knights @ San Jose Sharks",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.387,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Cleveland Cavaliers @ Washington Wizards",
+          "pick": "Cleveland Cavaliers -9.5",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:53421-5211218-8881038&type=Single",
+          "commence_time": "2026-12-24T00:11:00Z"
+        },
+        {
+          "matchup": "Vegas Golden Knights @ San Jose Sharks",
+          "pick": "Vegas Golden Knights wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180813-1586049027-2371148286&type=Single",
+          "commence_time": "2026-12-27T03:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-24T00:11:00Z"
+    }
+  ]
+}

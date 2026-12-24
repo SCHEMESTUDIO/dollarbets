@@ -1,0 +1,596 @@
+{
+  "generated_at": "2026-12-24T02:21:15.863004+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 3,
+    "polymarket_us": 7,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "KXSNOWXMASDET-25DEC26-0",
+      "title": "Detroit gets snow on Christmas",
+      "subtitle": "On Dec 25, 2026",
+      "yes_sub_title": "Above 0 inches",
+      "no_sub_title": "Above 0 inches",
+      "payout": 1.72,
+      "tier": "green",
+      "quip": "Lions fans shoveling the driveway in a Barry Sanders jersey, no coat",
+      "yes_price": "0.5800",
+      "volume": 4500.17,
+      "category": "Climate and Weather",
+      "close_time": "2026-12-26T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXSNOWXMASDET?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 89.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "Lions fans shoveling the driveway in a Barry Sanders jersey, no coat",
+          "mode": 1,
+          "score": 9
+        },
+        {
+          "quip": "i grew up on brown slush Christmases and i turned out mostly fine",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "snow on Christmas is the only thing Detroit gets handed for free",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "\"beautiful snow. the best snow. people are saying it's the whitest Christmas.\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "58% chance of flurries, 100% chance somebody's uncle drives the Silverado onto the lawn",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "a Hallmark movie where the third act happens at Greektown Casino",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "Cleveland gets rain. deserved",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "i'm rooting for slush",
+          "mode": 9,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3089945",
+      "title": "Ship traffic through Bab el-Mandeb climbs back to 28",
+      "subtitle": "",
+      "payout": 2.38,
+      "tier": "green",
+      "quip": "28 ships, 26 of them carrying things i'll be returning January 3rd",
+      "yes_price": "0.4200",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-02-16T14:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/bab-el-mandeb-avgm-2027-01-31?marketSlug=stsc-bab-el-mandeb-avgm-2027-01-31-ge28",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "the Maersk guy exhales for the first time since 2023 and immediately raises rates",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "i now hold strong opinions about a strait i could not locate on a map",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "boats! going places! unbelievable scenes in the Red Sea",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "\"freedom of navigation is restored,\" says a man who gets seasick on ferries",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "28 ships, 26 of them carrying things i'll be returning January 3rd",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "the 405 finally clearing up and everyone acting like it's a miracle",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "the Suez Canal is downstream and desperate for the attention",
+          "mode": 7,
+          "score": 7
+        },
+        {
+          "quip": "freight guys breathing again",
+          "mode": 9,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2709037",
+      "title": "Bad Bunny finishes 2027 as the #2 global artist",
+      "subtitle": "",
+      "payout": 2.86,
+      "tier": "green",
+      "quip": "the Scottie Pippen of being insanely famous",
+      "yes_price": "0.3500",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-12-16T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/sptfy-2-artst-glbl-yr-2027?marketSlug=ccrc-sptfy-2-artst-glbl-yr-2027-badbun",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "Benito takes another year off to sit on a plastic chair and still does this",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "i don't speak Spanish and i know every word of that one song",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "a man in sunglasses taught an entire country to conjugate",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "\"who's number one?\" don't worry about who's number one",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "second place pays $2.86 and i'd still take Benito over whoever's first",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "the Scottie Pippen of being insanely famous",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "somewhere a country singer is typing and deleting a very long post",
+          "mode": 7,
+          "score": 7
+        },
+        {
+          "quip": "silver medal, platinum everything",
+          "mode": 9,
+          "score": 4
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1464631",
+      "title": "Tems wins Best R&B Solo Performance",
+      "subtitle": "",
+      "payout": 3.45,
+      "tier": "yellow",
+      "quip": "Lagos becomes unlivable for a week and that is the correct response",
+      "yes_price": "0.2900",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-22T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/grammys-brbsp-2027-02-07?marketSlug=tac-grammys-brbsp-2027-02-07-whayou",
+      "platform": "polymarket_us",
+      "score": 38.0,
+      "quip_alts": [
+        {
+          "quip": "Lagos becomes unlivable for a week and that is the correct response",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "i've had this one on repeat since my commute got forty minutes longer",
+          "mode": 2,
+          "score": 6.5
+        },
+        {
+          "quip": "that voice could get me to return a phone call from my landlord",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "\"and the Grammy goes to\" just read the name, buddy",
+          "mode": 4,
+          "score": 6.5
+        },
+        {
+          "quip": "one trophy, 29 cents of faith, roughly a thousand vocal runs",
+          "mode": 5,
+          "score": 6.5
+        },
+        {
+          "quip": "a mid-major getting a four seed and everyone pretending they called it",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "R&B is the one category where the Academy hides its taste",
+          "mode": 7,
+          "score": 6
+        },
+        {
+          "quip": "Wizkid's phone buzzing already",
+          "mode": 9,
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3619748",
+      "title": "Sangam Chettinad cracks Austin's top 10 restaurants",
+      "subtitle": "",
+      "payout": 3.57,
+      "tier": "yellow",
+      "quip": "the Gonzaga of North Lamar",
+      "yes_price": "0.2800",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-12-15T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/aas-top10-2027-11-30?marketSlug=ccrc-aas-top10-2027-11-30-sangam",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "the wait goes from twenty minutes to a Google Form and a deposit",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "i would drive to Austin for that pepper chicken and i live nowhere near Austin",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "Chettinad out-cooking brisket inside Texas state lines is a civilizational event",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "\"y'all ever had curry?\" asks man in a Patagonia vest, discovering fire",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "top 10 in a city with 400 barbecue trailers. do the math",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "the Gonzaga of North Lamar",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "every Austin food list is four taco trucks and an apology",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "i'll never get a table",
+          "mode": 9,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3541529",
+      "title": "24 ships push through the Strait of Hormuz this week",
+      "subtitle": "",
+      "payout": 5.26,
+      "tier": "yellow",
+      "quip": "merging onto the Cross Bronx at 5pm, except everybody's hauling crude",
+      "yes_price": "0.1900",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-01-12T14:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/hormuz-week-2026-12-27?marketSlug=stsc-hormuz-week-2026-12-27-ge24",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "insurance underwriters doing a victory lap around a cubicle in Hartford",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "i check tanker tracking sites in bed now. this is my personality",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "big boats squeezing through the narrow bit and i am locked in",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "\"maintain course,\" says a captain sweating clean through a polo",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "24 ships, 19 cents, one guy on a speedboat with binoculars and dreams",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "merging onto the Cross Bronx at 5pm, except everybody's hauling crude",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "gas stays cheap and Florida finds a different thing to be mad about",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "oil guys quietly disappointed",
+          "mode": 9,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "ticker": "KXOAIPERSONALAGENT-27JAN01-27JAN01",
+      "title": "OpenAI ships a personal AI agent next year",
+      "subtitle": "Product feature rollout",
+      "yes_sub_title": "Before Jan 1, 2027",
+      "no_sub_title": "Before Jan 1, 2027",
+      "payout": 8.33,
+      "tier": "orange",
+      "quip": "Clippy with a credit card and a Delaware LLC",
+      "yes_price": "0.1200",
+      "volume": 57629.73,
+      "category": "Science and Technology",
+      "close_time": "2027-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXOAIPERSONALAGENT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 136.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "it books my dentist appointment, then cancels it, then lies about why",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i want it answering my mother's texts and i'm not being funny",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "finally somebody to fight United about my refund for six hours",
+          "mode": 3,
+          "score": 8.5
+        },
+        {
+          "quip": "agent. order groceries. do not buy the oat milk again",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "12% of the world believes this is more than one intern and a cron job",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "Clippy with a credit card and a Delaware LLC",
+          "mode": 8,
+          "score": 9
+        },
+        {
+          "quip": "announced on a Friday purely to ruin Google's weekend",
+          "mode": 7,
+          "score": 7
+        },
+        {
+          "quip": "my inbox fears nothing",
+          "mode": 9,
+          "score": 5.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3411731",
+      "title": "De Beers rough diamond prices stay above 65",
+      "subtitle": "",
+      "payout": 10.0,
+      "tier": "orange",
+      "quip": "a lab-grown diamond founder punching drywall in a Palo Alto WeWork",
+      "yes_price": "0.1000",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-02-19T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/aal-q4dbindex-2027-02-04-above?marketSlug=kpic-aal-q4dbindex-2027-02-04-above-65",
+      "platform": "polymarket_us",
+      "score": 50.0,
+      "quip_alts": [
+        {
+          "quip": "a lab-grown diamond founder punching drywall in a Palo Alto WeWork",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i bought the lab one and i have told exactly nobody",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "rocks. pulled out of dirt. priced like enterprise software",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "\"a diamond is forever,\" says the cartel, sweating through the ad copy",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "65 on the index, 10 bucks on a dollar, 2 months of salary somehow still the rule",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "the vinyl revival but for a marketing slogan written in 1947",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "turns out love has a floor price and i am paying it",
+          "mode": 7,
+          "score": 7
+        },
+        {
+          "quip": "carbon cartel holding serve",
+          "mode": 9,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "ticker": "KXTRADEDEALCUBA-27-B270101",
+      "title": "Trump announces a trade deal with Cuba",
+      "subtitle": "Cuba",
+      "yes_sub_title": "Before Jan 1, 2027",
+      "no_sub_title": "Before Jan 1, 2027",
+      "payout": 34.48,
+      "tier": "red",
+      "quip": "\"beautiful island. great people. terrible cars. we're fixing the cars.\"",
+      "yes_price": "0.0290",
+      "volume": 112257.71,
+      "category": "Politics",
+      "close_time": "2027-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXTRADEDEALCUBA?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 131.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "Trump Tower Havana breaks ground before the embargo paperwork is even typed",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i'd buy the cigars immediately and i don't even smoke",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "1962 called and it is being incredibly dramatic about all of this",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "\"beautiful island. great people. terrible cars. we're fixing the cars.\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "34 to 1 that Miami changes its entire position in one afternoon",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "the Nixon in China of ordering a mojito",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "Florida about to be insufferable in two directions at once",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "i'm already packed",
+          "mode": 9,
+          "score": 6
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3657205",
+      "title": "Solana hits $80 by Christmas",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "\"it's still early,\" he says, over a half-finished eggnog, to his dog",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Crypto",
+      "close_time": "2026-12-25T22:30:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/sol-hit-h-w-2026-12-25?marketSlug=cpcsol-sol-hit-h-w-2026-12-25-80",
+      "platform": "polymarket_us",
+      "score": 55.0,
+      "quip_alts": [
+        {
+          "quip": "every Solana guy becomes a Bitcoin maximalist by New Year's Eve",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "my cost basis is not a story i'm telling at Christmas dinner",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "a hundred bucks off a dollar on a chain named after a beach town",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "\"it's still early,\" he says, over a half-finished eggnog, to his dog",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "$1 turns into $100 the same week the bags turn into ornaments",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "i'd rather get coal. coal has a floor",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "the network stays up and the holders go down instead",
+          "mode": 7,
+          "score": 7.5
+        },
+        {
+          "quip": "merry christmas, degens",
+          "mode": 9,
+          "score": 4
+        }
+      ]
+    }
+  ]
+}
