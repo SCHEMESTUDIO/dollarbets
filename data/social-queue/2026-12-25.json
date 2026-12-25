@@ -80,10 +80,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-25T22:04:04.076385+00:00",
+          "tweet_id": "2136583780986913014",
+          "reply_tweet_id": "2136583782564081949"
         },
         "telegram_channel": {
           "posted": false,
@@ -94,6 +94,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "18294743",
+        "page": "https://www.pexels.com/photo/balls-on-billiard-table-18294743/",
+        "photographer": "aboodi vesakaran",
+        "license": "Pexels License",
+        "phrases": [
+          "neon palm boulevard night",
+          "empty motel pool dusk"
+        ],
+        "tokens": {
+          "input_tokens": 4103,
+          "output_tokens": 31
         }
       }
     },
