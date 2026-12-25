@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:17:24.128648+00:00",
+  "generated_at": "2026-12-25T15:28:09.459768+00:00",
   "board_type": "combo-meal",
   "board_name": "the combo meal",
   "market_count": 10,
@@ -8,92 +8,51 @@
     "green": 10
   },
   "sport_mix": {
-    "Multi": 10
+    "Multi": 9,
+    "NFL": 1
   },
   "board": [
     {
-      "ticker": "PARLAY-0C7DB8A0",
-      "title": "Chicago Bears wins + UCLA Bruins wins",
-      "payout": 2.29,
+      "ticker": "PARLAY-DC979FB6",
+      "title": "UCLA Bruins wins + Seattle Seahawks wins",
+      "payout": 2.25,
       "tier": "green",
       "quip": "clock in, cash out",
-      "yes_price": "0.44",
+      "yes_price": "0.45",
       "category": "sports-parlay",
       "platform": "betmgm",
       "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44119-3451388-5411455&type=Single",
-      "sport": "americanfootball_nfl",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52388-4929052-8296731&type=Single",
+      "sport": "americanfootball_ncaaf",
       "sport_display": "Multi",
-      "matchup": "Green Bay Packers @ Chicago Bears + SMU Mustangs @ UCLA Bruins",
+      "matchup": "SMU Mustangs @ UCLA Bruins + Los Angeles Rams @ Seattle Seahawks",
       "market_type": "2-leg parlay",
-      "american_odds": 129,
-      "implied_probability": 0.437,
+      "american_odds": 125,
+      "implied_probability": 0.445,
       "has_deep_link": true,
       "type": "parlay",
       "num_legs": 2,
       "legs": [
         {
-          "matchup": "Green Bay Packers @ Chicago Bears",
-          "pick": "Chicago Bears wins",
-          "odds": -190,
-          "implied_prob": "66%",
+          "matchup": "SMU Mustangs @ UCLA Bruins",
+          "pick": "UCLA Bruins wins",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52388-4929052-8296731&type=Single",
+          "commence_time": "2026-12-31T19:00:00Z"
+        },
+        {
+          "matchup": "Los Angeles Rams @ Seattle Seahawks",
+          "pick": "Seattle Seahawks wins",
+          "odds": -200,
+          "implied_prob": "67%",
           "sport": "americanfootball_nfl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44119-3451388-5411455&type=Single",
-          "commence_time": "2026-12-25T18:00:00Z"
-        },
-        {
-          "matchup": "SMU Mustangs @ UCLA Bruins",
-          "pick": "UCLA Bruins wins",
-          "odds": -200,
-          "implied_prob": "67%",
-          "sport": "americanfootball_ncaaf",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52388-4929052-8296731&type=Single",
-          "commence_time": "2026-12-31T19:00:00Z"
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44122-3451392-5411463&type=Single",
+          "commence_time": "2026-12-26T01:15:00Z"
         }
       ],
-      "close_time": "2026-12-25T18:00:00Z"
-    },
-    {
-      "ticker": "PARLAY-34A27229",
-      "title": "Denver Nuggets wins + UCLA Bruins wins",
-      "payout": 2.29,
-      "tier": "green",
-      "quip": "paint drying, but profitable",
-      "yes_price": "0.44",
-      "category": "sports-parlay",
-      "platform": "betmgm",
-      "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:53609-5182438-8821438&type=Single",
-      "sport": "basketball_nba",
-      "sport_display": "Multi",
-      "matchup": "Denver Nuggets @ Golden State Warriors + SMU Mustangs @ UCLA Bruins",
-      "market_type": "2-leg parlay",
-      "american_odds": 129,
-      "implied_probability": 0.437,
-      "has_deep_link": true,
-      "type": "parlay",
-      "num_legs": 2,
-      "legs": [
-        {
-          "matchup": "Denver Nuggets @ Golden State Warriors",
-          "pick": "Denver Nuggets wins",
-          "odds": -190,
-          "implied_prob": "66%",
-          "sport": "basketball_nba",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:53609-5182438-8821438&type=Single",
-          "commence_time": "2026-12-26T03:30:00Z"
-        },
-        {
-          "matchup": "SMU Mustangs @ UCLA Bruins",
-          "pick": "UCLA Bruins wins",
-          "odds": -200,
-          "implied_prob": "67%",
-          "sport": "americanfootball_ncaaf",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52388-4929052-8296731&type=Single",
-          "commence_time": "2026-12-31T19:00:00Z"
-        }
-      ],
-      "close_time": "2026-12-26T03:30:00Z"
+      "close_time": "2026-12-26T01:15:00Z"
     },
     {
       "ticker": "PARLAY-FC826332",
@@ -138,6 +97,48 @@
       "close_time": "2026-12-27T00:00:00Z"
     },
     {
+      "ticker": "PARLAY-1094A718",
+      "title": "Detroit Red Wings +1.5 + Seattle Seahawks wins",
+      "payout": 2.29,
+      "tier": "green",
+      "quip": "like taking candy from a vending machine",
+      "yes_price": "0.44",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20181294-1586078022-2371240010&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Detroit Red Wings @ Nashville Predators + Los Angeles Rams @ Seattle Seahawks",
+      "market_type": "2-leg parlay",
+      "american_odds": 129,
+      "implied_probability": 0.437,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Detroit Red Wings @ Nashville Predators",
+          "pick": "Detroit Red Wings +1.5",
+          "odds": -190,
+          "implied_prob": "66%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20181294-1586078022-2371240010&type=Single",
+          "commence_time": "2026-12-27T00:00:00Z"
+        },
+        {
+          "matchup": "Los Angeles Rams @ Seattle Seahawks",
+          "pick": "Seattle Seahawks wins",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44122-3451392-5411463&type=Single",
+          "commence_time": "2026-12-26T01:15:00Z"
+        }
+      ],
+      "close_time": "2026-12-26T01:15:00Z"
+    },
+    {
       "ticker": "PARLAY-7BF1F6E7",
       "title": "Montr\u00e9al Canadiens wins + UCLA Bruins wins",
       "payout": 2.29,
@@ -178,6 +179,48 @@
         }
       ],
       "close_time": "2026-12-27T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-AB77DBA4",
+      "title": "Montr\u00e9al Canadiens wins + Seattle Seahawks wins",
+      "payout": 2.29,
+      "tier": "green",
+      "quip": "no surprises here",
+      "yes_price": "0.44",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20181292-1586077716-2371239026&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Toronto Maple Leafs @ Montr\u00e9al Canadiens + Los Angeles Rams @ Seattle Seahawks",
+      "market_type": "2-leg parlay",
+      "american_odds": 129,
+      "implied_probability": 0.437,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Toronto Maple Leafs @ Montr\u00e9al Canadiens",
+          "pick": "Montr\u00e9al Canadiens wins",
+          "odds": -190,
+          "implied_prob": "66%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20181292-1586077716-2371239026&type=Single",
+          "commence_time": "2026-12-27T00:00:00Z"
+        },
+        {
+          "matchup": "Los Angeles Rams @ Seattle Seahawks",
+          "pick": "Seattle Seahawks wins",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44122-3451392-5411463&type=Single",
+          "commence_time": "2026-12-26T01:15:00Z"
+        }
+      ],
+      "close_time": "2026-12-26T01:15:00Z"
     },
     {
       "ticker": "PARLAY-992AC4BA",
@@ -222,6 +265,132 @@
       "close_time": "2026-12-27T01:00:00Z"
     },
     {
+      "ticker": "PARLAY-2954887A",
+      "title": "Washington Capitals wins + Seattle Seahawks wins",
+      "payout": 2.29,
+      "tier": "green",
+      "quip": "rent money",
+      "yes_price": "0.44",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20180810-1586048564-2371146789&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Columbus Blue Jackets @ Washington Capitals + Los Angeles Rams @ Seattle Seahawks",
+      "market_type": "2-leg parlay",
+      "american_odds": 129,
+      "implied_probability": 0.437,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Columbus Blue Jackets @ Washington Capitals",
+          "pick": "Washington Capitals wins",
+          "odds": -190,
+          "implied_prob": "66%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180810-1586048564-2371146789&type=Single",
+          "commence_time": "2026-12-27T01:00:00Z"
+        },
+        {
+          "matchup": "Los Angeles Rams @ Seattle Seahawks",
+          "pick": "Seattle Seahawks wins",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44122-3451392-5411463&type=Single",
+          "commence_time": "2026-12-26T01:15:00Z"
+        }
+      ],
+      "close_time": "2026-12-26T01:15:00Z"
+    },
+    {
+      "ticker": "PARLAY-0C7DB8A0",
+      "title": "Chicago Bears wins + UCLA Bruins wins",
+      "payout": 2.31,
+      "tier": "green",
+      "quip": "clock in, cash out",
+      "yes_price": "0.43",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44119-3451388-5411455&type=Single",
+      "sport": "americanfootball_nfl",
+      "sport_display": "Multi",
+      "matchup": "Green Bay Packers @ Chicago Bears + SMU Mustangs @ UCLA Bruins",
+      "market_type": "2-leg parlay",
+      "american_odds": 131,
+      "implied_probability": 0.433,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Green Bay Packers @ Chicago Bears",
+          "pick": "Chicago Bears wins",
+          "odds": -185,
+          "implied_prob": "65%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44119-3451388-5411455&type=Single",
+          "commence_time": "2026-12-25T18:00:00Z"
+        },
+        {
+          "matchup": "SMU Mustangs @ UCLA Bruins",
+          "pick": "UCLA Bruins wins",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52388-4929052-8296731&type=Single",
+          "commence_time": "2026-12-31T19:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-25T18:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-EFCFD50C",
+      "title": "Chicago Bears wins + Seattle Seahawks wins",
+      "payout": 2.31,
+      "tier": "green",
+      "quip": "the safe bet",
+      "yes_price": "0.43",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44119-3451388-5411455&type=Single",
+      "sport": "americanfootball_nfl",
+      "sport_display": "NFL",
+      "matchup": "Green Bay Packers @ Chicago Bears + Los Angeles Rams @ Seattle Seahawks",
+      "market_type": "2-leg parlay",
+      "american_odds": 131,
+      "implied_probability": 0.433,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Green Bay Packers @ Chicago Bears",
+          "pick": "Chicago Bears wins",
+          "odds": -185,
+          "implied_prob": "65%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44119-3451388-5411455&type=Single",
+          "commence_time": "2026-12-25T18:00:00Z"
+        },
+        {
+          "matchup": "Los Angeles Rams @ Seattle Seahawks",
+          "pick": "Seattle Seahawks wins",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44122-3451392-5411463&type=Single",
+          "commence_time": "2026-12-26T01:15:00Z"
+        }
+      ],
+      "close_time": "2026-12-25T18:00:00Z"
+    },
+    {
       "ticker": "PARLAY-72611A67",
       "title": "San Francisco 49ers wins + UCLA Bruins wins",
       "payout": 2.31,
@@ -262,174 +431,6 @@
         }
       ],
       "close_time": "2026-12-27T21:25:00Z"
-    },
-    {
-      "ticker": "PARLAY-8A2B48E3",
-      "title": "Calgary Flames wins + UCLA Bruins wins",
-      "payout": 2.31,
-      "tier": "green",
-      "quip": "like taking candy from a vending machine",
-      "yes_price": "0.43",
-      "category": "sports-parlay",
-      "platform": "betmgm",
-      "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=20180811-1586048718-2371147285&type=Single",
-      "sport": "icehockey_nhl",
-      "sport_display": "Multi",
-      "matchup": "Vancouver Canucks @ Calgary Flames + SMU Mustangs @ UCLA Bruins",
-      "market_type": "2-leg parlay",
-      "american_odds": 131,
-      "implied_probability": 0.433,
-      "has_deep_link": true,
-      "type": "parlay",
-      "num_legs": 2,
-      "legs": [
-        {
-          "matchup": "Vancouver Canucks @ Calgary Flames",
-          "pick": "Calgary Flames wins",
-          "odds": -185,
-          "implied_prob": "65%",
-          "sport": "icehockey_nhl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180811-1586048718-2371147285&type=Single",
-          "commence_time": "2026-12-27T03:00:00Z"
-        },
-        {
-          "matchup": "SMU Mustangs @ UCLA Bruins",
-          "pick": "UCLA Bruins wins",
-          "odds": -200,
-          "implied_prob": "67%",
-          "sport": "americanfootball_ncaaf",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52388-4929052-8296731&type=Single",
-          "commence_time": "2026-12-31T19:00:00Z"
-        }
-      ],
-      "close_time": "2026-12-27T03:00:00Z"
-    },
-    {
-      "ticker": "PARLAY-0B4DEAE7",
-      "title": "Chicago Bears wins + Denver Nuggets wins",
-      "payout": 2.33,
-      "tier": "green",
-      "quip": "just showing up",
-      "yes_price": "0.43",
-      "category": "sports-parlay",
-      "platform": "betmgm",
-      "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44119-3451388-5411455&type=Single",
-      "sport": "americanfootball_nfl",
-      "sport_display": "Multi",
-      "matchup": "Green Bay Packers @ Chicago Bears + Denver Nuggets @ Golden State Warriors",
-      "market_type": "2-leg parlay",
-      "american_odds": 133,
-      "implied_probability": 0.429,
-      "has_deep_link": true,
-      "type": "parlay",
-      "num_legs": 2,
-      "legs": [
-        {
-          "matchup": "Green Bay Packers @ Chicago Bears",
-          "pick": "Chicago Bears wins",
-          "odds": -190,
-          "implied_prob": "66%",
-          "sport": "americanfootball_nfl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44119-3451388-5411455&type=Single",
-          "commence_time": "2026-12-25T18:00:00Z"
-        },
-        {
-          "matchup": "Denver Nuggets @ Golden State Warriors",
-          "pick": "Denver Nuggets wins",
-          "odds": -190,
-          "implied_prob": "66%",
-          "sport": "basketball_nba",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:53609-5182438-8821438&type=Single",
-          "commence_time": "2026-12-26T03:30:00Z"
-        }
-      ],
-      "close_time": "2026-12-25T18:00:00Z"
-    },
-    {
-      "ticker": "PARLAY-87930DF8",
-      "title": "Chicago Bears wins + Detroit Red Wings +1.5",
-      "payout": 2.33,
-      "tier": "green",
-      "quip": "just showing up",
-      "yes_price": "0.43",
-      "category": "sports-parlay",
-      "platform": "betmgm",
-      "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44119-3451388-5411455&type=Single",
-      "sport": "americanfootball_nfl",
-      "sport_display": "Multi",
-      "matchup": "Green Bay Packers @ Chicago Bears + Detroit Red Wings @ Nashville Predators",
-      "market_type": "2-leg parlay",
-      "american_odds": 133,
-      "implied_probability": 0.429,
-      "has_deep_link": true,
-      "type": "parlay",
-      "num_legs": 2,
-      "legs": [
-        {
-          "matchup": "Green Bay Packers @ Chicago Bears",
-          "pick": "Chicago Bears wins",
-          "odds": -190,
-          "implied_prob": "66%",
-          "sport": "americanfootball_nfl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44119-3451388-5411455&type=Single",
-          "commence_time": "2026-12-25T18:00:00Z"
-        },
-        {
-          "matchup": "Detroit Red Wings @ Nashville Predators",
-          "pick": "Detroit Red Wings +1.5",
-          "odds": -190,
-          "implied_prob": "66%",
-          "sport": "icehockey_nhl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20181294-1586078022-2371240010&type=Single",
-          "commence_time": "2026-12-27T00:00:00Z"
-        }
-      ],
-      "close_time": "2026-12-25T18:00:00Z"
-    },
-    {
-      "ticker": "PARLAY-CEA8340B",
-      "title": "Chicago Bears wins + Montr\u00e9al Canadiens wins",
-      "payout": 2.33,
-      "tier": "green",
-      "quip": "the sun also rises",
-      "yes_price": "0.43",
-      "category": "sports-parlay",
-      "platform": "betmgm",
-      "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44119-3451388-5411455&type=Single",
-      "sport": "americanfootball_nfl",
-      "sport_display": "Multi",
-      "matchup": "Green Bay Packers @ Chicago Bears + Toronto Maple Leafs @ Montr\u00e9al Canadiens",
-      "market_type": "2-leg parlay",
-      "american_odds": 133,
-      "implied_probability": 0.429,
-      "has_deep_link": true,
-      "type": "parlay",
-      "num_legs": 2,
-      "legs": [
-        {
-          "matchup": "Green Bay Packers @ Chicago Bears",
-          "pick": "Chicago Bears wins",
-          "odds": -190,
-          "implied_prob": "66%",
-          "sport": "americanfootball_nfl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44119-3451388-5411455&type=Single",
-          "commence_time": "2026-12-25T18:00:00Z"
-        },
-        {
-          "matchup": "Toronto Maple Leafs @ Montr\u00e9al Canadiens",
-          "pick": "Montr\u00e9al Canadiens wins",
-          "odds": -190,
-          "implied_prob": "66%",
-          "sport": "icehockey_nhl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20181292-1586077716-2371239026&type=Single",
-          "commence_time": "2026-12-27T00:00:00Z"
-        }
-      ],
-      "close_time": "2026-12-25T18:00:00Z"
     }
   ]
 }
