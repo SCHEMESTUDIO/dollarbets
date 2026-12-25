@@ -1,178 +1,170 @@
 {
- "generated_at": "2026-12-24T02:21:15.862531+00:00",
+ "generated_at": "2026-12-25T02:16:41.526376+00:00",
  "markets": {
-  "KXSNOWXMASDET-25DEC26-0": {
-   "title": "Detroit gets snow on Christmas",
-   "platform": "kalshi",
-   "payout": 1.72,
-   "url": "https://kalshi.com/markets/KXSNOWXMASDET?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Climate and Weather",
+  "pmus-1048261": {
+   "title": "John Turturro snags a Best Actor nomination",
+   "platform": "polymarket_us",
+   "payout": 2.33,
+   "url": "https://polymarket.us/event/oscars-nom-bstact-2027-01-21?marketSlug=tac-oscars-nom-bstact-2027-01-21-johtur",
+   "category": "Science and Technology",
    "alts": {
-    "kalshi": {
-     "ticker": "KXSNOWXMASDET-25DEC26-0",
-     "title": "Detroit gets snow on Christmas",
-     "url": "https://kalshi.com/markets/KXSNOWXMASDET?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 1.72,
+    "polymarket_us": {
+     "ticker": "pmus-1048261",
+     "title": "John Turturro snags a Best Actor nomination",
+     "url": "https://polymarket.us/event/oscars-nom-bstact-2027-01-21?marketSlug=tac-oscars-nom-bstact-2027-01-21-johtur",
+     "payout": 2.33,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3089945": {
-   "title": "Ship traffic through Bab el-Mandeb climbs back to 28",
+  "KXNFLDEBUT-27CKLUBNIK10-W15W18": {
+   "title": "Cade Klubnik makes his first start in December",
+   "platform": "kalshi",
+   "payout": 2.56,
+   "url": "https://kalshi.com/markets/KXNFLDEBUT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Sports",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXNFLDEBUT-27CKLUBNIK10-W15W18",
+     "title": "Cade Klubnik makes his first start in December",
+     "url": "https://kalshi.com/markets/KXNFLDEBUT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 2.56,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-3541512": {
+   "title": "1,550 ships clear the Malacca Strait this week",
    "platform": "polymarket_us",
-   "payout": 2.38,
-   "url": "https://polymarket.us/event/bab-el-mandeb-avgm-2027-01-31?marketSlug=stsc-bab-el-mandeb-avgm-2027-01-31-ge28",
+   "payout": 2.94,
+   "url": "https://polymarket.us/event/malacca-week-2026-12-27?marketSlug=stsc-malacca-week-2026-12-27-ge1550",
    "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3089945",
-     "title": "Ship traffic through Bab el-Mandeb climbs back to 28",
-     "url": "https://polymarket.us/event/bab-el-mandeb-avgm-2027-01-31?marketSlug=stsc-bab-el-mandeb-avgm-2027-01-31-ge28",
-     "payout": 2.38,
+     "ticker": "pmus-3541512",
+     "title": "1,550 ships clear the Malacca Strait this week",
+     "url": "https://polymarket.us/event/malacca-week-2026-12-27?marketSlug=stsc-malacca-week-2026-12-27-ge1550",
+     "payout": 2.94,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-2709037": {
-   "title": "Bad Bunny finishes 2027 as the #2 global artist",
+  "pmus-3228130": {
+   "title": "Alphabet guides 2027 capex above $375 billion",
    "platform": "polymarket_us",
-   "payout": 2.86,
-   "url": "https://polymarket.us/event/sptfy-2-artst-glbl-yr-2027?marketSlug=ccrc-sptfy-2-artst-glbl-yr-2027-badbun",
-   "category": "Entertainment",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2709037",
-     "title": "Bad Bunny finishes 2027 as the #2 global artist",
-     "url": "https://polymarket.us/event/sptfy-2-artst-glbl-yr-2027?marketSlug=ccrc-sptfy-2-artst-glbl-yr-2027-badbun",
-     "payout": 2.86,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-1464631": {
-   "title": "Tems wins Best R&B Solo Performance",
-   "platform": "polymarket_us",
-   "payout": 3.45,
-   "url": "https://polymarket.us/event/grammys-brbsp-2027-02-07?marketSlug=tac-grammys-brbsp-2027-02-07-whayou",
-   "category": "Entertainment",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-1464631",
-     "title": "Tems wins Best R&B Solo Performance",
-     "url": "https://polymarket.us/event/grammys-brbsp-2027-02-07?marketSlug=tac-grammys-brbsp-2027-02-07-whayou",
-     "payout": 3.45,
-     "same": true,
-     "sim": 1.0
-    },
-    "kalshi": {
-     "ticker": "KXGRAMMY-BRBSP69-TIE",
-     "title": "Grammy Winner: Best R&B Solo Performance",
-     "url": "https://kalshi.com/markets/KXGRAMMY?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 50.0,
-     "same": false,
-     "sim": 0.5
-    }
-   }
-  },
-  "pmus-3619748": {
-   "title": "Sangam Chettinad cracks Austin's top 10 restaurants",
-   "platform": "polymarket_us",
-   "payout": 3.57,
-   "url": "https://polymarket.us/event/aas-top10-2027-11-30?marketSlug=ccrc-aas-top10-2027-11-30-sangam",
+   "payout": 5.26,
+   "url": "https://polymarket.us/event/googl-fy27capexg-2027-02-04-above?marketSlug=kpic-googl-fy27capexg-2027-02-04-above-375b",
    "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3619748",
-     "title": "Sangam Chettinad cracks Austin's top 10 restaurants",
-     "url": "https://polymarket.us/event/aas-top10-2027-11-30?marketSlug=ccrc-aas-top10-2027-11-30-sangam",
-     "payout": 3.57,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3541529": {
-   "title": "24 ships push through the Strait of Hormuz this week",
-   "platform": "polymarket_us",
-   "payout": 5.26,
-   "url": "https://polymarket.us/event/hormuz-week-2026-12-27?marketSlug=stsc-hormuz-week-2026-12-27-ge24",
-   "category": "World",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3541529",
-     "title": "24 ships push through the Strait of Hormuz this week",
-     "url": "https://polymarket.us/event/hormuz-week-2026-12-27?marketSlug=stsc-hormuz-week-2026-12-27-ge24",
+     "ticker": "pmus-3228130",
+     "title": "Alphabet guides 2027 capex above $375 billion",
+     "url": "https://polymarket.us/event/googl-fy27capexg-2027-02-04-above?marketSlug=kpic-googl-fy27capexg-2027-02-04-above-375b",
      "payout": 5.26,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXOAIPERSONALAGENT-27JAN01-27JAN01": {
-   "title": "OpenAI ships a personal AI agent next year",
-   "platform": "kalshi",
-   "payout": 8.33,
-   "url": "https://kalshi.com/markets/KXOAIPERSONALAGENT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+  "pmus-2360239": {
+   "title": "Anthropic is the third best AI company this December",
+   "platform": "polymarket_us",
+   "payout": 5.26,
+   "url": "https://polymarket.us/event/company3-mnth-2026-12-31?marketSlug=aimrc-company3-mnth-2026-12-31-anthro",
    "category": "Science and Technology",
    "alts": {
-    "kalshi": {
-     "ticker": "KXOAIPERSONALAGENT-27JAN01-27JAN01",
-     "title": "OpenAI ships a personal AI agent next year",
-     "url": "https://kalshi.com/markets/KXOAIPERSONALAGENT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 8.33,
+    "polymarket_us": {
+     "ticker": "pmus-2360239",
+     "title": "Anthropic is the third best AI company this December",
+     "url": "https://polymarket.us/event/company3-mnth-2026-12-31?marketSlug=aimrc-company3-mnth-2026-12-31-anthro",
+     "payout": 5.26,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3411731": {
-   "title": "De Beers rough diamond prices stay above 65",
+  "KXQUAKEMEXMONTH-31JAN27-6.0": {
+   "title": "Mexico gets a 6.0 quake in January 2027",
+   "platform": "kalshi",
+   "payout": 6.67,
+   "url": "https://kalshi.com/markets/KXQUAKEMEXMONTH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Climate and Weather",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXQUAKEMEXMONTH-31JAN27-6.0",
+     "title": "Mexico gets a 6.0 quake in January 2027",
+     "url": "https://kalshi.com/markets/KXQUAKEMEXMONTH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 6.67,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXBTCPRICE-130000-27JUL08": {
+   "title": "Bitcoin tops $130,000 by July 2027",
+   "platform": "kalshi",
+   "payout": 14.29,
+   "url": "https://kalshi.com/markets/KXBTCPRICE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Crypto",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXBTCPRICE-130000-27JUL08",
+     "title": "Bitcoin tops $130,000 by July 2027",
+     "url": "https://kalshi.com/markets/KXBTCPRICE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 14.29,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-2714924": {
+   "title": "GTA VI sells 51 million copies by the end of 2026",
    "platform": "polymarket_us",
-   "payout": 10.0,
-   "url": "https://polymarket.us/event/aal-q4dbindex-2027-02-04-above?marketSlug=kpic-aal-q4dbindex-2027-02-04-above-65",
+   "payout": 14.29,
+   "url": "https://polymarket.us/event/ttwo-gta6units-2026-12-31?marketSlug=kpic-ttwo-gta6units-2026-12-31-gte51m",
    "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3411731",
-     "title": "De Beers rough diamond prices stay above 65",
-     "url": "https://polymarket.us/event/aal-q4dbindex-2027-02-04-above?marketSlug=kpic-aal-q4dbindex-2027-02-04-above-65",
-     "payout": 10.0,
+     "ticker": "pmus-2714924",
+     "title": "GTA VI sells 51 million copies by the end of 2026",
+     "url": "https://polymarket.us/event/ttwo-gta6units-2026-12-31?marketSlug=kpic-ttwo-gta6units-2026-12-31-gte51m",
+     "payout": 14.29,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXTRADEDEALCUBA-27-B270101": {
-   "title": "Trump announces a trade deal with Cuba",
+  "KXVHAPRPOTUS-26DEC25-B37.3": {
+   "title": "Trump's approval sits at 37.2 to 37.4 percent on Christmas",
    "platform": "kalshi",
-   "payout": 34.48,
-   "url": "https://kalshi.com/markets/KXTRADEDEALCUBA?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "payout": 33.33,
+   "url": "https://kalshi.com/markets/KXVHAPRPOTUS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Politics",
    "alts": {
     "kalshi": {
-     "ticker": "KXTRADEDEALCUBA-27-B270101",
-     "title": "Trump announces a trade deal with Cuba",
-     "url": "https://kalshi.com/markets/KXTRADEDEALCUBA?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 34.48,
+     "ticker": "KXVHAPRPOTUS-26DEC25-B37.3",
+     "title": "Trump's approval sits at 37.2 to 37.4 percent on Christmas",
+     "url": "https://kalshi.com/markets/KXVHAPRPOTUS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 33.33,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3657205": {
-   "title": "Solana hits $80 by Christmas",
+  "pmus-3227211": {
+   "title": "Solana dips to $20 this month",
    "platform": "polymarket_us",
    "payout": 100.0,
-   "url": "https://polymarket.us/event/sol-hit-h-w-2026-12-25?marketSlug=cpcsol-sol-hit-h-w-2026-12-25-80",
+   "url": "https://polymarket.us/event/sol-hit-l-m-2026-12?marketSlug=cpcsol-sol-hit-l-m-2026-12-20",
    "category": "Crypto",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3657205",
-     "title": "Solana hits $80 by Christmas",
-     "url": "https://polymarket.us/event/sol-hit-h-w-2026-12-25?marketSlug=cpcsol-sol-hit-h-w-2026-12-25-80",
+     "ticker": "pmus-3227211",
+     "title": "Solana dips to $20 this month",
+     "url": "https://polymarket.us/event/sol-hit-l-m-2026-12?marketSlug=cpcsol-sol-hit-l-m-2026-12-20",
      "payout": 100.0,
      "same": true,
      "sim": 1.0

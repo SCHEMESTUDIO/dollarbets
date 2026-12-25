@@ -1,0 +1,597 @@
+{
+  "generated_at": "2026-12-25T02:16:41.526949+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 4,
+    "polymarket_us": 6,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "pmus-1048261",
+      "title": "John Turturro snags a Best Actor nomination",
+      "subtitle": "",
+      "payout": 2.33,
+      "tier": "green",
+      "quip": "the Jesus bowls a 300 and thanks the Academy in a purple jumpsuit",
+      "yes_price": "0.4300",
+      "volume": 0,
+      "category": "Science and Technology",
+      "close_time": "2027-02-05T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/oscars-nom-bstact-2027-01-21?marketSlug=tac-oscars-nom-bstact-2027-01-21-johtur",
+      "platform": "polymarket_us",
+      "score": 33.0,
+      "quip_alts": [
+        {
+          "quip": "the Jesus bowls a 300 and thanks the Academy in a purple jumpsuit",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "i have been telling nobody in particular that Barton Fink was robbed for twenty years",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "about time, Hollywood",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "43 percent of the Academy has actually seen Quiz Show",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "carpet guy asks him about Transformers and he walks directly into moving traffic",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "\"eight-year-olds, dude.\" that's the whole acceptance speech, then he leaves",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "character actor season is open and i am FEASTING",
+          "mode": 3,
+          "score": 3.5
+        },
+        {
+          "quip": "like a 14 seed reaching the Elite Eight with four walk-ons",
+          "mode": 6,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXNFLDEBUT-27CKLUBNIK10-W15W18",
+      "title": "Cade Klubnik makes his first start in December",
+      "subtitle": "Cade Klubnik (2026-27)",
+      "yes_sub_title": "Week 15 to Week 18",
+      "no_sub_title": "Week 15 to Week 18",
+      "payout": 2.56,
+      "tier": "green",
+      "quip": "\"we're evaluating everybody.\" translation: we are four and ten",
+      "yes_price": "0.3900",
+      "volume": 1036.02,
+      "category": "Sports",
+      "close_time": "2027-01-19T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXNFLDEBUT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 89.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "week 15, nineteen degrees, three turnovers, and a city falls in love anyway",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "i will absolutely be streaming a meaningless late December game like a loser",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the annual December audition",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "the Clemson pipeline delivering hope to a franchise that already ordered draft hats",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "39 percent of your season ending in a rookie's hands feels correct",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "nothing announces elimination like a kid taking snaps in week sixteen",
+          "mode": 7,
+          "score": 6.5
+        },
+        {
+          "quip": "rookie quarterback in a snowstorm is the best television we still make",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "\"we're evaluating everybody.\" translation: we are four and ten",
+          "mode": 4,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3541512",
+      "title": "1,550 ships clear the Malacca Strait this week",
+      "subtitle": "",
+      "payout": 2.94,
+      "tier": "green",
+      "quip": "1,550 boats and every one of them is holding the thing you ordered in October",
+      "yes_price": "0.3400",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-01-12T14:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/malacca-week-2026-12-27?marketSlug=stsc-malacca-week-2026-12-27-ge1550",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "i did not wake up today expecting to have a favorite strait",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "1,550 boats and every one of them is holding the thing you ordered in October",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "boats, many of them",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "Bezos lights a small candle each time one clears the channel",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "somewhere a man with binoculars and a spreadsheet is having the day of his life",
+          "mode": 8,
+          "score": 7
+        },
+        {
+          "quip": "i love that the ocean has a traffic report nobody reads",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "like I-95 at Thanksgiving if every car were eleven hundred feet long",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "one guy turns the wheel wrong and your Christmas is simply canceled",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3228130",
+      "title": "Alphabet guides 2027 capex above $375 billion",
+      "subtitle": "",
+      "payout": 5.26,
+      "tier": "yellow",
+      "quip": "this is the Pentagon budget with a search bar on top",
+      "yes_price": "0.1900",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-02-19T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/googl-fy27capexg-2027-02-04-above?marketSlug=kpic-googl-fy27capexg-2027-02-04-above-375b",
+      "platform": "polymarket_us",
+      "score": 40.0,
+      "quip_alts": [
+        {
+          "quip": "i cannot picture $375 billion so i picture a GPU mountain and a sad lake",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "Nevada's water table files for a legal separation",
+          "mode": 1,
+          "score": 6.5
+        },
+        {
+          "quip": "spend it, Sundar",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "$375 billion divided by my salary is a number my calculator just refuses",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "\"we remain disciplined with capital,\" he said, purchasing Ohio",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "Yankees payroll energy if the Yankees were a medium sized nation",
+          "mode": 6,
+          "score": 6
+        },
+        {
+          "quip": "this is the Pentagon budget with a search bar on top",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "i respect any company that treats a quarter trillion like a tip",
+          "mode": 3,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2360239",
+      "title": "Anthropic is the third best AI company this December",
+      "subtitle": "",
+      "payout": 5.26,
+      "tier": "yellow",
+      "quip": "the Memphis Grizzlies of the whole AI bracket",
+      "yes_price": "0.1900",
+      "volume": 0,
+      "category": "Science and Technology",
+      "close_time": "2027-01-14T17:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/company3-mnth-2026-12-31?marketSlug=aimrc-company3-mnth-2026-12-31-anthro",
+      "platform": "polymarket_us",
+      "score": 48.0,
+      "quip_alts": [
+        {
+          "quip": "bronze medal, good posture",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "i pay this thing monthly to tell me my code is beautiful",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "the Memphis Grizzlies of the whole AI bracket",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "safety team celebrates by writing ninety pages about whether celebrating is safe",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "third best, fourth most funding, first in vibes",
+          "mode": 5,
+          "score": 5.5
+        },
+        {
+          "quip": "like Ringo. consistent, beloved, never the headline",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "i can't hate the company that apologizes before it answers",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "somewhere in Mountain View a Gemini engineer smiled very unkindly",
+          "mode": 7,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXQUAKEMEXMONTH-31JAN27-6.0",
+      "title": "Mexico gets a 6.0 quake in January 2027",
+      "subtitle": "Mexico in January 2027 (ET)",
+      "yes_sub_title": "Magnitude of at least 6.0",
+      "no_sub_title": "Magnitude of at least 6.0",
+      "payout": 6.67,
+      "tier": "yellow",
+      "quip": "the alarm goes off and the whole street finishes the taco first",
+      "yes_price": "0.1500",
+      "volume": 28103.0,
+      "category": "Climate and Weather",
+      "close_time": "2027-02-01T04:59:59Z",
+      "url": "https://kalshi.com/markets/KXQUAKEMEXMONTH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 139.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "i still flinch at 2017 footage every time a truck passes my window",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the ground has opinions",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "the alarm goes off and the whole street finishes the taco first",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "San Andreas the movie, except everyone involved handles it with dignity",
+          "mode": 8,
+          "score": 7
+        },
+        {
+          "quip": "a 6.0 is thirty times whatever my upstairs neighbor does at 2am",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "California watching this and feeling quietly, pathetically left out",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "that seismic alert system is the coolest public service on this planet",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "tectonic plates doing their January reorg like everybody else",
+          "mode": 6,
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXBTCPRICE-130000-27JUL08",
+      "title": "Bitcoin tops $130,000 by July 2027",
+      "subtitle": "When will Bitcoin cross $130k?",
+      "yes_sub_title": "By Jul 8, 2027",
+      "no_sub_title": "By Jul 8, 2027",
+      "payout": 14.29,
+      "tier": "orange",
+      "quip": "$14.29 today or $130,000 in eighteen months, only one of those feeds me",
+      "yes_price": "0.0700",
+      "volume": 383337.75,
+      "category": "Crypto",
+      "close_time": "2027-07-08T14:00:00Z",
+      "url": "https://kalshi.com/markets/KXBTCPRICE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 126.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "i have been emotionally pre-registered for this moment since the spring of 2021",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "the Lambo dealership in Miami hires a greeter and a bouncer",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "number go up, eventually",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "$14.29 today or $130,000 in eighteen months, only one of those feeds me",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "like waiting on Half-Life 3 except my rent is somehow involved",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "El Salvador's finance ministry running a victory lap around the building",
+          "mode": 7,
+          "score": 7.5
+        },
+        {
+          "quip": "\"we're still so early.\" he said. in year sixteen",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "rebuilding through the draft for a decade and finally drafting right",
+          "mode": 6,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2714924",
+      "title": "GTA VI sells 51 million copies by the end of 2026",
+      "subtitle": "",
+      "payout": 14.29,
+      "tier": "orange",
+      "quip": "\"it's just a video game,\" he said, having named his daughter Lucia",
+      "yes_price": "0.0700",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/ttwo-gta6units-2026-12-31?marketSlug=kpic-ttwo-gta6units-2026-12-31-gte51m",
+      "platform": "polymarket_us",
+      "score": 50.0,
+      "quip_alts": [
+        {
+          "quip": "51 million people call out sick on the exact same Tuesday",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "i have the day off booked and no plan to tell my boss why",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "productivity, briefly suspended",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "Rockstar ships it and the GDP dips like a federal holiday",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "condolences to every game foolish enough to launch that month",
+          "mode": 7,
+          "score": 7.5
+        },
+        {
+          "quip": "\"it's just a video game,\" he said, having named his daughter Lucia",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "there is not one vehicle in that state i don't want to steal",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "this is Avengers money with a radio station attached",
+          "mode": 8,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXVHAPRPOTUS-26DEC25-B37.3",
+      "title": "Trump's approval sits at 37.2 to 37.4 percent on Christmas",
+      "subtitle": "On Dec 25, 2026",
+      "yes_sub_title": "37.2-37.4%",
+      "no_sub_title": "37.2-37.4%",
+      "payout": 33.33,
+      "tier": "red",
+      "quip": "\"37.4. highest number anybody's ever had. people are calling me about it.\"",
+      "yes_price": "0.0300",
+      "volume": 1655.29,
+      "category": "Politics",
+      "close_time": "2026-12-25T14:59:00Z",
+      "url": "https://kalshi.com/markets/KXVHAPRPOTUS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 126.0,
+      "_specificity": 10,
+      "quip_alts": [
+        {
+          "quip": "two tenths wide. a rounding error wearing a tuxedo",
+          "mode": 5,
+          "score": 6.5
+        },
+        {
+          "quip": "imagine refreshing a polling average on Christmas morning. imagine being me",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "decimals have families too",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "one guy in Ohio changes his mind over ham and ruins my Christmas",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "needle threading normally reserved for Luke and the trench run",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "the pollsters picked this number back in August and you know it",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "\"37.4. highest number anybody's ever had. people are calling me about it.\"",
+          "mode": 4,
+          "score": 9
+        },
+        {
+          "quip": "like calling a free throw percentage to the tenth before the season starts",
+          "mode": 6,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3227211",
+      "title": "Solana dips to $20 this month",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "this is the Panthers trading up for Bryce Young of blockchains",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Crypto",
+      "close_time": "2027-01-01T05:30:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/sol-hit-l-m-2026-12?marketSlug=cpcsol-sol-hit-l-m-2026-12-20",
+      "platform": "polymarket_us",
+      "score": 55.0,
+      "quip_alts": [
+        {
+          "quip": "i would simply buy, says the man who did not buy at eight dollars",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "the validators form a support group in a Discord voice channel",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "$20. dinner money",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "every Solana influencer changing the banner photo at the same second",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "one dollar becomes a hundred, which is also the story of how SOL got there",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "the Icarus thing except the wings were minted as NFTs",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "this is the Panthers trading up for Bryce Young of blockchains",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "honestly twenty dollar SOL would be the most fun thing all month",
+          "mode": 3,
+          "score": 7.5
+        }
+      ]
+    }
+  ]
+}
