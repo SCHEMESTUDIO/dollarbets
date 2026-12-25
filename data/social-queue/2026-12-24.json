@@ -135,10 +135,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-25T06:43:50.582868+00:00",
+          "tweet_id": "2136352198887948494",
+          "reply_tweet_id": "2136352200448188528"
         },
         "telegram_channel": {
           "posted": false,
@@ -149,6 +149,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "30157836",
+        "page": "https://www.pexels.com/photo/winter-cityscape-from-mountain-viewpoint-30157836/",
+        "photographer": "travelers_tw",
+        "license": "Pexels License",
+        "phrases": [
+          "living room christmas lights night",
+          "empty porch snow dusk"
+        ],
+        "tokens": {
+          "input_tokens": 4098,
+          "output_tokens": 30
         }
       }
     }
