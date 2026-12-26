@@ -25,10 +25,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-26T18:22:51.681412+00:00",
+          "tweet_id": "2136890500355346574",
+          "reply_tweet_id": "2136890502179889511"
         },
         "telegram_channel": {
           "posted": false,
@@ -39,6 +39,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "12866948",
+        "page": "https://www.pexels.com/photo/square-18-12866948/",
+        "photographer": "Yusuf P",
+        "license": "Pexels License",
+        "phrases": [
+          "empty server room night",
+          "podium stage dusk"
+        ],
+        "tokens": {
+          "input_tokens": 3640,
+          "output_tokens": 25
         }
       }
     },
