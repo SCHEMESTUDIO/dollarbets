@@ -80,10 +80,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-26T21:01:37.388493+00:00",
+          "tweet_id": "2136930454200873417",
+          "reply_tweet_id": "2136930455605891225"
         },
         "telegram_channel": {
           "posted": false,
@@ -94,6 +94,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "10813370",
+        "page": "https://www.pexels.com/photo/people-walking-on-snow-covered-road-10813370/",
+        "photographer": "Qingju Wen",
+        "license": "Pexels License",
+        "phrases": [
+          "Seattle skyline rain dusk",
+          "hillside houses night fog"
+        ],
+        "tokens": {
+          "input_tokens": 3855,
+          "output_tokens": 33
         }
       }
     },
