@@ -1,0 +1,597 @@
+{
+  "generated_at": "2026-12-26T02:08:17.180399+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 4,
+    "polymarket_us": 6,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "KXFIRSTVETO120-28-27MAR01",
+      "title": "Trump drops his first veto by March next year",
+      "subtitle": "Before Jan 1, 2028",
+      "yes_sub_title": "Before Mar 1, 2027",
+      "no_sub_title": "Before Mar 1, 2027",
+      "payout": 1.59,
+      "tier": "green",
+      "quip": "$1.59 is also what that pen costs at Staples",
+      "yes_price": "0.6300",
+      "volume": 793.94,
+      "category": "Politics",
+      "close_time": "2027-03-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXFIRSTVETO120?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 65.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "the Sharpie gets its own Secret Service detail",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "I still can't name three bills but here I am, locked in",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "\"nobody vetoes like me. they said sir, that's the most beautiful no we've seen\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "$1.59 is also what that pen costs at Staples",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "ink on the desk",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "Schoolhouse Rock skipped the part where the guy is just bored",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "Congress passing anything at all is the actual upset here",
+          "mode": 7,
+          "score": 6
+        },
+        {
+          "quip": "honestly I'm thrilled Congress remembered it's allowed to send him things",
+          "mode": 3,
+          "score": 5
+        }
+      ]
+    },
+    {
+      "ticker": "KXNHLF10G-26DEC26PITCAR-Y",
+      "title": "Penguins or Hurricanes score in the first 10 minutes",
+      "subtitle": "PIT vs CAR (Dec 26)",
+      "yes_sub_title": "Goal in first 10 min",
+      "no_sub_title": "Goal in first 10 min",
+      "payout": 1.61,
+      "tier": "green",
+      "quip": "Carolina fans locating their seats sometime in the second intermission",
+      "yes_price": "0.6200",
+      "volume": 18.76,
+      "category": "Sports",
+      "close_time": "2026-12-29T00:00:00Z",
+      "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 61.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "I will be in the bathroom for it, guaranteed",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "nacho guy hears the horn, returns, claims he saw the whole thing",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "beer still in line",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "ten minutes, 62 cents, one guy already screaming about the power play",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "like Ricky Bobby said, if you ain't first you're last",
+          "mode": 8,
+          "score": 6.5
+        },
+        {
+          "quip": "early goals are the only reason I watch a first period",
+          "mode": 3,
+          "score": 5.5
+        },
+        {
+          "quip": "the hockey version of a 75-yard opening drive on four plays",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "Carolina fans locating their seats sometime in the second intermission",
+          "mode": 7,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3551165",
+      "title": "Seattle's typical home tops $700,000 in December",
+      "subtitle": "",
+      "payout": 2.7,
+      "tier": "green",
+      "quip": "Frasier could not afford Frasier's apartment",
+      "yes_price": "0.3700",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-31T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/seattlezhvi-dec-2027-01-16?marketSlug=hpizlw-seattlezhvi-dec-2027-01-16-gt700k",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "my down payment fund is a Chipotle rewards balance",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "open house line wraps around the Amazon spheres twice",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "$700,000 gets you 1.4 bathrooms and a window facing a crane",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "moss comes standard",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "Portland looking at this like it dodged something",
+          "mode": 7,
+          "score": 7
+        },
+        {
+          "quip": "a 1920s bungalow with knob and tube wiring is still romantic to me",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "Frasier could not afford Frasier's apartment",
+          "mode": 8,
+          "score": 9
+        },
+        {
+          "quip": "I keep saying I'll move there and then I open Zillow",
+          "mode": 6,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3411405",
+      "title": "GTA V wins the Steam Hall of Fame",
+      "subtitle": "",
+      "payout": 3.12,
+      "tier": "yellow",
+      "quip": "Rockstar accepts, thanks the fans, delays GTA VI to 2029",
+      "yes_price": "0.3200",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-17T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/steam-hof-2027-01-02?marketSlug=tac-steam-hof-2027-01-02-grathe",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "I bought this on three consoles and never finished a single heist",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "Rockstar accepts, thanks the fans, delays GTA VI to 2029",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "I have 400 hours in this and have seen maybe a third of the map",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "a game older than the people playing it winning anything is beautiful",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "still waiting on that call from Lamar about the car",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "like Brady going into Canton while still taking snaps",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "\"ah man, here we go again\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "online still a loading screen",
+          "mode": 9,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3751598",
+      "title": "US measles cases top 10,500 this year",
+      "subtitle": "",
+      "payout": 4.17,
+      "tier": "yellow",
+      "quip": "my entire wagon party has measles and we haven't crossed the river",
+      "yes_price": "0.2400",
+      "volume": 0,
+      "category": "Science and Technology",
+      "close_time": "2027-01-15T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/measles-us-2026-12-31?marketSlug=dccc-measles-us-2026-12-31-gt10500",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "I got a booster purely out of spite and it felt incredible",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "a doctor who has never seen measles finally gets to see measles",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "somewhere a wellness influencer is selling a $90 elderberry fix",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "the 1800s are back",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "10,500 cases and exactly zero of them read the study they cite",
+          "mode": 5,
+          "score": 6
+        },
+        {
+          "quip": "my entire wagon party has measles and we haven't crossed the river",
+          "mode": 8,
+          "score": 9
+        },
+        {
+          "quip": "nostalgia is really doing numbers this decade",
+          "mode": 3,
+          "score": 4
+        },
+        {
+          "quip": "like a one-hit wonder from 1962 selling out arenas again",
+          "mode": 6,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2147444",
+      "title": "Oklahoma bans new data centers by 2028",
+      "subtitle": "",
+      "payout": 4.76,
+      "tier": "yellow",
+      "quip": "the servers come sweeping down the plain and straight back out",
+      "yes_price": "0.2100",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2029-01-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/ok-datactrmor?marketSlug=lawec-ok-datactrmor-2028-12-31",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "the GPUs get rerouted to a barn outside Lincoln, Nebraska",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "I did not have Oklahoma as the state that stops the AI boom",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "\"we got wind, we got oil, we ain't got the water for your chatbot\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "Sooners said nope",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "the servers come sweeping down the plain and straight back out",
+          "mode": 8,
+          "score": 9
+        },
+        {
+          "quip": "21 cents says one chatbot drinks more water than Tulsa",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "I never thought I'd be this invested in Oklahoma zoning law",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "Texas builds two more out of pure spite",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXQUAKEMEXMONTH-31JAN27-6.0",
+      "title": "Mexico gets a magnitude 6.0 quake next January",
+      "subtitle": "Mexico in January 2027 (ET)",
+      "yes_sub_title": "Magnitude of at least 6.0",
+      "no_sub_title": "Magnitude of at least 6.0",
+      "payout": 7.69,
+      "tier": "orange",
+      "quip": "the CDMX alarm goes off and everybody finishes the taco first",
+      "yes_price": "0.1300",
+      "volume": 78010.2,
+      "category": "Climate and Weather",
+      "close_time": "2027-02-01T04:59:59Z",
+      "url": "https://kalshi.com/markets/KXQUAKEMEXMONTH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 141.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "I'd like one month where the ground stays where I left it",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "the CDMX alarm goes off and everybody finishes the taco first",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "ground's been quiet lately",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "a 7.69 payout on a 6.0 and I feel strange about all of it",
+          "mode": 5,
+          "score": 5.5
+        },
+        {
+          "quip": "the floor is lava, except the floor is also the lava",
+          "mode": 8,
+          "score": 7
+        },
+        {
+          "quip": "Mexico City's quake alarm is the finest public service on this planet",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "California watching this like it's a sneak preview screening",
+          "mode": 7,
+          "score": 7.5
+        },
+        {
+          "quip": "a 6.0 down there is a Tuesday rain delay",
+          "mode": 6,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2863549",
+      "title": "Milo J wins Best Latin Song at the Grammys",
+      "subtitle": "",
+      "payout": 11.11,
+      "tier": "orange",
+      "quip": "speech is entirely in Spanish and the camera cuts to Jack Black",
+      "yes_price": "0.0900",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-22T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/grammys-bls-2027-02-07?marketSlug=tac-grammys-bls-2027-02-07-nino",
+      "platform": "polymarket_us",
+      "score": 53.0,
+      "quip_alts": [
+        {
+          "quip": "I'm going to act like this was on repeat all year",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "speech is entirely in Spanish and the camera cuts to Jack Black",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "Argentina stays undefeated",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "a teenager from Buenos Aires outsinging everybody is great for all of us",
+          "mode": 3,
+          "score": 4.5
+        },
+        {
+          "quip": "like a mid-major kid going first overall in June",
+          "mode": 6,
+          "score": 7.5
+        },
+        {
+          "quip": "an $11 payout and a Grammy, both beat my Spotify Wrapped",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "your tia knew this song eight months before you did",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "Bad Bunny can sit one out, he'll survive",
+          "mode": 7,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "KXMODELHIGH-27-1550-CLAU",
+      "title": "Claude is first to hit 1550 on Text Arena",
+      "subtitle": "Before 2027",
+      "yes_sub_title": "Claude",
+      "no_sub_title": "Claude",
+      "payout": 50.0,
+      "tier": "red",
+      "quip": "\"I appreciate you sharing that. Unfortunately I'm not comfortable winning\"",
+      "yes_price": "0.0200",
+      "volume": 230030.49,
+      "category": "Science and Technology",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 126.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "Claude is the one I apologize to, that has to count for something",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "\"I appreciate you sharing that. Unfortunately I'm not comfortable winning\"",
+          "mode": 4,
+          "score": 9
+        },
+        {
+          "quip": "the polite one wins",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "50 to 1 on the model that won't write my cover letter",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "Rudy gets in for one snap and the whole stadium loses it",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "always root for the anxious one",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "Anthropic posts a blog about why winning is ethically complicated",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "somewhere a Grok engineer is quietly deleting his account",
+          "mode": 7,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-287331",
+      "title": "Saturn Return lands a Best Picture nomination",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "the Academy cannot resist a movie about turning thirty and crying",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-15T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/oscars-nom-2027-01-31-bestpic?marketSlug=tac-oscars-nom-2027-01-31-bestpic-satret",
+      "platform": "polymarket_us",
+      "score": 43.0,
+      "quip_alts": [
+        {
+          "quip": "I have never heard of this movie and that is on me",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "A24 buys the rights by 9am and reissues the poster",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "Letterboxd is already furious",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "a hundred bucks on a film nobody in my theater saw",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "the poster is a chair, a sunbeam, and one small bird",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "give me the weird quiet one every single year, please",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "the Academy cannot resist a movie about turning thirty and crying",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "like a 16 seed somehow getting a first round bye",
+          "mode": 6,
+          "score": 7.5
+        }
+      ]
+    }
+  ]
+}

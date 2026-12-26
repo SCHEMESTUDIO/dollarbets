@@ -1,0 +1,436 @@
+{
+  "generated_at": "2026-12-26T02:08:57.080470+00:00",
+  "board_type": "combo-meal",
+  "board_name": "the combo meal",
+  "market_count": 10,
+  "source": "odds_api",
+  "tier_mix": {
+    "green": 10
+  },
+  "sport_mix": {
+    "Multi": 8,
+    "NHL": 2
+  },
+  "board": [
+    {
+      "ticker": "PARLAY-738B2E8A",
+      "title": "UCLA Bruins wins + Jacksonville Jaguars wins",
+      "payout": 2.18,
+      "tier": "green",
+      "quip": "clock in, cash out",
+      "yes_price": "0.46",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52388-4929052-8296731&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "SMU Mustangs @ UCLA Bruins + Jacksonville Jaguars @ Dallas Cowboys",
+      "market_type": "2-leg parlay",
+      "american_odds": 118,
+      "implied_probability": 0.458,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "SMU Mustangs @ UCLA Bruins",
+          "pick": "UCLA Bruins wins",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52388-4929052-8296731&type=Single",
+          "commence_time": "2026-12-31T19:00:00Z"
+        },
+        {
+          "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
+          "pick": "Jacksonville Jaguars wins",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44130-3451402-5411479&type=Single",
+          "commence_time": "2026-12-28T01:20:00Z"
+        }
+      ],
+      "close_time": "2026-12-28T01:20:00Z"
+    },
+    {
+      "ticker": "PARLAY-FC826332",
+      "title": "UCLA Bruins wins + Detroit Red Wings +1.5",
+      "payout": 2.18,
+      "tier": "green",
+      "quip": "like taking candy from a vending machine",
+      "yes_price": "0.46",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52388-4929052-8296731&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "SMU Mustangs @ UCLA Bruins + Detroit Red Wings @ Nashville Predators",
+      "market_type": "2-leg parlay",
+      "american_odds": 118,
+      "implied_probability": 0.458,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "SMU Mustangs @ UCLA Bruins",
+          "pick": "UCLA Bruins wins",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52388-4929052-8296731&type=Single",
+          "commence_time": "2026-12-31T19:00:00Z"
+        },
+        {
+          "matchup": "Detroit Red Wings @ Nashville Predators",
+          "pick": "Detroit Red Wings +1.5",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20181294-1586078022-2371240010&type=Single",
+          "commence_time": "2026-12-27T00:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-AA4AFF18",
+      "title": "Jacksonville Jaguars wins + Detroit Red Wings +1.5",
+      "payout": 2.18,
+      "tier": "green",
+      "quip": "no surprises here",
+      "yes_price": "0.46",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44130-3451402-5411479&type=Single",
+      "sport": "americanfootball_nfl",
+      "sport_display": "Multi",
+      "matchup": "Jacksonville Jaguars @ Dallas Cowboys + Detroit Red Wings @ Nashville Predators",
+      "market_type": "2-leg parlay",
+      "american_odds": 118,
+      "implied_probability": 0.458,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
+          "pick": "Jacksonville Jaguars wins",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44130-3451402-5411479&type=Single",
+          "commence_time": "2026-12-28T01:20:00Z"
+        },
+        {
+          "matchup": "Detroit Red Wings @ Nashville Predators",
+          "pick": "Detroit Red Wings +1.5",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20181294-1586078022-2371240010&type=Single",
+          "commence_time": "2026-12-27T00:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-3CF81A74",
+      "title": "Minnesota Wild wins + UCLA Bruins wins",
+      "payout": 2.21,
+      "tier": "green",
+      "quip": "the fundamentals",
+      "yes_price": "0.45",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20181295-1586078169-2371240490&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Winnipeg Jets @ Minnesota Wild + SMU Mustangs @ UCLA Bruins",
+      "market_type": "2-leg parlay",
+      "american_odds": 121,
+      "implied_probability": 0.452,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Winnipeg Jets @ Minnesota Wild",
+          "pick": "Minnesota Wild wins",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20181295-1586078169-2371240490&type=Single",
+          "commence_time": "2026-12-27T00:00:00Z"
+        },
+        {
+          "matchup": "SMU Mustangs @ UCLA Bruins",
+          "pick": "UCLA Bruins wins",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52388-4929052-8296731&type=Single",
+          "commence_time": "2026-12-31T19:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-05726157",
+      "title": "Minnesota Wild wins + Jacksonville Jaguars wins",
+      "payout": 2.21,
+      "tier": "green",
+      "quip": "bread and butter",
+      "yes_price": "0.45",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20181295-1586078169-2371240490&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Winnipeg Jets @ Minnesota Wild + Jacksonville Jaguars @ Dallas Cowboys",
+      "market_type": "2-leg parlay",
+      "american_odds": 121,
+      "implied_probability": 0.452,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Winnipeg Jets @ Minnesota Wild",
+          "pick": "Minnesota Wild wins",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20181295-1586078169-2371240490&type=Single",
+          "commence_time": "2026-12-27T00:00:00Z"
+        },
+        {
+          "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
+          "pick": "Jacksonville Jaguars wins",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44130-3451402-5411479&type=Single",
+          "commence_time": "2026-12-28T01:20:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-126B70B0",
+      "title": "Minnesota Wild wins + Detroit Red Wings +1.5",
+      "payout": 2.21,
+      "tier": "green",
+      "quip": "the safe bet",
+      "yes_price": "0.45",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20181295-1586078169-2371240490&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "NHL",
+      "matchup": "Winnipeg Jets @ Minnesota Wild + Detroit Red Wings @ Nashville Predators",
+      "market_type": "2-leg parlay",
+      "american_odds": 121,
+      "implied_probability": 0.452,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Winnipeg Jets @ Minnesota Wild",
+          "pick": "Minnesota Wild wins",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20181295-1586078169-2371240490&type=Single",
+          "commence_time": "2026-12-27T00:00:00Z"
+        },
+        {
+          "matchup": "Detroit Red Wings @ Nashville Predators",
+          "pick": "Detroit Red Wings +1.5",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20181294-1586078022-2371240010&type=Single",
+          "commence_time": "2026-12-27T00:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-7BF1F6E7",
+      "title": "Montr\u00e9al Canadiens wins + UCLA Bruins wins",
+      "payout": 2.25,
+      "tier": "green",
+      "quip": "business as usual",
+      "yes_price": "0.44",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20181292-1586077716-2371239026&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Toronto Maple Leafs @ Montr\u00e9al Canadiens + SMU Mustangs @ UCLA Bruins",
+      "market_type": "2-leg parlay",
+      "american_odds": 125,
+      "implied_probability": 0.443,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Toronto Maple Leafs @ Montr\u00e9al Canadiens",
+          "pick": "Montr\u00e9al Canadiens wins",
+          "odds": -190,
+          "implied_prob": "66%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20181292-1586077716-2371239026&type=Single",
+          "commence_time": "2026-12-27T00:00:00Z"
+        },
+        {
+          "matchup": "SMU Mustangs @ UCLA Bruins",
+          "pick": "UCLA Bruins wins",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52388-4929052-8296731&type=Single",
+          "commence_time": "2026-12-31T19:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-3D2CB35E",
+      "title": "Montr\u00e9al Canadiens wins + Jacksonville Jaguars wins",
+      "payout": 2.25,
+      "tier": "green",
+      "quip": "as sure as gravity",
+      "yes_price": "0.44",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20181292-1586077716-2371239026&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Toronto Maple Leafs @ Montr\u00e9al Canadiens + Jacksonville Jaguars @ Dallas Cowboys",
+      "market_type": "2-leg parlay",
+      "american_odds": 125,
+      "implied_probability": 0.443,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Toronto Maple Leafs @ Montr\u00e9al Canadiens",
+          "pick": "Montr\u00e9al Canadiens wins",
+          "odds": -190,
+          "implied_prob": "66%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20181292-1586077716-2371239026&type=Single",
+          "commence_time": "2026-12-27T00:00:00Z"
+        },
+        {
+          "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
+          "pick": "Jacksonville Jaguars wins",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44130-3451402-5411479&type=Single",
+          "commence_time": "2026-12-28T01:20:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-5E8D324B",
+      "title": "Montr\u00e9al Canadiens wins + Detroit Red Wings +1.5",
+      "payout": 2.25,
+      "tier": "green",
+      "quip": "another day at the office",
+      "yes_price": "0.44",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20181292-1586077716-2371239026&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "NHL",
+      "matchup": "Toronto Maple Leafs @ Montr\u00e9al Canadiens + Detroit Red Wings @ Nashville Predators",
+      "market_type": "2-leg parlay",
+      "american_odds": 125,
+      "implied_probability": 0.443,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Toronto Maple Leafs @ Montr\u00e9al Canadiens",
+          "pick": "Montr\u00e9al Canadiens wins",
+          "odds": -190,
+          "implied_prob": "66%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20181292-1586077716-2371239026&type=Single",
+          "commence_time": "2026-12-27T00:00:00Z"
+        },
+        {
+          "matchup": "Detroit Red Wings @ Nashville Predators",
+          "pick": "Detroit Red Wings +1.5",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20181294-1586078022-2371240010&type=Single",
+          "commence_time": "2026-12-27T00:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T00:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-992AC4BA",
+      "title": "Washington Capitals wins + UCLA Bruins wins",
+      "payout": 2.25,
+      "tier": "green",
+      "quip": "routine maintenance",
+      "yes_price": "0.44",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20180810-1586048564-2371146789&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Columbus Blue Jackets @ Washington Capitals + SMU Mustangs @ UCLA Bruins",
+      "market_type": "2-leg parlay",
+      "american_odds": 125,
+      "implied_probability": 0.443,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Columbus Blue Jackets @ Washington Capitals",
+          "pick": "Washington Capitals wins",
+          "odds": -190,
+          "implied_prob": "66%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180810-1586048564-2371146789&type=Single",
+          "commence_time": "2026-12-27T01:00:00Z"
+        },
+        {
+          "matchup": "SMU Mustangs @ UCLA Bruins",
+          "pick": "UCLA Bruins wins",
+          "odds": -210,
+          "implied_prob": "68%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52388-4929052-8296731&type=Single",
+          "commence_time": "2026-12-31T19:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T01:00:00Z"
+    }
+  ]
+}

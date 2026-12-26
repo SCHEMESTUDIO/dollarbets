@@ -1,170 +1,186 @@
 {
- "generated_at": "2026-12-25T02:16:41.526376+00:00",
+ "generated_at": "2026-12-26T02:08:17.179792+00:00",
  "markets": {
-  "pmus-1048261": {
-   "title": "John Turturro snags a Best Actor nomination",
-   "platform": "polymarket_us",
-   "payout": 2.33,
-   "url": "https://polymarket.us/event/oscars-nom-bstact-2027-01-21?marketSlug=tac-oscars-nom-bstact-2027-01-21-johtur",
-   "category": "Science and Technology",
+  "KXFIRSTVETO120-28-27MAR01": {
+   "title": "Trump drops his first veto by March next year",
+   "platform": "kalshi",
+   "payout": 1.59,
+   "url": "https://kalshi.com/markets/KXFIRSTVETO120?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Politics",
    "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-1048261",
-     "title": "John Turturro snags a Best Actor nomination",
-     "url": "https://polymarket.us/event/oscars-nom-bstact-2027-01-21?marketSlug=tac-oscars-nom-bstact-2027-01-21-johtur",
-     "payout": 2.33,
+    "kalshi": {
+     "ticker": "KXFIRSTVETO120-28-27MAR01",
+     "title": "Trump drops his first veto by March next year",
+     "url": "https://kalshi.com/markets/KXFIRSTVETO120?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 1.59,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXNFLDEBUT-27CKLUBNIK10-W15W18": {
-   "title": "Cade Klubnik makes his first start in December",
+  "KXNHLF10G-26DEC26PITCAR-Y": {
+   "title": "Penguins or Hurricanes score in the first 10 minutes",
    "platform": "kalshi",
-   "payout": 2.56,
-   "url": "https://kalshi.com/markets/KXNFLDEBUT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "payout": 1.61,
+   "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Sports",
    "alts": {
     "kalshi": {
-     "ticker": "KXNFLDEBUT-27CKLUBNIK10-W15W18",
-     "title": "Cade Klubnik makes his first start in December",
-     "url": "https://kalshi.com/markets/KXNFLDEBUT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 2.56,
+     "ticker": "KXNHLF10G-26DEC26PITCAR-Y",
+     "title": "Penguins or Hurricanes score in the first 10 minutes",
+     "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 1.61,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3541512": {
-   "title": "1,550 ships clear the Malacca Strait this week",
+  "pmus-3551165": {
+   "title": "Seattle's typical home tops $700,000 in December",
    "platform": "polymarket_us",
-   "payout": 2.94,
-   "url": "https://polymarket.us/event/malacca-week-2026-12-27?marketSlug=stsc-malacca-week-2026-12-27-ge1550",
-   "category": "World",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3541512",
-     "title": "1,550 ships clear the Malacca Strait this week",
-     "url": "https://polymarket.us/event/malacca-week-2026-12-27?marketSlug=stsc-malacca-week-2026-12-27-ge1550",
-     "payout": 2.94,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3228130": {
-   "title": "Alphabet guides 2027 capex above $375 billion",
-   "platform": "polymarket_us",
-   "payout": 5.26,
-   "url": "https://polymarket.us/event/googl-fy27capexg-2027-02-04-above?marketSlug=kpic-googl-fy27capexg-2027-02-04-above-375b",
+   "payout": 2.7,
+   "url": "https://polymarket.us/event/seattlezhvi-dec-2027-01-16?marketSlug=hpizlw-seattlezhvi-dec-2027-01-16-gt700k",
    "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3228130",
-     "title": "Alphabet guides 2027 capex above $375 billion",
-     "url": "https://polymarket.us/event/googl-fy27capexg-2027-02-04-above?marketSlug=kpic-googl-fy27capexg-2027-02-04-above-375b",
-     "payout": 5.26,
+     "ticker": "pmus-3551165",
+     "title": "Seattle's typical home tops $700,000 in December",
+     "url": "https://polymarket.us/event/seattlezhvi-dec-2027-01-16?marketSlug=hpizlw-seattlezhvi-dec-2027-01-16-gt700k",
+     "payout": 2.7,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-2360239": {
-   "title": "Anthropic is the third best AI company this December",
+  "pmus-3411405": {
+   "title": "GTA V wins the Steam Hall of Fame",
    "platform": "polymarket_us",
-   "payout": 5.26,
-   "url": "https://polymarket.us/event/company3-mnth-2026-12-31?marketSlug=aimrc-company3-mnth-2026-12-31-anthro",
+   "payout": 3.12,
+   "url": "https://polymarket.us/event/steam-hof-2027-01-02?marketSlug=tac-steam-hof-2027-01-02-grathe",
+   "category": "Other",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-3411405",
+     "title": "GTA V wins the Steam Hall of Fame",
+     "url": "https://polymarket.us/event/steam-hof-2027-01-02?marketSlug=tac-steam-hof-2027-01-02-grathe",
+     "payout": 3.12,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-3751598": {
+   "title": "US measles cases top 10,500 this year",
+   "platform": "polymarket_us",
+   "payout": 4.17,
+   "url": "https://polymarket.us/event/measles-us-2026-12-31?marketSlug=dccc-measles-us-2026-12-31-gt10500",
    "category": "Science and Technology",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-2360239",
-     "title": "Anthropic is the third best AI company this December",
-     "url": "https://polymarket.us/event/company3-mnth-2026-12-31?marketSlug=aimrc-company3-mnth-2026-12-31-anthro",
-     "payout": 5.26,
+     "ticker": "pmus-3751598",
+     "title": "US measles cases top 10,500 this year",
+     "url": "https://polymarket.us/event/measles-us-2026-12-31?marketSlug=dccc-measles-us-2026-12-31-gt10500",
+     "payout": 4.17,
      "same": true,
      "sim": 1.0
+    },
+    "kalshi": {
+     "ticker": "KXMEASLES-27-30000",
+     "title": "Measles cases in 2027?",
+     "url": "https://kalshi.com/markets/KXMEASLES?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 5.88,
+     "same": false,
+     "sim": 0.5
+    }
+   }
+  },
+  "pmus-2147444": {
+   "title": "Oklahoma bans new data centers by 2028",
+   "platform": "polymarket_us",
+   "payout": 4.76,
+   "url": "https://polymarket.us/event/ok-datactrmor?marketSlug=lawec-ok-datactrmor-2028-12-31",
+   "category": "World",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-2147444",
+     "title": "Oklahoma bans new data centers by 2028",
+     "url": "https://polymarket.us/event/ok-datactrmor?marketSlug=lawec-ok-datactrmor-2028-12-31",
+     "payout": 4.76,
+     "same": true,
+     "sim": 1.0
+    },
+    "kalshi": {
+     "ticker": "KXNYDATACENTERS-27DEC31-T180",
+     "title": "Number of data centers in New York in 2027?",
+     "url": "https://kalshi.com/markets/KXNYDATACENTERS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 25.0,
+     "same": false,
+     "sim": 0.43
     }
    }
   },
   "KXQUAKEMEXMONTH-31JAN27-6.0": {
-   "title": "Mexico gets a 6.0 quake in January 2027",
+   "title": "Mexico gets a magnitude 6.0 quake next January",
    "platform": "kalshi",
-   "payout": 6.67,
+   "payout": 7.69,
    "url": "https://kalshi.com/markets/KXQUAKEMEXMONTH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Climate and Weather",
    "alts": {
     "kalshi": {
      "ticker": "KXQUAKEMEXMONTH-31JAN27-6.0",
-     "title": "Mexico gets a 6.0 quake in January 2027",
+     "title": "Mexico gets a magnitude 6.0 quake next January",
      "url": "https://kalshi.com/markets/KXQUAKEMEXMONTH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 6.67,
+     "payout": 7.69,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXBTCPRICE-130000-27JUL08": {
-   "title": "Bitcoin tops $130,000 by July 2027",
-   "platform": "kalshi",
-   "payout": 14.29,
-   "url": "https://kalshi.com/markets/KXBTCPRICE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Crypto",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXBTCPRICE-130000-27JUL08",
-     "title": "Bitcoin tops $130,000 by July 2027",
-     "url": "https://kalshi.com/markets/KXBTCPRICE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 14.29,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-2714924": {
-   "title": "GTA VI sells 51 million copies by the end of 2026",
+  "pmus-2863549": {
+   "title": "Milo J wins Best Latin Song at the Grammys",
    "platform": "polymarket_us",
-   "payout": 14.29,
-   "url": "https://polymarket.us/event/ttwo-gta6units-2026-12-31?marketSlug=kpic-ttwo-gta6units-2026-12-31-gte51m",
-   "category": "Other",
+   "payout": 11.11,
+   "url": "https://polymarket.us/event/grammys-bls-2027-02-07?marketSlug=tac-grammys-bls-2027-02-07-nino",
+   "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-2714924",
-     "title": "GTA VI sells 51 million copies by the end of 2026",
-     "url": "https://polymarket.us/event/ttwo-gta6units-2026-12-31?marketSlug=kpic-ttwo-gta6units-2026-12-31-gte51m",
-     "payout": 14.29,
+     "ticker": "pmus-2863549",
+     "title": "Milo J wins Best Latin Song at the Grammys",
+     "url": "https://polymarket.us/event/grammys-bls-2027-02-07?marketSlug=tac-grammys-bls-2027-02-07-nino",
+     "payout": 11.11,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXVHAPRPOTUS-26DEC25-B37.3": {
-   "title": "Trump's approval sits at 37.2 to 37.4 percent on Christmas",
+  "KXMODELHIGH-27-1550-CLAU": {
+   "title": "Claude is first to hit 1550 on Text Arena",
    "platform": "kalshi",
-   "payout": 33.33,
-   "url": "https://kalshi.com/markets/KXVHAPRPOTUS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Politics",
+   "payout": 50.0,
+   "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Science and Technology",
    "alts": {
     "kalshi": {
-     "ticker": "KXVHAPRPOTUS-26DEC25-B37.3",
-     "title": "Trump's approval sits at 37.2 to 37.4 percent on Christmas",
-     "url": "https://kalshi.com/markets/KXVHAPRPOTUS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 33.33,
+     "ticker": "KXMODELHIGH-27-1550-CLAU",
+     "title": "Claude is first to hit 1550 on Text Arena",
+     "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 50.0,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3227211": {
-   "title": "Solana dips to $20 this month",
+  "pmus-287331": {
+   "title": "Saturn Return lands a Best Picture nomination",
    "platform": "polymarket_us",
    "payout": 100.0,
-   "url": "https://polymarket.us/event/sol-hit-l-m-2026-12?marketSlug=cpcsol-sol-hit-l-m-2026-12-20",
-   "category": "Crypto",
+   "url": "https://polymarket.us/event/oscars-nom-2027-01-31-bestpic?marketSlug=tac-oscars-nom-2027-01-31-bestpic-satret",
+   "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3227211",
-     "title": "Solana dips to $20 this month",
-     "url": "https://polymarket.us/event/sol-hit-l-m-2026-12?marketSlug=cpcsol-sol-hit-l-m-2026-12-20",
+     "ticker": "pmus-287331",
+     "title": "Saturn Return lands a Best Picture nomination",
+     "url": "https://polymarket.us/event/oscars-nom-2027-01-31-bestpic?marketSlug=tac-oscars-nom-2027-01-31-bestpic-satret",
      "payout": 100.0,
      "same": true,
      "sim": 1.0
