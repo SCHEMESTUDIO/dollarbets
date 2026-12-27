@@ -80,10 +80,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-27T21:32:02.004426+00:00",
+          "tweet_id": "2137300494947127696",
+          "reply_tweet_id": "2137300496687751477"
         },
         "telegram_channel": {
           "posted": false,
@@ -94,6 +94,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "33418890",
+        "page": "https://www.pexels.com/photo/electric-guitarist-in-vibrant-neon-lighting-33418890/",
+        "photographer": "\u0110\u1ee9c Trung \u0110\u00e0o",
+        "license": "Pexels License",
+        "phrases": [
+          "empty stadium field night lights",
+          "microphone stand dark stage"
+        ],
+        "tokens": {
+          "input_tokens": 3617,
+          "output_tokens": 31
         }
       }
     },
