@@ -1,186 +1,194 @@
 {
- "generated_at": "2026-12-26T02:08:17.179792+00:00",
+ "generated_at": "2026-12-27T01:17:19.872211+00:00",
  "markets": {
-  "KXFIRSTVETO120-28-27MAR01": {
-   "title": "Trump drops his first veto by March next year",
-   "platform": "kalshi",
-   "payout": 1.59,
-   "url": "https://kalshi.com/markets/KXFIRSTVETO120?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Politics",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXFIRSTVETO120-28-27MAR01",
-     "title": "Trump drops his first veto by March next year",
-     "url": "https://kalshi.com/markets/KXFIRSTVETO120?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 1.59,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXNHLF10G-26DEC26PITCAR-Y": {
-   "title": "Penguins or Hurricanes score in the first 10 minutes",
-   "platform": "kalshi",
-   "payout": 1.61,
-   "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Sports",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXNHLF10G-26DEC26PITCAR-Y",
-     "title": "Penguins or Hurricanes score in the first 10 minutes",
-     "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 1.61,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3551165": {
-   "title": "Seattle's typical home tops $700,000 in December",
+  "pmus-916563": {
+   "title": "Congress passes an AI safety bill by 2027",
    "platform": "polymarket_us",
-   "payout": 2.7,
-   "url": "https://polymarket.us/event/seattlezhvi-dec-2027-01-16?marketSlug=hpizlw-seattlezhvi-dec-2027-01-16-gt700k",
-   "category": "Other",
+   "payout": 2.04,
+   "url": "https://polymarket.us/event/usleg-aisfty?marketSlug=lawec-usleg-aisfty-2027-06-30",
+   "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3551165",
-     "title": "Seattle's typical home tops $700,000 in December",
-     "url": "https://polymarket.us/event/seattlezhvi-dec-2027-01-16?marketSlug=hpizlw-seattlezhvi-dec-2027-01-16-gt700k",
-     "payout": 2.7,
+     "ticker": "pmus-916563",
+     "title": "Congress passes an AI safety bill by 2027",
+     "url": "https://polymarket.us/event/usleg-aisfty?marketSlug=lawec-usleg-aisfty-2027-06-30",
+     "payout": 2.04,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3411405": {
-   "title": "GTA V wins the Steam Hall of Fame",
+  "pmus-3312465": {
+   "title": "Jay-Z plays Izzo at the Big Game halftime",
    "platform": "polymarket_us",
-   "payout": 3.12,
-   "url": "https://polymarket.us/event/steam-hof-2027-01-02?marketSlug=tac-steam-hof-2027-01-02-grathe",
-   "category": "Other",
+   "payout": 2.44,
+   "url": "https://polymarket.us/event/biggame-setlist-2027-02-14?marketSlug=sbhscd-biggame-setlist-2027-02-14-izzhov",
+   "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3411405",
-     "title": "GTA V wins the Steam Hall of Fame",
-     "url": "https://polymarket.us/event/steam-hof-2027-01-02?marketSlug=tac-steam-hof-2027-01-02-grathe",
-     "payout": 3.12,
+     "ticker": "pmus-3312465",
+     "title": "Jay-Z plays Izzo at the Big Game halftime",
+     "url": "https://polymarket.us/event/biggame-setlist-2027-02-14?marketSlug=sbhscd-biggame-setlist-2027-02-14-izzhov",
+     "payout": 2.44,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3751598": {
-   "title": "US measles cases top 10,500 this year",
+  "pmus-1131752": {
+   "title": "Alphabet launches its own stablecoin next year",
+   "platform": "polymarket_us",
+   "payout": 2.5,
+   "url": "https://polymarket.us/event/mag7-stablecoin-2026-12-31?marketSlug=tklc-mag7-stablecoin-2026-12-31-alphab",
+   "category": "Crypto",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-1131752",
+     "title": "Alphabet launches its own stablecoin next year",
+     "url": "https://polymarket.us/event/mag7-stablecoin-2026-12-31?marketSlug=tklc-mag7-stablecoin-2026-12-31-alphab",
+     "payout": 2.5,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXEWRSNOWM-27JAN-12": {
+   "title": "Newark gets over a foot of snow in January",
+   "platform": "kalshi",
+   "payout": 3.03,
+   "url": "https://kalshi.com/markets/KXEWRSNOWM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Climate and Weather",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXEWRSNOWM-27JAN-12",
+     "title": "Newark gets over a foot of snow in January",
+     "url": "https://kalshi.com/markets/KXEWRSNOWM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 3.03,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-1464583": {
+   "title": "RAYE wins Best Pop Solo Performance",
+   "platform": "polymarket_us",
+   "payout": 3.85,
+   "url": "https://polymarket.us/event/grammys-bpsp-2027-02-07?marketSlug=tac-grammys-bpsp-2027-02-07-wheis",
+   "category": "Entertainment",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-1464583",
+     "title": "RAYE wins Best Pop Solo Performance",
+     "url": "https://polymarket.us/event/grammys-bpsp-2027-02-07?marketSlug=tac-grammys-bpsp-2027-02-07-wheis",
+     "payout": 3.85,
+     "same": true,
+     "sim": 1.0
+    },
+    "kalshi": {
+     "ticker": "KXGRAMMY-BPSP69-TIE",
+     "title": "Grammy Winner \u00b7 Best Pop Solo Performance",
+     "url": "https://kalshi.com/markets/KXGRAMMY?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 50.0,
+     "same": false,
+     "sim": 0.44
+    }
+   }
+  },
+  "pmus-3118254": {
+   "title": "Alaska diesel tops $5.30 a gallon this month",
    "platform": "polymarket_us",
    "payout": 4.17,
-   "url": "https://polymarket.us/event/measles-us-2026-12-31?marketSlug=dccc-measles-us-2026-12-31-gt10500",
-   "category": "Science and Technology",
+   "url": "https://polymarket.us/event/akdsl-month-2026-12-31?marketSlug=aaagaspc-akdsl-month-2026-12-31-gt5pt3000",
+   "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3751598",
-     "title": "US measles cases top 10,500 this year",
-     "url": "https://polymarket.us/event/measles-us-2026-12-31?marketSlug=dccc-measles-us-2026-12-31-gt10500",
+     "ticker": "pmus-3118254",
+     "title": "Alaska diesel tops $5.30 a gallon this month",
+     "url": "https://polymarket.us/event/akdsl-month-2026-12-31?marketSlug=aaagaspc-akdsl-month-2026-12-31-gt5pt3000",
      "payout": 4.17,
      "same": true,
      "sim": 1.0
     },
     "kalshi": {
-     "ticker": "KXMEASLES-27-30000",
-     "title": "Measles cases in 2027?",
-     "url": "https://kalshi.com/markets/KXMEASLES?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 5.88,
+     "ticker": "KXDIESELMONAK-26DEC31-T6.5000",
+     "title": "Alaska diesel prices in Dec 2026",
+     "url": "https://kalshi.com/markets/KXDIESELMONAK?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 10.0,
      "same": false,
-     "sim": 0.5
+     "sim": 0.4
     }
    }
   },
-  "pmus-2147444": {
-   "title": "Oklahoma bans new data centers by 2028",
-   "platform": "polymarket_us",
-   "payout": 4.76,
-   "url": "https://polymarket.us/event/ok-datactrmor?marketSlug=lawec-ok-datactrmor-2028-12-31",
-   "category": "World",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2147444",
-     "title": "Oklahoma bans new data centers by 2028",
-     "url": "https://polymarket.us/event/ok-datactrmor?marketSlug=lawec-ok-datactrmor-2028-12-31",
-     "payout": 4.76,
-     "same": true,
-     "sim": 1.0
-    },
-    "kalshi": {
-     "ticker": "KXNYDATACENTERS-27DEC31-T180",
-     "title": "Number of data centers in New York in 2027?",
-     "url": "https://kalshi.com/markets/KXNYDATACENTERS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 25.0,
-     "same": false,
-     "sim": 0.43
-    }
-   }
-  },
-  "KXQUAKEMEXMONTH-31JAN27-6.0": {
-   "title": "Mexico gets a magnitude 6.0 quake next January",
+  "KXMODELHIGH-27-1550-CHAT": {
+   "title": "ChatGPT hits 1550 on Text Arena first",
    "platform": "kalshi",
    "payout": 7.69,
-   "url": "https://kalshi.com/markets/KXQUAKEMEXMONTH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Climate and Weather",
+   "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Science and Technology",
    "alts": {
     "kalshi": {
-     "ticker": "KXQUAKEMEXMONTH-31JAN27-6.0",
-     "title": "Mexico gets a magnitude 6.0 quake next January",
-     "url": "https://kalshi.com/markets/KXQUAKEMEXMONTH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "ticker": "KXMODELHIGH-27-1550-CHAT",
+     "title": "ChatGPT hits 1550 on Text Arena first",
+     "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
      "payout": 7.69,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-2863549": {
-   "title": "Milo J wins Best Latin Song at the Grammys",
-   "platform": "polymarket_us",
-   "payout": 11.11,
-   "url": "https://polymarket.us/event/grammys-bls-2027-02-07?marketSlug=tac-grammys-bls-2027-02-07-nino",
-   "category": "Entertainment",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2863549",
-     "title": "Milo J wins Best Latin Song at the Grammys",
-     "url": "https://polymarket.us/event/grammys-bls-2027-02-07?marketSlug=tac-grammys-bls-2027-02-07-nino",
-     "payout": 11.11,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXMODELHIGH-27-1550-CLAU": {
-   "title": "Claude is first to hit 1550 on Text Arena",
+  "KXSPACEXSTARSHIP-17-27FEB01": {
+   "title": "SpaceX launches another Starship before next February",
    "platform": "kalshi",
-   "payout": 50.0,
-   "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "payout": 8.33,
+   "url": "https://kalshi.com/markets/KXSPACEXSTARSHIP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Science and Technology",
    "alts": {
     "kalshi": {
-     "ticker": "KXMODELHIGH-27-1550-CLAU",
-     "title": "Claude is first to hit 1550 on Text Arena",
-     "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 50.0,
+     "ticker": "KXSPACEXSTARSHIP-17-27FEB01",
+     "title": "SpaceX launches another Starship before next February",
+     "url": "https://kalshi.com/markets/KXSPACEXSTARSHIP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 8.33,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-287331": {
-   "title": "Saturn Return lands a Best Picture nomination",
+  "pmus-171019": {
+   "title": "Cory Booker announces a presidential run this year",
    "platform": "polymarket_us",
-   "payout": 100.0,
-   "url": "https://polymarket.us/event/oscars-nom-2027-01-31-bestpic?marketSlug=tac-oscars-nom-2027-01-31-bestpic-satret",
-   "category": "Entertainment",
+   "payout": 50.0,
+   "url": "https://polymarket.us/event/uspres28-12-31-2026?marketSlug=cranc-uspres28-12-31-2026-corboo",
+   "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-287331",
-     "title": "Saturn Return lands a Best Picture nomination",
-     "url": "https://polymarket.us/event/oscars-nom-2027-01-31-bestpic?marketSlug=tac-oscars-nom-2027-01-31-bestpic-satret",
+     "ticker": "pmus-171019",
+     "title": "Cory Booker announces a presidential run this year",
+     "url": "https://polymarket.us/event/uspres28-12-31-2026?marketSlug=cranc-uspres28-12-31-2026-corboo",
+     "payout": 50.0,
+     "same": true,
+     "sim": 1.0
+    },
+    "kalshi": {
+     "ticker": "KXBOOKERRUN-28-27JAN01",
+     "title": "Will Cory Booker announce a presidential run?",
+     "url": "https://kalshi.com/markets/KXBOOKERRUN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 50.0,
+     "same": false,
+     "sim": 0.67
+    }
+   }
+  },
+  "pmus-3876357": {
+   "title": "Bitcoin dips to $35,000 by Friday",
+   "platform": "polymarket_us",
+   "payout": 100.0,
+   "url": "https://polymarket.us/event/btc-hit-l-w-2027-01-01?marketSlug=cpc-btc-hit-l-w-2027-01-01-35000",
+   "category": "Crypto",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-3876357",
+     "title": "Bitcoin dips to $35,000 by Friday",
+     "url": "https://polymarket.us/event/btc-hit-l-w-2027-01-01?marketSlug=cpc-btc-hit-l-w-2027-01-01-35000",
      "payout": 100.0,
      "same": true,
      "sim": 1.0

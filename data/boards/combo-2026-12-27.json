@@ -1,0 +1,436 @@
+{
+  "generated_at": "2026-12-27T01:18:01.199861+00:00",
+  "board_type": "combo-meal",
+  "board_name": "the combo meal",
+  "market_count": 10,
+  "source": "odds_api",
+  "tier_mix": {
+    "green": 10
+  },
+  "sport_mix": {
+    "Multi": 8,
+    "NHL": 2
+  },
+  "board": [
+    {
+      "ticker": "PARLAY-AA473B1E",
+      "title": "Tampa Bay Buccaneers wins + Detroit Pistons wins",
+      "payout": 2.47,
+      "tier": "green",
+      "quip": "the boring middle",
+      "yes_price": "0.40",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44083-3451353-5411385&type=Single",
+      "sport": "americanfootball_nfl",
+      "sport_display": "Multi",
+      "matchup": "Tampa Bay Buccaneers @ Atlanta Falcons + Detroit Pistons @ Chicago Bulls",
+      "market_type": "2-leg parlay",
+      "american_odds": 147,
+      "implied_probability": 0.404,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Tampa Bay Buccaneers @ Atlanta Falcons",
+          "pick": "Tampa Bay Buccaneers wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44083-3451353-5411385&type=Single",
+          "commence_time": "2026-12-27T18:00:00Z"
+        },
+        {
+          "matchup": "Detroit Pistons @ Chicago Bulls",
+          "pick": "Detroit Pistons wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:53664-5201614-8861254&type=Single",
+          "commence_time": "2026-12-27T01:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T01:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-C3156575",
+      "title": "Tampa Bay Buccaneers wins + Calgary Flames wins",
+      "payout": 2.47,
+      "tier": "green",
+      "quip": "bread and butter",
+      "yes_price": "0.40",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44083-3451353-5411385&type=Single",
+      "sport": "americanfootball_nfl",
+      "sport_display": "Multi",
+      "matchup": "Tampa Bay Buccaneers @ Atlanta Falcons + Vancouver Canucks @ Calgary Flames",
+      "market_type": "2-leg parlay",
+      "american_odds": 147,
+      "implied_probability": 0.404,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Tampa Bay Buccaneers @ Atlanta Falcons",
+          "pick": "Tampa Bay Buccaneers wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44083-3451353-5411385&type=Single",
+          "commence_time": "2026-12-27T18:00:00Z"
+        },
+        {
+          "matchup": "Vancouver Canucks @ Calgary Flames",
+          "pick": "Calgary Flames wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180811-1586048718-2371147285&type=Single",
+          "commence_time": "2026-12-27T03:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T03:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-BB95B00F",
+      "title": "Detroit Pistons wins + Calgary Flames wins",
+      "payout": 2.47,
+      "tier": "green",
+      "quip": "clock in, cash out",
+      "yes_price": "0.40",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:53664-5201614-8861254&type=Single",
+      "sport": "basketball_nba",
+      "sport_display": "Multi",
+      "matchup": "Detroit Pistons @ Chicago Bulls + Vancouver Canucks @ Calgary Flames",
+      "market_type": "2-leg parlay",
+      "american_odds": 147,
+      "implied_probability": 0.404,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Detroit Pistons @ Chicago Bulls",
+          "pick": "Detroit Pistons wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:53664-5201614-8861254&type=Single",
+          "commence_time": "2026-12-27T01:10:00Z"
+        },
+        {
+          "matchup": "Vancouver Canucks @ Calgary Flames",
+          "pick": "Calgary Flames wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180811-1586048718-2371147285&type=Single",
+          "commence_time": "2026-12-27T03:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T01:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-93A5CCC6",
+      "title": "Vegas Golden Knights wins + Tampa Bay Buccaneers wins",
+      "payout": 2.5,
+      "tier": "green",
+      "quip": "checking all the boxes",
+      "yes_price": "0.40",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20180813-1586049027-2371148286&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Vegas Golden Knights @ San Jose Sharks + Tampa Bay Buccaneers @ Atlanta Falcons",
+      "market_type": "2-leg parlay",
+      "american_odds": 150,
+      "implied_probability": 0.401,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Vegas Golden Knights @ San Jose Sharks",
+          "pick": "Vegas Golden Knights wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180813-1586049027-2371148286&type=Single",
+          "commence_time": "2026-12-27T03:00:00Z"
+        },
+        {
+          "matchup": "Tampa Bay Buccaneers @ Atlanta Falcons",
+          "pick": "Tampa Bay Buccaneers wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44083-3451353-5411385&type=Single",
+          "commence_time": "2026-12-27T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T03:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-EE031FB6",
+      "title": "Vegas Golden Knights wins + Detroit Pistons wins",
+      "payout": 2.5,
+      "tier": "green",
+      "quip": "business as usual",
+      "yes_price": "0.40",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20180813-1586049027-2371148286&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Vegas Golden Knights @ San Jose Sharks + Detroit Pistons @ Chicago Bulls",
+      "market_type": "2-leg parlay",
+      "american_odds": 150,
+      "implied_probability": 0.401,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Vegas Golden Knights @ San Jose Sharks",
+          "pick": "Vegas Golden Knights wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180813-1586049027-2371148286&type=Single",
+          "commence_time": "2026-12-27T03:00:00Z"
+        },
+        {
+          "matchup": "Detroit Pistons @ Chicago Bulls",
+          "pick": "Detroit Pistons wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:53664-5201614-8861254&type=Single",
+          "commence_time": "2026-12-27T01:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T01:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-46831B82",
+      "title": "Vegas Golden Knights wins + Calgary Flames wins",
+      "payout": 2.5,
+      "tier": "green",
+      "quip": "the fundamentals",
+      "yes_price": "0.40",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20180813-1586049027-2371148286&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "NHL",
+      "matchup": "Vegas Golden Knights @ San Jose Sharks + Vancouver Canucks @ Calgary Flames",
+      "market_type": "2-leg parlay",
+      "american_odds": 150,
+      "implied_probability": 0.401,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Vegas Golden Knights @ San Jose Sharks",
+          "pick": "Vegas Golden Knights wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180813-1586049027-2371148286&type=Single",
+          "commence_time": "2026-12-27T03:00:00Z"
+        },
+        {
+          "matchup": "Vancouver Canucks @ Calgary Flames",
+          "pick": "Calgary Flames wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180811-1586048718-2371147285&type=Single",
+          "commence_time": "2026-12-27T03:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T03:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-A38526FA",
+      "title": "Edmonton Oilers wins + Tampa Bay Buccaneers wins",
+      "payout": 2.5,
+      "tier": "green",
+      "quip": "no surprises here",
+      "yes_price": "0.40",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20180816-1586049484-2371149759&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Edmonton Oilers @ Columbus Blue Jackets + Tampa Bay Buccaneers @ Atlanta Falcons",
+      "market_type": "2-leg parlay",
+      "american_odds": 150,
+      "implied_probability": 0.401,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Edmonton Oilers @ Columbus Blue Jackets",
+          "pick": "Edmonton Oilers wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180816-1586049484-2371149759&type=Single",
+          "commence_time": "2026-12-27T23:10:00Z"
+        },
+        {
+          "matchup": "Tampa Bay Buccaneers @ Atlanta Falcons",
+          "pick": "Tampa Bay Buccaneers wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44083-3451353-5411385&type=Single",
+          "commence_time": "2026-12-27T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T18:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-B9BC6FD3",
+      "title": "Edmonton Oilers wins + Detroit Pistons wins",
+      "payout": 2.5,
+      "tier": "green",
+      "quip": "routine maintenance",
+      "yes_price": "0.40",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20180816-1586049484-2371149759&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "Edmonton Oilers @ Columbus Blue Jackets + Detroit Pistons @ Chicago Bulls",
+      "market_type": "2-leg parlay",
+      "american_odds": 150,
+      "implied_probability": 0.401,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Edmonton Oilers @ Columbus Blue Jackets",
+          "pick": "Edmonton Oilers wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180816-1586049484-2371149759&type=Single",
+          "commence_time": "2026-12-27T23:10:00Z"
+        },
+        {
+          "matchup": "Detroit Pistons @ Chicago Bulls",
+          "pick": "Detroit Pistons wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:53664-5201614-8861254&type=Single",
+          "commence_time": "2026-12-27T01:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T01:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-734730EA",
+      "title": "Edmonton Oilers wins + Calgary Flames wins",
+      "payout": 2.5,
+      "tier": "green",
+      "quip": "bread and butter",
+      "yes_price": "0.40",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20180816-1586049484-2371149759&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "NHL",
+      "matchup": "Edmonton Oilers @ Columbus Blue Jackets + Vancouver Canucks @ Calgary Flames",
+      "market_type": "2-leg parlay",
+      "american_odds": 150,
+      "implied_probability": 0.401,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Edmonton Oilers @ Columbus Blue Jackets",
+          "pick": "Edmonton Oilers wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180816-1586049484-2371149759&type=Single",
+          "commence_time": "2026-12-27T23:10:00Z"
+        },
+        {
+          "matchup": "Vancouver Canucks @ Calgary Flames",
+          "pick": "Calgary Flames wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180811-1586048718-2371147285&type=Single",
+          "commence_time": "2026-12-27T03:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T03:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-0714BFCF",
+      "title": "Oregon Ducks wins + Tampa Bay Buccaneers wins",
+      "payout": 2.52,
+      "tier": "green",
+      "quip": "autopilot engaged",
+      "yes_price": "0.40",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:52393-4929060-8296744&type=Single",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "Houston Cougars @ Oregon Ducks + Tampa Bay Buccaneers @ Atlanta Falcons",
+      "market_type": "2-leg parlay",
+      "american_odds": 152,
+      "implied_probability": 0.396,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Houston Cougars @ Oregon Ducks",
+          "pick": "Oregon Ducks wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52393-4929060-8296744&type=Single",
+          "commence_time": "2026-12-30T02:00:00Z"
+        },
+        {
+          "matchup": "Tampa Bay Buccaneers @ Atlanta Falcons",
+          "pick": "Tampa Bay Buccaneers wins",
+          "odds": -175,
+          "implied_prob": "64%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44083-3451353-5411385&type=Single",
+          "commence_time": "2026-12-27T18:00:00Z"
+        }
+      ],
+      "close_time": "2026-12-27T18:00:00Z"
+    }
+  ]
+}
