@@ -25,10 +25,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-27T18:35:28.713386+00:00",
+          "tweet_id": "2137256063397179578",
+          "reply_tweet_id": "2137256065137787025"
         },
         "telegram_channel": {
           "posted": false,
@@ -39,6 +39,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "29808579",
+        "page": "https://www.pexels.com/photo/serene-winter-landscape-in-kroderen-norway-29808579/",
+        "photographer": "Barnabas Davoti",
+        "license": "Pexels License",
+        "phrases": [
+          "snow highway dusk Alaska",
+          "fuel pump station night"
+        ],
+        "tokens": {
+          "input_tokens": 4098,
+          "output_tokens": 31
         }
       }
     },
