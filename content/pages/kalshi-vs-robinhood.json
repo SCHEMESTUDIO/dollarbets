@@ -1,0 +1,124 @@
+{
+  "slug": "kalshi-vs-robinhood",
+  "format": "comparison",
+  "seo": {
+    "title": "Kalshi vs Robinhood: Fees, Markets, Rules | Dollar Bets",
+    "h1": "Kalshi vs Robinhood: Side by Side",
+    "meta_description": "Kalshi vs Robinhood compared on fees, market depth, state restrictions, and signup bonuses — plus why Robinhood's own exchange, Rothera, complicates the picture.",
+    "canonical": "/kalshi-vs-robinhood/"
+  },
+  "summary": "Robinhood put a Predict tab inside the app where millions already hold index funds; Kalshi built the exchange underneath it. The real fight is fees — $1.75 vs up to $2.00 per 100 contracts at 50 cents — plus a tangle of state restrictions neither company fully explains.",
+  "quick_answer": "Kalshi is the deeper, cheaper option for event-contract trading, with taker fees peaking at $1.75 per 100 contracts versus up to $2.00 on Robinhood. Robinhood is the lower-friction pick if you already live in that app, but it routes trades through Kalshi, its own exchange Rothera, and ForecastEx depending on the market.",
+  "internal_links": [
+    {
+      "text": "today's board",
+      "url": "/"
+    },
+    {
+      "text": "about Dollar Bets",
+      "url": "/about/"
+    }
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "content": "at a glance"
+    },
+    {
+      "type": "text",
+      "content": "Robinhood put a \"Predict\" tab inside the same app where millions of people already hold their index funds and crypto. Kalshi built the exchange underneath it. That's the whole relationship in one sentence, and it's also the reason this comparison isn't really Kalshi versus Robinhood so much as Kalshi versus Kalshi-with-a-brokerage-wrapper, plus Robinhood's newer in-house exchange, Rothera."
+    },
+    {
+      "type": "list",
+      "content": [
+        "Markets: Kalshi is a dedicated event-contract exchange; Robinhood routes through Kalshi, Rothera, and ForecastEx",
+        "Fees: Kalshi taker fees peak at $1.75 per 100 contracts at 50 cents; Robinhood can hit $2.00",
+        "State limits: both have ongoing legal fights and shifting restrictions by state",
+        "Signup bonus: Kalshi runs a trade-and-earn offer around $55; Robinhood has none specific to prediction markets"
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "markets and contract types"
+    },
+    {
+      "type": "text",
+      "content": "Kalshi is the exchange itself. Every contract you see on Kalshi lists directly on its own order book, covering economic data releases, elections, sports, and single-event culture markets like awards or product launches. Robinhood doesn't run its own order book for most of this; it distributes contracts that actually settle on partner exchanges. Robinhood launched its own exchange, Rothera (a joint venture with Susquehanna International Group), on June 4, 2026, so a Robinhood user today is trading a blend of contracts clearing through Kalshi, Rothera, or ForecastEx depending on what's listed."
+    },
+    {
+      "type": "text",
+      "content": "Kalshi is the deeper catalogue if you want the full range of event contracts the exchange lists, including niche economic and policy markets that never make it into Robinhood's curated feed. Robinhood's feed is narrower by design, built for someone who's already looking at a stock ticker and wants to tap over to a prediction market without opening a second account. Verdict: Kalshi for event-contract depth, Robinhood for a shorter, cleaner list if you don't want to think about which exchange is actually clearing your trade."
+    },
+    {
+      "type": "heading",
+      "content": "fees and minimum bet"
+    },
+    {
+      "type": "text",
+      "content": "Kalshi's fee is a formula, not a flat number: taker fees peak at $1.75 per 100 contracts at 50 cents, using 7% x C x p x (1-p), with most markets at multiplier 1. Maker orders — resting limit orders that add liquidity — are free on the vast majority of series, with no settlement fee and no withdrawal fee. Robinhood switched on June 1, 2026 to a probability-weighted commission (5% for Gold members, 10% otherwise), capped at $0.01 per contract, plus up to another $0.01 per contract in exchange fees on each side. Run the math at the worst price point and 100 contracts at 50¢ can cost up to $2.00 on Robinhood, against $1.75 on Kalshi directly."
+    },
+    {
+      "type": "text",
+      "content": "Verdict: Kalshi is cheaper for small and repeat traders; Robinhood's cap only helps you near the edges of the price range, not at the 50-cent contracts where most action sits."
+    },
+    {
+      "type": "heading",
+      "content": "who gets in: geography and age"
+    },
+    {
+      "type": "text",
+      "content": "Robinhood's restrictions are clearer right now: Maryland, Michigan and Nevada can't trade sports contracts, Ohio and Louisiana can't open new sports contracts, and Utah can't open new sports, culture, elections or politics contracts. Kalshi has its own parallel legal fights, including a November 17, 2026 Fourth Circuit ruling that Kalshi cannot stop Maryland from enforcing its gaming law. Availability on both platforms varies by state and category, and neither company publishes one permanent list. Age requirements run 18+ on both, with some categories and states pushing the floor to 21."
+    },
+    {
+      "type": "text",
+      "content": "Verdict: Robinhood's restrictions are narrower and mostly sports-specific; Kalshi's footprint is wider but has more active legal fronts open against it."
+    },
+    {
+      "type": "heading",
+      "content": "signup offers and incentives"
+    },
+    {
+      "type": "text",
+      "content": "Kalshi runs a standing new-user offer, commonly structured as trade $25 and get a bonus in the $55 to $60 range. Robinhood doesn't run an equivalent offer tied to prediction trades specifically — its bonuses are tied to opening and funding a brokerage account generally. Verdict: Kalshi's incentive is bigger and actually tied to the product in question."
+    },
+    {
+      "type": "heading",
+      "content": "user experience and tools"
+    },
+    {
+      "type": "text",
+      "content": "Robinhood is classified as a brokerage with prediction markets (FCM), while Kalshi is a dedicated prediction exchange (DCM). Kalshi behaves like a trading venue built for direct market access and a full order book. On Robinhood you can only trade in the phone app; the website is view-only. Verdict: Kalshi for anyone who wants to trade like it's an exchange, Robinhood for anyone who just wants to glance at a market between checking a stock position."
+    },
+    {
+      "type": "heading",
+      "content": "the pick"
+    },
+    {
+      "type": "text",
+      "content": "If tight spreads and a full menu of event contracts matter more than convenience, Kalshi wins on cost and depth. If you already live inside the Robinhood app and want to dip into a prediction market without opening a new account, Robinhood is the lower-friction choice, even though you'll likely pay more per contract. Neither platform is available everywhere, and the state rules on both sides are still being argued in federal court."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Kalshi cheaper than Robinhood?",
+      "a": "Usually, yes. Kalshi's taker fees peak at $1.75 per 100 contracts at 50 cents, while Robinhood's probability-weighted commission plus exchange fees can push the same trade up to $2.00."
+    },
+    {
+      "q": "Does Robinhood actually run its own prediction market exchange?",
+      "a": "Partly. Robinhood launched Rothera, a joint venture with Susquehanna International Group, on June 4, 2026, but it still distributes contracts that clear through Kalshi and ForecastEx as well."
+    },
+    {
+      "q": "Can I trade prediction markets in any state on either platform?",
+      "a": "No. Both have state-by-state restrictions, especially on sports contracts, and both are tangled in ongoing legal fights that have changed the list of blocked states during the year."
+    },
+    {
+      "q": "Which platform has a better signup bonus?",
+      "a": "Kalshi does. It runs a standing trade-and-earn offer commonly worth around $55 to $60, while Robinhood has no bonus specific to its prediction market product."
+    }
+  ],
+  "compliance": "Dollar Bets is an editorial and entertainment site. We do not operate prediction markets, brokerages, or sportsbooks. Prediction market trading involves real financial risk, and availability of specific contracts varies by state and is subject to ongoing litigation — confirm your state's rules directly with Kalshi or Robinhood before trading.",
+  "publish_date": "2026-12-28",
+  "last_updated": "2026-12-28",
+  "cluster": "Platform Comparisons",
+  "priority": 7
+}
