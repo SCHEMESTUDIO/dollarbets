@@ -1,0 +1,599 @@
+{
+  "generated_at": "2026-12-28T02:04:50.659232+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 6,
+    "polymarket_us": 4,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "pmus-3217798",
+      "title": "US admits the moon landing was faked",
+      "subtitle": "",
+      "payout": 2.13,
+      "tier": "green",
+      "quip": "Kubrick's best work",
+      "yes_price": "0.4700",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2028-01-15T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/fake-moon-landing?marketSlug=usgcc-fake-moon-landing-06-30-2027",
+      "platform": "polymarket_us",
+      "score": 32.0,
+      "quip_alts": [
+        {
+          "quip": "Buzz Aldrin leaves his house with a specific look on his face",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "i will be insufferable. i have been saying this since middle school",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "\"folks, it was Burbank. great studio. tremendous lighting. everybody knew.\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "Kubrick's best work",
+          "mode": 9,
+          "score": 9
+        },
+        {
+          "quip": "47 cents and a soundstage, that's all it ever took",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "the flat earth guys get back pay and an apology tour",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "Capricorn One quietly reclassified from thriller to documentary",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "i need the press conference. i need to watch a man say it out loud",
+          "mode": 3,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1323209",
+      "title": "US debt hits $44 trillion before 2028",
+      "subtitle": "",
+      "payout": 2.5,
+      "tier": "green",
+      "quip": "$44 trillion over here, $2.50 over there, both numbers equally made up",
+      "yes_price": "0.4000",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2028-01-18T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/usdebt-hi-2027-12-31?marketSlug=tpdoc-usdebt-hi-2027-12-31-gte44t",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "$44 trillion over here, $2.50 over there, both numbers equally made up",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "i stopped opening my banking app over way smaller figures than this",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "Treasury guy just pries the comma key off his keyboard and moves on",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "numbers stopped meaning things",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "like the Monopoly banker going yeah sure, take whatever you need",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "each Congress hands it off like a casserole nobody's going to eat",
+          "mode": 7,
+          "score": 6.5
+        },
+        {
+          "quip": "i respect it. you have to really commit to spend like that",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "\"we're gonna pay it down. so fast. you won't even see it.\"",
+          "mode": 4,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "KXDOTA2GAME-26DEC280400ECPP-ECP",
+      "title": "Eclipse wins tonight",
+      "subtitle": "Eclipse vs. potn9ki (Dec 28)",
+      "yes_sub_title": "Eclipse",
+      "no_sub_title": "Eclipse",
+      "payout": 2.63,
+      "tier": "green",
+      "quip": "the roller hockey equivalent of a 3 seed with nothing to lose",
+      "yes_price": "0.3800",
+      "volume": 0.0,
+      "category": "Sports",
+      "close_time": "2026-12-30T09:00:00Z",
+      "url": "https://kalshi.com/markets/KXDOTA2GAME?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 64.0,
+      "_specificity": 0,
+      "quip_alts": [
+        {
+          "quip": "they kill the arena lights and nobody warns the other bench",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "i do not know who Eclipse is and i'm already defending them online",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "darkness wins again",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "38 cents for a franchise named after the sky going black, fine",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "Bane energy. you merely adopted the dark, these guys were born in it",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "the roller hockey equivalent of a 3 seed with nothing to lose",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "i'm riding every team named after a weather event from here on out",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "somewhere a mascot is wearing welding goggles and taking it very seriously",
+          "mode": 7,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXSPACEXMARS-30",
+      "title": "SpaceX lands something on Mars before 2030",
+      "subtitle": "Before 2030",
+      "yes_sub_title": "Before 2030",
+      "no_sub_title": "Before 2030",
+      "payout": 3.7,
+      "tier": "yellow",
+      "quip": "first object on Mars is a Cybertruck and it is parked crooked",
+      "yes_price": "0.2700",
+      "volume": 108104.1,
+      "category": "Science and Technology",
+      "close_time": "2030-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXSPACEXMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 120.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "first object on Mars is a Cybertruck and it is parked crooked",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i would watch that livestream at 4am holding a bowl of cereal",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "\"it's not a crash, it's a rapid unscheduled Martian arrival\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "define successfully",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "Matt Damon flies out to consult and absolutely nobody asked him to",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "i'd celebrate a dented mailbox touching down up there, genuinely",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "27 cents to put American metal on a second planet, weird hobby",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "Mars receives its first piece of litter and it has a logo on it",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXEPL1HBTTS-26DEC29TOTBRI-BTTS",
+      "title": "Spurs and Brighton both score in the first half",
+      "subtitle": "TOT vs BRI (Dec 29)",
+      "yes_sub_title": "1st Half: Both Teams To Score",
+      "no_sub_title": "1st Half: Both Teams To Score",
+      "payout": 4.55,
+      "tier": "yellow",
+      "quip": "a Spurs clean sheet is a rumor started by their own press office",
+      "yes_price": "0.2200",
+      "volume": 0.0,
+      "category": "Sports",
+      "close_time": "2026-12-31T19:30:00Z",
+      "url": "https://kalshi.com/markets/KXEPL1HBTTS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 84.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "i only need 45 minutes of nonsense and Tottenham always delivers",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "Spurs concede in the 44th and the stadium makes that specific noise",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "Tottenham's defense exists, allegedly",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "this is the 140-point first quarter of soccer and i'm here for it",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "a Spurs clean sheet is a rumor started by their own press office",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "give me chaos before the 20th minute and i'll forgive the rest",
+          "mode": 2,
+          "score": 6
+        },
+        {
+          "quip": "$4.55 says a center back is thinking hard about dinner plans",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "\"lads, score, let them score, we go in level, everyone's happy\"",
+          "mode": 4,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3587761",
+      "title": "Artificial gets a Best Original Screenplay nomination",
+      "subtitle": "",
+      "payout": 6.25,
+      "tier": "yellow",
+      "quip": "the Sundance version of a mid-major sneaking onto the seed line",
+      "yes_price": "0.1600",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-05T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/oscars-nom-bstorigscr-2027-01-21?marketSlug=tac-oscars-nom-bstorigscr-2027-01-21-artifi",
+      "platform": "polymarket_us",
+      "score": 38.0,
+      "quip_alts": [
+        {
+          "quip": "i haven't seen it and i will absolutely lie about it at a party",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the speech thanks the writers room, both of whom were one guy",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "the robots wrote it",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "\"no machine touched this script. mostly. in the important parts.\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "the Sundance version of a mid-major sneaking onto the seed line",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "i'm backing it on the title alone and i feel great about that",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "16 cents on a one-word title doing the entire job",
+          "mode": 5,
+          "score": 6.5
+        },
+        {
+          "quip": "Hollywood will nominate anything that lets it be scared of itself on camera",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXTRUMPPARDON-27DEC31-JLOW",
+      "title": "Trump pardons Jho Low this year",
+      "subtitle": "Grants before Jan 1, 2028",
+      "yes_sub_title": "Jho Low",
+      "no_sub_title": "Jho Low",
+      "payout": 7.69,
+      "tier": "orange",
+      "quip": "DiCaprio is sweating",
+      "yes_price": "0.1300",
+      "volume": 200.0,
+      "category": "Politics",
+      "close_time": "2028-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXTRUMPPARDON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 63.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "the yacht gets repossessed back off the people who repossessed the yacht",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "i had fully forgotten 1MDB existed and now it's a Facebook memory",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "his money funded Wolf of Wall Street. consider this the sequel",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "DiCaprio is sweating",
+          "mode": 9,
+          "score": 8.5
+        },
+        {
+          "quip": "\"jho. great guy. threw unbelievable parties. the best parties, people say.\"",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "billions missing and genuinely good cinema out of it. i'm conflicted",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "$7.69 gets Malaysia's missing treasury home in time for the holidays",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "Kuala Lumpur finds out from a Truth Social post at 3am local time",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXTRUMPREMOVE-27JUL01",
+      "title": "Trump gets impeached and removed before mid-2027",
+      "subtitle": "Before Jan 20, 2029",
+      "yes_sub_title": "Before Jul 1, 2027",
+      "no_sub_title": "Before Jul 1, 2027",
+      "payout": 11.11,
+      "tier": "orange",
+      "quip": "removal takes 67 senators and i cannot name 67 senators",
+      "yes_price": "0.0900",
+      "volume": 156318.37,
+      "category": "Politics",
+      "close_time": "2027-07-01T14:00:00Z",
+      "url": "https://kalshi.com/markets/KXTRUMPREMOVE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 116.0,
+      "_specificity": 10,
+      "quip_alts": [
+        {
+          "quip": "i have been burned twice on this already and i'm still standing here",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "JD Vance clears his afternoon and buys a slightly longer tie",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "removed. that's the hard part",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "removal takes 67 senators and i cannot name 67 senators",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "Groundhog Day, except the song on the radio is the articles of impeachment",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "the Senate cannot agree on a lunch order, but sure",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "imagine the C-SPAN ratings. appointment television for the first time since 1998",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "\"it's a hoax. the third one. frankly the best hoax they've done.\"",
+          "mode": 4,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXMODELHIGH-27-1550-CLAU",
+      "title": "Claude is first to hit 1550 on Text Arena",
+      "subtitle": "Before 2027",
+      "yes_sub_title": "Claude",
+      "no_sub_title": "Claude",
+      "payout": 50.0,
+      "tier": "red",
+      "quip": "1550 was also my SAT and nobody threw me a parade either",
+      "yes_price": "0.0200",
+      "volume": 232645.28,
+      "category": "Science and Technology",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 121.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "Claude is the only one that doesn't make me feel insane afterward",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "hits 1550 and immediately apologizes for how that might come across",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "the polite one wins",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "a mid-major cutting down the nets in a gym with no broadcast truck",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "1550 was also my SAT and nobody threw me a parade either",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "\"i want to be clear i may be mistaken about being the best\"",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "rooting for the chatbot with manners and i won't be ironic about it",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "Clippy with a philosophy degree finally getting his flowers",
+          "mode": 8,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1885750",
+      "title": "Texas gas tops $4.80 this year",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "every F-250 in Plano gets a tiny coexist sticker out of pure spite",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-08T04:59:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/txgas-highc-20261027-20261231?marketSlug=aaagaspc-txgas-highc-20261027-20261231-gt4pt8000",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "Texans paying California prices would break something spiritual in that state",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "i drive a V8 for purely emotional reasons and this would finish me",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "every F-250 in Plano gets a tiny coexist sticker out of pure spite",
+          "mode": 1,
+          "score": 9
+        },
+        {
+          "quip": "Houston riots at Buc-ee's",
+          "mode": 9,
+          "score": 9
+        },
+        {
+          "quip": "$4.80 a gallon and a $100 payout, one of those fills the tank",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "i'd fly down just to photograph the sign. $4.80 in TEXAS",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "\"we have so much oil. nobody has more oil. tremendous oil.\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "Mad Max also opened with a number on a sign and a bad feeling",
+          "mode": 8,
+          "score": 7.5
+        }
+      ]
+    }
+  ]
+}
