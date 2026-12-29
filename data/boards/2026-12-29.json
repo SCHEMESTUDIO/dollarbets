@@ -1,0 +1,597 @@
+{
+  "generated_at": "2026-12-29T04:14:51.145296+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 4,
+    "polymarket_us": 6,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "pmus-3587869",
+      "title": "McKenzie Snow out as Iowa's education director",
+      "subtitle": "",
+      "payout": 2.22,
+      "tier": "green",
+      "quip": "replacement named Thursday, sworn in at a Casey's, gone before harvest",
+      "yes_price": "0.4500",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-01-27T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/mcksno-iaeddir?marketSlug=apdc-mcksno-iaeddir-2027-01-12",
+      "platform": "polymarket_us",
+      "score": 42.0,
+      "quip_alts": [
+        {
+          "quip": "I have never once thought about Iowa's education director and now I think of nothing else",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "replacement named Thursday, sworn in at a Casey's, gone before harvest",
+          "mode": 1,
+          "score": 9
+        },
+        {
+          "quip": "snow cleared from Iowa",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "Iowa has 99 counties and I can name exactly one",
+          "mode": 5,
+          "score": 6
+        },
+        {
+          "quip": "somewhere in Nebraska a guy is quietly celebrating and won't say why",
+          "mode": 7,
+          "score": 6
+        },
+        {
+          "quip": "\"we thank the director for her service,\" says a man already deleting her contact",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "the Veep cold open they never shot because nobody would believe Des Moines",
+          "mode": 8,
+          "score": 6.5
+        },
+        {
+          "quip": "state education politics is the only soap opera with real stakes left",
+          "mode": 6,
+          "score": 5.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXEARTHQUAKEJAPAN-30",
+      "title": "Japan gets an 8.0 earthquake before 2030",
+      "subtitle": "Before 2030",
+      "yes_sub_title": "Before 2030",
+      "no_sub_title": "Before 2030",
+      "payout": 2.94,
+      "tier": "green",
+      "quip": "\"please remain calm,\" says the vending machine, still perfectly upright",
+      "yes_price": "0.3400",
+      "volume": 47231.56,
+      "category": "Climate and Weather",
+      "close_time": "2030-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXEARTHQUAKEJAPAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 79.0,
+      "_specificity": 10,
+      "quip_alts": [
+        {
+          "quip": "I've seen enough Japanese quake coverage to know their news graphics go harder than ours",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "the Tokyo skyline sways politely, settles, and everyone goes back to work",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "Godzilla stirring, allegedly",
+          "mode": 9,
+          "score": 8
+        },
+        {
+          "quip": "meanwhile we build everything out of balsa wood and optimism",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "Japan engineers towers to dance. my apartment has one brick holding a bookshelf",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "Pacific Rim promised us robots and delivered nothing",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "I think subduction zones are the most dramatic thing geology ever cooked up",
+          "mode": 3,
+          "score": 4
+        },
+        {
+          "quip": "\"please remain calm,\" says the vending machine, still perfectly upright",
+          "mode": 4,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3411397",
+      "title": "Resident Evil Requiem wins Steam Game of the Year",
+      "subtitle": "",
+      "payout": 5.0,
+      "tier": "yellow",
+      "quip": "like Alabama taking the natty again. the sport is fine, actually",
+      "yes_price": "0.2000",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-17T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/steam-goty-2027-01-02?marketSlug=tac-steam-goty-2027-01-02-resevi",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "I will buy this, play ninety minutes, and never open it again",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "Capcom sets the trophy next to eleven identical trophies and orders more shelving",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "itchy. tasty",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "the zombies vote too",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "condolences to every eight hour walking simulator about grief",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "I love that survival horror can still win a popularity contest",
+          "mode": 3,
+          "score": 4
+        },
+        {
+          "quip": "twenty games deep and nobody in this franchise locks a single door",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "like Alabama taking the natty again. the sport is fine, actually",
+          "mode": 6,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2935106",
+      "title": "CoreWeave's backlog tops $137.5 billion",
+      "subtitle": "",
+      "payout": 5.26,
+      "tier": "yellow",
+      "quip": "$137.5 billion of promises guarded by four guys and a torque wrench",
+      "yes_price": "0.1900",
+      "volume": 0,
+      "category": "Science and Technology",
+      "close_time": "2027-03-12T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/crwv-q4rpo-2027-02-25-above?marketSlug=kpic-crwv-q4rpo-2027-02-25-above-137pt5b",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "I learned what remaining performance obligations are today and I feel notably worse",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "a datacenter in Nevada quietly finishes drinking an entire town's water",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "backlog go brrr",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "$137.5 billion of promises guarded by four guys and a torque wrench",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "like a recruiting class ranking. nobody has played a single snap",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "Michael Scott declaring bankruptcy, except backwards and legally binding",
+          "mode": 8,
+          "score": 7
+        },
+        {
+          "quip": "I love when a number gets so big it stops being money",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "\"demand remains robust,\" says a CFO sweating through a Patagonia vest",
+          "mode": 4,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1464604",
+      "title": "Madonna wins the dance Grammy this year",
+      "subtitle": "",
+      "payout": 5.88,
+      "tier": "yellow",
+      "quip": "Brady at 45, except the Super Bowl is a club in Ibiza",
+      "yes_price": "0.1700",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-22T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/grammys-bder-2027-02-07?marketSlug=tac-grammys-bder-2027-02-07-ifee",
+      "platform": "polymarket_us",
+      "score": 43.0,
+      "quip_alts": [
+        {
+          "quip": "my mother will text me about this before the broadcast is over",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "speech runs nine minutes, two of them in a brand new accent",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "she simply refuses to leave",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "every 24 year old producer in Berlin logging off permanently",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "Brady at 45, except the Super Bowl is a club in Ibiza",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "she's the Terminator and this category is Sarah Connor",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "sixty seven years old and still making me move. respect is owed",
+          "mode": 3,
+          "score": 4
+        },
+        {
+          "quip": "her fifth decade doing this, which is longer than the category has existed",
+          "mode": 5,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-234497",
+      "title": "House midterm turnout lands at 125-130 million",
+      "subtitle": "",
+      "payout": 10.0,
+      "tier": "orange",
+      "quip": "Florida counting for three weeks just to feel something",
+      "yes_price": "0.1000",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-01-15T00:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/hrep-to-2026-11-03?marketSlug=vtc-hrep-to-2026-11-03-125-130m",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "I vote in a church basement where a woman named Carol judges my shoes",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "line out the door, one guy handing out room temperature water",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "democracy, at scale",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "130 million people and my county still counts them on a card table",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "Florida counting for three weeks just to feel something",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "turnout is the box score of a game nobody enjoyed watching",
+          "mode": 6,
+          "score": 7
+        },
+        {
+          "quip": "a hundred and twenty five million people leaving the house. I'm emotional",
+          "mode": 3,
+          "score": 4
+        },
+        {
+          "quip": "\"historic engagement,\" says the anchor, standing in front of a blank wall",
+          "mode": 4,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "KXEPL1HTOTAL-26DEC29HULLEE-3",
+      "title": "Three or more goals before halftime today",
+      "subtitle": "HUL vs LEE (Dec 29)",
+      "yes_sub_title": "Over 2.5 1H goals scored",
+      "no_sub_title": "Over 2.5 1H goals scored",
+      "payout": 10.0,
+      "tier": "orange",
+      "quip": "three goals in 45 minutes, which is a normal month for Everton",
+      "yes_price": "0.1000",
+      "volume": 17.11,
+      "category": "Sports",
+      "close_time": "2026-12-31T19:30:00Z",
+      "url": "https://kalshi.com/markets/KXEPL1HTOTAL?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 104.0,
+      "_specificity": 0,
+      "quip_alts": [
+        {
+          "quip": "I go grab one beer and come back somehow losing 2-1",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the keeper stops making eye contact with his back line around minute 31",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "defending is optional today",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "soccer's version of a ten run first inning",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "some centerback is about to be on television for all the wrong reasons",
+          "mode": 7,
+          "score": 7
+        },
+        {
+          "quip": "first half chaos is the only reason I set a 7am alarm",
+          "mode": 3,
+          "score": 5.5
+        },
+        {
+          "quip": "\"very open game,\" says the commentator, meaning nobody here can defend",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "three goals in 45 minutes, which is a normal month for Everton",
+          "mode": 5,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2714557",
+      "title": "The US cracks the top 23 happiest countries",
+      "subtitle": "",
+      "payout": 11.11,
+      "tier": "orange",
+      "quip": "Finland wins again, releases a statement nobody reads, goes back inside",
+      "yes_price": "0.0900",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-04-04T03:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/whr-us-rank-yr-2027?marketSlug=ccpc-whr-us-rank-yr-2027-23orhi",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "I'd be happier too with an 11 minute commute and six weeks off",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "Finland wins again, releases a statement nobody reads, goes back inside",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "we are trying our best",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "finishing right behind a country with four roads and a very good sheep",
+          "mode": 7,
+          "score": 7.5
+        },
+        {
+          "quip": "23rd in happiness, 1st in square footage and lower back pain",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "the participation trophy of international rankings",
+          "mode": 6,
+          "score": 6.5
+        },
+        {
+          "quip": "I want us to make it. genuinely. put me down for hope",
+          "mode": 3,
+          "score": 4
+        },
+        {
+          "quip": "\"we're doing great,\" says a man eating lunch standing over his sink",
+          "mode": 4,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXMODELHIGH-27-1550-CHAT",
+      "title": "ChatGPT is first to 1550 on Text Arena",
+      "subtitle": "Before 2027",
+      "yes_sub_title": "ChatGPT",
+      "no_sub_title": "ChatGPT",
+      "payout": 20.0,
+      "tier": "red",
+      "quip": "1550 is also my SAT score in a much kinder universe",
+      "yes_price": "0.0500",
+      "volume": 162046.47,
+      "category": "Science and Technology",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 126.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "I had it write my dad's birthday card and I will not be elaborating",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "Altman posts one lowercase word and three pension funds move",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "the incumbent, still incumbent",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "Google employees refreshing a leaderboard instead of doing their actual jobs",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "like the 1998 Yankees. correct, boring, somehow still annoying",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "1550 is also my SAT score in a much kinder universe",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "I have no idea what 1550 means and I'm rooting for it anyway",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "HAL 9000 if he apologized for the misunderstanding first",
+          "mode": 8,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXAUCTIONRECORD-27-CLA-110747000",
+      "title": "A Monet breaks his auction record this year",
+      "subtitle": "Monet",
+      "yes_sub_title": "Above $110,747,000",
+      "no_sub_title": "Above $110,747,000",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "the winning bidder is a phone. just a phone, alone on a table",
+      "yes_price": "0.0100",
+      "volume": 180165.6,
+      "category": "Entertainment",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXAUCTIONRECORD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 129.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "my most expensive possession is a mattress and I have made peace with that",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the winning bidder is a phone. just a phone, alone on a table",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "water lilies, water money",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "$110 million for a pond while my rent is $2,100 and I'm underwater",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "some guy's yacht just got a new wall built around it",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "Thomas Crown except everyone involved is extremely polite about it",
+          "mode": 8,
+          "score": 7
+        },
+        {
+          "quip": "the man painted the same haystack twenty five times and he was RIGHT",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "\"hammer price, one hundred eleven million,\" says a man in a frighteningly good suit",
+          "mode": 4,
+          "score": 7.5
+        }
+      ]
+    }
+  ]
+}

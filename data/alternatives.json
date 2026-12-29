@@ -1,189 +1,173 @@
 {
- "generated_at": "2026-12-28T02:04:50.658773+00:00",
+ "generated_at": "2026-12-29T04:14:51.144781+00:00",
  "markets": {
-  "pmus-3217798": {
-   "title": "US admits the moon landing was faked",
+  "pmus-3587869": {
+   "title": "McKenzie Snow out as Iowa's education director",
    "platform": "polymarket_us",
-   "payout": 2.13,
-   "url": "https://polymarket.us/event/fake-moon-landing?marketSlug=usgcc-fake-moon-landing-06-30-2027",
+   "payout": 2.22,
+   "url": "https://polymarket.us/event/mcksno-iaeddir?marketSlug=apdc-mcksno-iaeddir-2027-01-12",
    "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3217798",
-     "title": "US admits the moon landing was faked",
-     "url": "https://polymarket.us/event/fake-moon-landing?marketSlug=usgcc-fake-moon-landing-06-30-2027",
-     "payout": 2.13,
+     "ticker": "pmus-3587869",
+     "title": "McKenzie Snow out as Iowa's education director",
+     "url": "https://polymarket.us/event/mcksno-iaeddir?marketSlug=apdc-mcksno-iaeddir-2027-01-12",
+     "payout": 2.22,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-1323209": {
-   "title": "US debt hits $44 trillion before 2028",
+  "KXEARTHQUAKEJAPAN-30": {
+   "title": "Japan gets an 8.0 earthquake before 2030",
+   "platform": "kalshi",
+   "payout": 2.94,
+   "url": "https://kalshi.com/markets/KXEARTHQUAKEJAPAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Climate and Weather",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXEARTHQUAKEJAPAN-30",
+     "title": "Japan gets an 8.0 earthquake before 2030",
+     "url": "https://kalshi.com/markets/KXEARTHQUAKEJAPAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 2.94,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-3411397": {
+   "title": "Resident Evil Requiem wins Steam Game of the Year",
    "platform": "polymarket_us",
-   "payout": 2.5,
-   "url": "https://polymarket.us/event/usdebt-hi-2027-12-31?marketSlug=tpdoc-usdebt-hi-2027-12-31-gte44t",
+   "payout": 5.0,
+   "url": "https://polymarket.us/event/steam-goty-2027-01-02?marketSlug=tac-steam-goty-2027-01-02-resevi",
    "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1323209",
-     "title": "US debt hits $44 trillion before 2028",
-     "url": "https://polymarket.us/event/usdebt-hi-2027-12-31?marketSlug=tpdoc-usdebt-hi-2027-12-31-gte44t",
-     "payout": 2.5,
+     "ticker": "pmus-3411397",
+     "title": "Resident Evil Requiem wins Steam Game of the Year",
+     "url": "https://polymarket.us/event/steam-goty-2027-01-02?marketSlug=tac-steam-goty-2027-01-02-resevi",
+     "payout": 5.0,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXDOTA2GAME-26DEC280400ECPP-ECP": {
-   "title": "Eclipse wins tonight",
-   "platform": "kalshi",
-   "payout": 2.63,
-   "url": "https://kalshi.com/markets/KXDOTA2GAME?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Sports",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXDOTA2GAME-26DEC280400ECPP-ECP",
-     "title": "Eclipse wins tonight",
-     "url": "https://kalshi.com/markets/KXDOTA2GAME?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 2.63,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXSPACEXMARS-30": {
-   "title": "SpaceX lands something on Mars before 2030",
-   "platform": "kalshi",
-   "payout": 3.7,
-   "url": "https://kalshi.com/markets/KXSPACEXMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+  "pmus-2935106": {
+   "title": "CoreWeave's backlog tops $137.5 billion",
+   "platform": "polymarket_us",
+   "payout": 5.26,
+   "url": "https://polymarket.us/event/crwv-q4rpo-2027-02-25-above?marketSlug=kpic-crwv-q4rpo-2027-02-25-above-137pt5b",
    "category": "Science and Technology",
    "alts": {
-    "kalshi": {
-     "ticker": "KXSPACEXMARS-30",
-     "title": "SpaceX lands something on Mars before 2030",
-     "url": "https://kalshi.com/markets/KXSPACEXMARS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 3.7,
+    "polymarket_us": {
+     "ticker": "pmus-2935106",
+     "title": "CoreWeave's backlog tops $137.5 billion",
+     "url": "https://polymarket.us/event/crwv-q4rpo-2027-02-25-above?marketSlug=kpic-crwv-q4rpo-2027-02-25-above-137pt5b",
+     "payout": 5.26,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXEPL1HBTTS-26DEC29TOTBRI-BTTS": {
-   "title": "Spurs and Brighton both score in the first half",
-   "platform": "kalshi",
-   "payout": 4.55,
-   "url": "https://kalshi.com/markets/KXEPL1HBTTS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Sports",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXEPL1HBTTS-26DEC29TOTBRI-BTTS",
-     "title": "Spurs and Brighton both score in the first half",
-     "url": "https://kalshi.com/markets/KXEPL1HBTTS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 4.55,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3587761": {
-   "title": "Artificial gets a Best Original Screenplay nomination",
+  "pmus-1464604": {
+   "title": "Madonna wins the dance Grammy this year",
    "platform": "polymarket_us",
-   "payout": 6.25,
-   "url": "https://polymarket.us/event/oscars-nom-bstorigscr-2027-01-21?marketSlug=tac-oscars-nom-bstorigscr-2027-01-21-artifi",
+   "payout": 5.88,
+   "url": "https://polymarket.us/event/grammys-bder-2027-02-07?marketSlug=tac-grammys-bder-2027-02-07-ifee",
    "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3587761",
-     "title": "Artificial gets a Best Original Screenplay nomination",
-     "url": "https://polymarket.us/event/oscars-nom-bstorigscr-2027-01-21?marketSlug=tac-oscars-nom-bstorigscr-2027-01-21-artifi",
-     "payout": 6.25,
+     "ticker": "pmus-1464604",
+     "title": "Madonna wins the dance Grammy this year",
+     "url": "https://polymarket.us/event/grammys-bder-2027-02-07?marketSlug=tac-grammys-bder-2027-02-07-ifee",
+     "payout": 5.88,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXTRUMPPARDON-27DEC31-JLOW": {
-   "title": "Trump pardons Jho Low this year",
-   "platform": "kalshi",
-   "payout": 7.69,
-   "url": "https://kalshi.com/markets/KXTRUMPPARDON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Politics",
+  "pmus-234497": {
+   "title": "House midterm turnout lands at 125-130 million",
+   "platform": "polymarket_us",
+   "payout": 10.0,
+   "url": "https://polymarket.us/event/hrep-to-2026-11-03?marketSlug=vtc-hrep-to-2026-11-03-125-130m",
+   "category": "World",
    "alts": {
-    "kalshi": {
-     "ticker": "KXTRUMPPARDON-27DEC31-JLOW",
-     "title": "Trump pardons Jho Low this year",
-     "url": "https://kalshi.com/markets/KXTRUMPPARDON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 7.69,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXTRUMPREMOVE-27JUL01": {
-   "title": "Trump gets impeached and removed before mid-2027",
-   "platform": "kalshi",
-   "payout": 11.11,
-   "url": "https://kalshi.com/markets/KXTRUMPREMOVE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Politics",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXTRUMPREMOVE-27JUL01",
-     "title": "Trump gets impeached and removed before mid-2027",
-     "url": "https://kalshi.com/markets/KXTRUMPREMOVE?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 11.11,
-     "same": true,
-     "sim": 1.0
-    },
     "polymarket_us": {
-     "ticker": "pmus-3372723",
-     "title": "Trump Impeached and Removed?: By December 31, 2027",
-     "url": "https://polymarket.us/event/congress-impchrmv-trump?marketSlug=bpchc-congress-impchrmv-trump-2027-12-31",
-     "payout": 11.11,
-     "same": false,
-     "sim": 0.67
+     "ticker": "pmus-234497",
+     "title": "House midterm turnout lands at 125-130 million",
+     "url": "https://polymarket.us/event/hrep-to-2026-11-03?marketSlug=vtc-hrep-to-2026-11-03-125-130m",
+     "payout": 10.0,
+     "same": true,
+     "sim": 1.0
     }
    }
   },
-  "KXMODELHIGH-27-1550-CLAU": {
-   "title": "Claude is first to hit 1550 on Text Arena",
+  "KXEPL1HTOTAL-26DEC29HULLEE-3": {
+   "title": "Three or more goals before halftime today",
    "platform": "kalshi",
-   "payout": 50.0,
+   "payout": 10.0,
+   "url": "https://kalshi.com/markets/KXEPL1HTOTAL?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Sports",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXEPL1HTOTAL-26DEC29HULLEE-3",
+     "title": "Three or more goals before halftime today",
+     "url": "https://kalshi.com/markets/KXEPL1HTOTAL?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 10.0,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-2714557": {
+   "title": "The US cracks the top 23 happiest countries",
+   "platform": "polymarket_us",
+   "payout": 11.11,
+   "url": "https://polymarket.us/event/whr-us-rank-yr-2027?marketSlug=ccpc-whr-us-rank-yr-2027-23orhi",
+   "category": "Other",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-2714557",
+     "title": "The US cracks the top 23 happiest countries",
+     "url": "https://polymarket.us/event/whr-us-rank-yr-2027?marketSlug=ccpc-whr-us-rank-yr-2027-23orhi",
+     "payout": 11.11,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXMODELHIGH-27-1550-CHAT": {
+   "title": "ChatGPT is first to 1550 on Text Arena",
+   "platform": "kalshi",
+   "payout": 20.0,
    "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Science and Technology",
    "alts": {
     "kalshi": {
-     "ticker": "KXMODELHIGH-27-1550-CLAU",
-     "title": "Claude is first to hit 1550 on Text Arena",
+     "ticker": "KXMODELHIGH-27-1550-CHAT",
+     "title": "ChatGPT is first to 1550 on Text Arena",
      "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 50.0,
+     "payout": 20.0,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-1885750": {
-   "title": "Texas gas tops $4.80 this year",
-   "platform": "polymarket_us",
+  "KXAUCTIONRECORD-27-CLA-110747000": {
+   "title": "A Monet breaks his auction record this year",
+   "platform": "kalshi",
    "payout": 100.0,
-   "url": "https://polymarket.us/event/txgas-highc-20261027-20261231?marketSlug=aaagaspc-txgas-highc-20261027-20261231-gt4pt8000",
-   "category": "Other",
+   "url": "https://kalshi.com/markets/KXAUCTIONRECORD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Entertainment",
    "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-1885750",
-     "title": "Texas gas tops $4.80 this year",
-     "url": "https://polymarket.us/event/txgas-highc-20261027-20261231?marketSlug=aaagaspc-txgas-highc-20261027-20261231-gt4pt8000",
+    "kalshi": {
+     "ticker": "KXAUCTIONRECORD-27-CLA-110747000",
+     "title": "A Monet breaks his auction record this year",
+     "url": "https://kalshi.com/markets/KXAUCTIONRECORD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
      "payout": 100.0,
      "same": true,
      "sim": 1.0
-    },
-    "kalshi": {
-     "ticker": "KXAAAGASMTX-26DEC31-3.2500",
-     "title": "Texas gas prices in Dec 2026",
-     "url": "https://kalshi.com/markets/KXAAAGASMTX?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 16.67,
-     "same": false,
-     "sim": 0.5
     }
    }
   }
