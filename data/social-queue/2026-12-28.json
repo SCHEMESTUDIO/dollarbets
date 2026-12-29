@@ -135,10 +135,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-29T07:33:09.115213+00:00",
+          "tweet_id": "2137814159308050473",
+          "reply_tweet_id": "2137814160914452635"
         },
         "telegram_channel": {
           "posted": false,
@@ -149,6 +149,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "openverse",
+        "id": "6c4d397b-be87-4551-a035-a01548d051b8",
+        "page": "https://commons.wikimedia.org/w/index.php?curid=73389482",
+        "photographer": "PatInver",
+        "license": "CC BY-SA 4.0",
+        "phrases": [
+          "empty gas station night",
+          "highway overpass dusk"
+        ],
+        "tokens": {
+          "input_tokens": 8065,
+          "output_tokens": 37
         }
       }
     }
