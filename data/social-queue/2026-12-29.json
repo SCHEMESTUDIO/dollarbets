@@ -80,10 +80,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-29T22:47:15.387815+00:00",
+          "tweet_id": "2138044201309003966",
+          "reply_tweet_id": "2138044202688934137"
         },
         "telegram_channel": {
           "posted": false,
@@ -94,6 +94,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "11969226",
+        "page": "https://www.pexels.com/photo/wooden-house-on-a-farmland-during-sunset-11969226/",
+        "photographer": "Tom Fisk",
+        "license": "Pexels License",
+        "phrases": [
+          "empty school hallway dusk",
+          "iowa cornfield highway evening"
+        ],
+        "tokens": {
+          "input_tokens": 3396,
+          "output_tokens": 33
         }
       }
     },
