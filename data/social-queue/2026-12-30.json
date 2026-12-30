@@ -80,10 +80,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-30T22:53:29.795634+00:00",
+          "tweet_id": "2138408159576535422",
+          "reply_tweet_id": "2138408160914452833"
         },
         "telegram_channel": {
           "posted": false,
@@ -94,6 +94,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "openverse",
+        "id": "497cbde3-50b5-4a99-8f07-5ddd874f6e9f",
+        "page": "https://commons.wikimedia.org/w/index.php?curid=12363414",
+        "photographer": "Uwebart",
+        "license": "CC BY-SA 3.0",
+        "phrases": [
+          "mexico city skyline dusk",
+          "stone bank columns night"
+        ],
+        "tokens": {
+          "input_tokens": 8049,
+          "output_tokens": 40
         }
       }
     },
