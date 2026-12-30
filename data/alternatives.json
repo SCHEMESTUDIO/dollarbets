@@ -1,170 +1,178 @@
 {
- "generated_at": "2026-12-29T04:14:51.144781+00:00",
+ "generated_at": "2026-12-30T02:32:35.860363+00:00",
  "markets": {
-  "pmus-3587869": {
-   "title": "McKenzie Snow out as Iowa's education director",
+  "pmus-3816477": {
+   "title": "Trump endorses Tucker Carlson first for 2028",
    "platform": "polymarket_us",
-   "payout": 2.22,
-   "url": "https://polymarket.us/event/mcksno-iaeddir?marketSlug=apdc-mcksno-iaeddir-2027-01-12",
+   "payout": 2.27,
+   "url": "https://polymarket.us/event/dontru-uspres-2028?marketSlug=endac-dontru-uspres-2028-tuccar",
    "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3587869",
-     "title": "McKenzie Snow out as Iowa's education director",
-     "url": "https://polymarket.us/event/mcksno-iaeddir?marketSlug=apdc-mcksno-iaeddir-2027-01-12",
-     "payout": 2.22,
+     "ticker": "pmus-3816477",
+     "title": "Trump endorses Tucker Carlson first for 2028",
+     "url": "https://polymarket.us/event/dontru-uspres-2028?marketSlug=endac-dontru-uspres-2028-tuccar",
+     "payout": 2.27,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXEARTHQUAKEJAPAN-30": {
-   "title": "Japan gets an 8.0 earthquake before 2030",
+  "KXNEXTOUTCARBUR-26NOV28-MCAR": {
+   "title": "Mark Carney is the first world leader out",
    "platform": "kalshi",
-   "payout": 2.94,
-   "url": "https://kalshi.com/markets/KXEARTHQUAKEJAPAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Climate and Weather",
+   "payout": 2.27,
+   "url": "https://kalshi.com/markets/KXNEXTOUTCARBUR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Politics",
    "alts": {
     "kalshi": {
-     "ticker": "KXEARTHQUAKEJAPAN-30",
-     "title": "Japan gets an 8.0 earthquake before 2030",
-     "url": "https://kalshi.com/markets/KXEARTHQUAKEJAPAN?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 2.94,
+     "ticker": "KXNEXTOUTCARBUR-26NOV28-MCAR",
+     "title": "Mark Carney is the first world leader out",
+     "url": "https://kalshi.com/markets/KXNEXTOUTCARBUR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 2.27,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3411397": {
-   "title": "Resident Evil Requiem wins Steam Game of the Year",
-   "platform": "polymarket_us",
-   "payout": 5.0,
-   "url": "https://polymarket.us/event/steam-goty-2027-01-02?marketSlug=tac-steam-goty-2027-01-02-resevi",
-   "category": "Other",
+  "KXH1B-29": {
+   "title": "Trump expands high-skill immigration this term",
+   "platform": "kalshi",
+   "payout": 3.7,
+   "url": "https://kalshi.com/markets/KXH1B?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Politics",
    "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3411397",
-     "title": "Resident Evil Requiem wins Steam Game of the Year",
-     "url": "https://polymarket.us/event/steam-goty-2027-01-02?marketSlug=tac-steam-goty-2027-01-02-resevi",
-     "payout": 5.0,
+    "kalshi": {
+     "ticker": "KXH1B-29",
+     "title": "Trump expands high-skill immigration this term",
+     "url": "https://kalshi.com/markets/KXH1B?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 3.7,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-2935106": {
-   "title": "CoreWeave's backlog tops $137.5 billion",
+  "pmus-3956993": {
+   "title": "River scores 92+ on Rotten Tomatoes",
    "platform": "polymarket_us",
-   "payout": 5.26,
-   "url": "https://polymarket.us/event/crwv-q4rpo-2027-02-25-above?marketSlug=kpic-crwv-q4rpo-2027-02-25-above-137pt5b",
-   "category": "Science and Technology",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2935106",
-     "title": "CoreWeave's backlog tops $137.5 billion",
-     "url": "https://polymarket.us/event/crwv-q4rpo-2027-02-25-above?marketSlug=kpic-crwv-q4rpo-2027-02-25-above-137pt5b",
-     "payout": 5.26,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-1464604": {
-   "title": "Madonna wins the dance Grammy this year",
-   "platform": "polymarket_us",
-   "payout": 5.88,
-   "url": "https://polymarket.us/event/grammys-bder-2027-02-07?marketSlug=tac-grammys-bder-2027-02-07-ifee",
+   "payout": 4.76,
+   "url": "https://polymarket.us/event/t-river-2027-01-18?marketSlug=rotc-t-river-2027-01-18-gte92",
    "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1464604",
-     "title": "Madonna wins the dance Grammy this year",
-     "url": "https://polymarket.us/event/grammys-bder-2027-02-07?marketSlug=tac-grammys-bder-2027-02-07-ifee",
-     "payout": 5.88,
+     "ticker": "pmus-3956993",
+     "title": "River scores 92+ on Rotten Tomatoes",
+     "url": "https://polymarket.us/event/t-river-2027-01-18?marketSlug=rotc-t-river-2027-01-18-gte92",
+     "payout": 4.76,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-234497": {
-   "title": "House midterm turnout lands at 125-130 million",
+  "pmus-2147433": {
+   "title": "Louisiana bans new data centers by 2027",
    "platform": "polymarket_us",
-   "payout": 10.0,
-   "url": "https://polymarket.us/event/hrep-to-2026-11-03?marketSlug=vtc-hrep-to-2026-11-03-125-130m",
+   "payout": 4.76,
+   "url": "https://polymarket.us/event/la-datactrmor?marketSlug=lawec-la-datactrmor-2027-12-31",
    "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-234497",
-     "title": "House midterm turnout lands at 125-130 million",
-     "url": "https://polymarket.us/event/hrep-to-2026-11-03?marketSlug=vtc-hrep-to-2026-11-03-125-130m",
-     "payout": 10.0,
+     "ticker": "pmus-2147433",
+     "title": "Louisiana bans new data centers by 2027",
+     "url": "https://polymarket.us/event/la-datactrmor?marketSlug=lawec-la-datactrmor-2027-12-31",
+     "payout": 4.76,
      "same": true,
      "sim": 1.0
-    }
-   }
-  },
-  "KXEPL1HTOTAL-26DEC29HULLEE-3": {
-   "title": "Three or more goals before halftime today",
-   "platform": "kalshi",
-   "payout": 10.0,
-   "url": "https://kalshi.com/markets/KXEPL1HTOTAL?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Sports",
-   "alts": {
+    },
     "kalshi": {
-     "ticker": "KXEPL1HTOTAL-26DEC29HULLEE-3",
-     "title": "Three or more goals before halftime today",
-     "url": "https://kalshi.com/markets/KXEPL1HTOTAL?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 10.0,
-     "same": true,
-     "sim": 1.0
+     "ticker": "KXNYDATACENTERS-27DEC31-T180",
+     "title": "Number of data centers in New York in 2027?",
+     "url": "https://kalshi.com/markets/KXNYDATACENTERS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 14.29,
+     "same": false,
+     "sim": 0.43
     }
    }
   },
-  "pmus-2714557": {
-   "title": "The US cracks the top 23 happiest countries",
+  "pmus-3653966": {
+   "title": "Banxico hikes 25 basis points in May",
    "platform": "polymarket_us",
-   "payout": 11.11,
-   "url": "https://polymarket.us/event/whr-us-rank-yr-2027?marketSlug=ccpc-whr-us-rank-yr-2027-23orhi",
+   "payout": 9.09,
+   "url": "https://polymarket.us/event/banxico-2027-05-06?marketSlug=rdc-banxico-2027-05-06-hike25",
    "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-2714557",
-     "title": "The US cracks the top 23 happiest countries",
-     "url": "https://polymarket.us/event/whr-us-rank-yr-2027?marketSlug=ccpc-whr-us-rank-yr-2027-23orhi",
-     "payout": 11.11,
+     "ticker": "pmus-3653966",
+     "title": "Banxico hikes 25 basis points in May",
+     "url": "https://polymarket.us/event/banxico-2027-05-06?marketSlug=rdc-banxico-2027-05-06-hike25",
+     "payout": 9.09,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-3403266": {
+   "title": "December prices go up, not down",
+   "platform": "polymarket_us",
+   "payout": 12.5,
+   "url": "https://polymarket.us/event/uscpi-dec-mom-2027-01-13?marketSlug=cpic-uscpi-dec-mom-2027-01-13-gt0pt0pct",
+   "category": "Other",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-3403266",
+     "title": "December prices go up, not down",
+     "url": "https://polymarket.us/event/uscpi-dec-mom-2027-01-13?marketSlug=cpic-uscpi-dec-mom-2027-01-13-gt0pt0pct",
+     "payout": 12.5,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "MOON-27DEC31": {
+   "title": "NASA lands a person on the Moon before 2028",
+   "platform": "kalshi",
+   "payout": 22.73,
+   "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Science and Technology",
+   "alts": {
+    "kalshi": {
+     "ticker": "MOON-27DEC31",
+     "title": "NASA lands a person on the Moon before 2028",
+     "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 22.73,
      "same": true,
      "sim": 1.0
     }
    }
   },
   "KXMODELHIGH-27-1550-CHAT": {
-   "title": "ChatGPT is first to 1550 on Text Arena",
+   "title": "ChatGPT hits 1550 on Text Arena first",
    "platform": "kalshi",
-   "payout": 20.0,
+   "payout": 25.0,
    "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Science and Technology",
    "alts": {
     "kalshi": {
      "ticker": "KXMODELHIGH-27-1550-CHAT",
-     "title": "ChatGPT is first to 1550 on Text Arena",
+     "title": "ChatGPT hits 1550 on Text Arena first",
      "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 20.0,
+     "payout": 25.0,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXAUCTIONRECORD-27-CLA-110747000": {
-   "title": "A Monet breaks his auction record this year",
-   "platform": "kalshi",
+  "pmus-1445718": {
+   "title": "One in a Million wins Best Documentary",
+   "platform": "polymarket_us",
    "payout": 100.0,
-   "url": "https://kalshi.com/markets/KXAUCTIONRECORD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "url": "https://polymarket.us/event/oscars-03-14-2027-bestdoc?marketSlug=tac-oscars-03-14-2027-bestdoc-onein",
    "category": "Entertainment",
    "alts": {
-    "kalshi": {
-     "ticker": "KXAUCTIONRECORD-27-CLA-110747000",
-     "title": "A Monet breaks his auction record this year",
-     "url": "https://kalshi.com/markets/KXAUCTIONRECORD?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+    "polymarket_us": {
+     "ticker": "pmus-1445718",
+     "title": "One in a Million wins Best Documentary",
+     "url": "https://polymarket.us/event/oscars-03-14-2027-bestdoc?marketSlug=tac-oscars-03-14-2027-bestdoc-onein",
      "payout": 100.0,
      "same": true,
      "sim": 1.0

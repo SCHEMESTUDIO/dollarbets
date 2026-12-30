@@ -1,0 +1,597 @@
+{
+  "generated_at": "2026-12-30T02:32:35.860865+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 4,
+    "polymarket_us": 6,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "pmus-3816477",
+      "title": "Trump endorses Tucker Carlson first for 2028",
+      "subtitle": "",
+      "payout": 2.27,
+      "tier": "green",
+      "quip": "like naming your backup punter the week one starting quarterback",
+      "yes_price": "0.4400",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2028-11-21T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/dontru-uspres-2028?marketSlug=endac-dontru-uspres-2028-tuccar",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "the barn studio gets a Secret Service detail and better lighting by Friday",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "i was promised a JD Vance era and now i have to relearn everything",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "\"a lot of people are saying Tucker. great guy. weird laugh. tremendous.\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "bow tie to nuclear codes",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "44 cents says the bow tie makes a comeback tour",
+          "mode": 5,
+          "score": 6
+        },
+        {
+          "quip": "like naming your backup punter the week one starting quarterback",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "somewhere Don Jr. is reading this on a treadmill and slowing down",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "i love that the barn guy is somehow in the mix",
+          "mode": 3,
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXNEXTOUTCARBUR-26NOV28-MCAR",
+      "title": "Mark Carney is the first world leader out",
+      "subtitle": "Canada and UK Prime Ministers",
+      "yes_sub_title": "Mark Carney",
+      "no_sub_title": "Mark Carney",
+      "payout": 2.27,
+      "tier": "green",
+      "quip": "Canada going through prime ministers like the Jets go through coaches",
+      "yes_price": "0.4400",
+      "volume": 0.0,
+      "category": "Politics",
+      "close_time": "2035-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXNEXTOUTCARBUR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 59.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "Carney back in a bank so fast his out of office never activates",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "i only learned his name eight months ago and now i have to let go",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "Canada going through prime ministers like the Jets go through coaches",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "goodbye, tall banker man",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "Ottawa remains the least serious capital with the nicest furniture",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "ends like a Marvel post credits scene that nobody stayed for",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "i respect a central banker speedrun this clean, truly",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "2.27 to watch a G7 country do the Spinal Tap drummer bit",
+          "mode": 5,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXH1B-29",
+      "title": "Trump expands high-skill immigration this term",
+      "subtitle": "During Trump's term",
+      "yes_sub_title": "Before Jan 20, 2029",
+      "no_sub_title": "Before Jan 20, 2029",
+      "payout": 3.7,
+      "tier": "yellow",
+      "quip": "every Palo Alto founder weeping gratefully into a nine dollar matcha",
+      "yes_price": "0.2700",
+      "volume": 125195.17,
+      "category": "Politics",
+      "close_time": "2029-01-20T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXH1B?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 81.0,
+      "_specificity": 10,
+      "quip_alts": [
+        {
+          "quip": "\"we want the smart ones. the geniuses. einstein types. i know many einsteins.\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "my immigration lawyer felt a disturbance in the force and billed me for it",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "cap raised, immediately rebranded the Gold Card Platinum Plus Elite",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "visas, but make it VIP",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "like the Lakers waking up in March and deciding defense counts",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "every Palo Alto founder weeping gratefully into a nine dollar matcha",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "27 cents that it's announced beside a giant prop card on an easel",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "honestly let the physicists in, i love the physicists",
+          "mode": 3,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3956993",
+      "title": "River scores 92+ on Rotten Tomatoes",
+      "subtitle": "",
+      "payout": 4.76,
+      "tier": "yellow",
+      "quip": "i will tell everyone i loved it and i will not be watching it",
+      "yes_price": "0.2100",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-01-18T15:00:00Z",
+      "_specificity": 10,
+      "url": "https://polymarket.us/event/t-river-2027-01-18?marketSlug=rotc-t-river-2027-01-18-gte92",
+      "platform": "polymarket_us",
+      "score": 40.0,
+      "quip_alts": [
+        {
+          "quip": "i will tell everyone i loved it and i will not be watching it",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "92 means my mom asks me about it at Easter dinner",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "tote bags printing before anyone finishes the second act",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "certified fresh, whatever that means",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "21 cents on a movie i genuinely cannot describe to you",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "the film version of a 14 seed reaching the Sweet Sixteen",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "every critic typing quietly devastating like they workshopped it together",
+          "mode": 8,
+          "score": 7
+        },
+        {
+          "quip": "i'll catch it in nine months on a plane with half the sound working",
+          "mode": 2,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2147433",
+      "title": "Louisiana bans new data centers by 2027",
+      "subtitle": "",
+      "payout": 4.76,
+      "tier": "yellow",
+      "quip": "like the SEC voting to outlaw the forward pass",
+      "yes_price": "0.2100",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2029-01-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/la-datactrmor?marketSlug=lawec-la-datactrmor-2027-12-31",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "servers relocate forty miles into Mississippi and nothing whatsoever changes",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "a state finally fighting for my power bill and it's LOUISIANA",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "Louisiana legislating before Texas does. nature is healing somehow",
+          "mode": 7,
+          "score": 7.5
+        },
+        {
+          "quip": "no GPUs in the bayou",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "like the SEC voting to outlaw the forward pass",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "i'm rooting for the gators on this one, sincerely",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "some permit guy already driving to Baton Rouge with a cooler of boudin",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "21 cents on Louisiana being first at something, respectfully",
+          "mode": 5,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3653966",
+      "title": "Banxico hikes 25 basis points in May",
+      "subtitle": "",
+      "payout": 9.09,
+      "tier": "orange",
+      "quip": "i have never once thought about Banxico and suddenly i have takes",
+      "yes_price": "0.1100",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-05-21T03:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/banxico-2027-05-06?marketSlug=rdc-banxico-2027-05-06-hike25",
+      "platform": "polymarket_us",
+      "score": 40.0,
+      "quip_alts": [
+        {
+          "quip": "i have never once thought about Banxico and suddenly i have takes",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "chair walks in, everyone expects a cut, he says we go UP",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "peso season begins now",
+          "mode": 9,
+          "score": 3.5
+        },
+        {
+          "quip": "9 to 1 that somebody in Mexico City loses a wager to their boss",
+          "mode": 5,
+          "score": 6
+        },
+        {
+          "quip": "like going for two while already up eight with four minutes left",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "every macro guy on the timeline becomes fluent in Spanish overnight",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "i love a central bank that still believes in hiking, so brave",
+          "mode": 3,
+          "score": 7.5
+        },
+        {
+          "quip": "the Fed watching with the quiet shame of a man who folded",
+          "mode": 7,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3403266",
+      "title": "December prices go up, not down",
+      "subtitle": "",
+      "payout": 12.5,
+      "tier": "orange",
+      "quip": "i paid eleven dollars for a bagel this morning so yes, obviously",
+      "yes_price": "0.0800",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-28T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/uscpi-dec-mom-2027-01-13?marketSlug=cpic-uscpi-dec-mom-2027-01-13-gt0pt0pct",
+      "platform": "polymarket_us",
+      "score": 55.0,
+      "quip_alts": [
+        {
+          "quip": "i paid eleven dollars for a bagel this morning so yes, obviously",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "8 cents that things cost money. eight whole cents",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "prices do the thing",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "\"inflation is DOWN.\" sir, it's up. \"that's what i said. down.\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "like picking Alabama against a MAC school in September at home",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "December arrives and the eggnog quietly gains a surcharge",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "nothing more American than the number going up forever",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "my grocery receipt knew this back in October and said nothing",
+          "mode": 2,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "MOON-27DEC31",
+      "title": "NASA lands a person on the Moon before 2028",
+      "subtitle": "Moon landing",
+      "yes_sub_title": "Before 2028",
+      "no_sub_title": "Before 2028",
+      "payout": 22.73,
+      "tier": "red",
+      "quip": "Russia watching from a 1974 control room with one working bulb",
+      "yes_price": "0.0440",
+      "volume": 244381.73,
+      "category": "Science and Technology",
+      "close_time": "2027-12-31T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 129.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "flag goes in, first words are him asking if there's service",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "22.73 is a tank of gas and a quarter million miles",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "the Apollo 13 guys did this with a slide rule and duct tape",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "i am taking the day off work for this and my boss is warned",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "\"we're going back to the moon. frankly, we never left. complicated story.\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "Artemis, call me back",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "a human being on the MOON. sorry. i need a second",
+          "mode": 3,
+          "score": 8.5
+        },
+        {
+          "quip": "Russia watching from a 1974 control room with one working bulb",
+          "mode": 7,
+          "score": 9
+        }
+      ]
+    },
+    {
+      "ticker": "KXMODELHIGH-27-1550-CHAT",
+      "title": "ChatGPT hits 1550 on Text Arena first",
+      "subtitle": "Before 2027",
+      "yes_sub_title": "ChatGPT",
+      "no_sub_title": "ChatGPT",
+      "payout": 25.0,
+      "tier": "red",
+      "quip": "Claude guys explaining the benchmark was never really the point",
+      "yes_price": "0.0400",
+      "volume": 170131.22,
+      "category": "Science and Technology",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 131.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "my e-girl gets smarter, i get dumber, feels like a fair trade",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "the Yankees winning again. nobody throws a parade for payroll",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "Altman posts one lowercase word and three companies lose a billion dollars",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "number go up, again",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "25 to 1 on a leaderboard i cannot explain to my dad",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "\"as a large language model, i am humbled to accept this honor\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "i'm rooting for the underdog here and the underdog is Google",
+          "mode": 3,
+          "score": 8.5
+        },
+        {
+          "quip": "Claude guys explaining the benchmark was never really the point",
+          "mode": 7,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1445718",
+      "title": "One in a Million wins Best Documentary",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "a film called One in a Million paying a hundred to one. i'm listening",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-03-29T03:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/oscars-03-14-2027-bestdoc?marketSlug=tac-oscars-03-14-2027-bestdoc-onein",
+      "platform": "polymarket_us",
+      "score": 33.0,
+      "quip_alts": [
+        {
+          "quip": "a film called One in a Million paying a hundred to one. i'm listening",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "i have seen zero of these and i will be loud about all of them",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "director thanks his mother, orchestra plays him off in nine seconds flat",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "the title did the work",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "the one category where my entire ballot goes to die every year",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "documentary people are the last honest men left in Hollywood",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "beating a Netflix doc about a scammer, which never happens",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "a 16 seed cutting down the nets while every bracket burns",
+          "mode": 6,
+          "score": 8.5
+        }
+      ]
+    }
+  ]
+}
