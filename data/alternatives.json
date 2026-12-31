@@ -1,145 +1,145 @@
 {
- "generated_at": "2026-12-30T02:32:35.860363+00:00",
+ "generated_at": "2026-12-31T02:15:28.937786+00:00",
  "markets": {
-  "pmus-3816477": {
-   "title": "Trump endorses Tucker Carlson first for 2028",
-   "platform": "polymarket_us",
-   "payout": 2.27,
-   "url": "https://polymarket.us/event/dontru-uspres-2028?marketSlug=endac-dontru-uspres-2028-tuccar",
-   "category": "World",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3816477",
-     "title": "Trump endorses Tucker Carlson first for 2028",
-     "url": "https://polymarket.us/event/dontru-uspres-2028?marketSlug=endac-dontru-uspres-2028-tuccar",
-     "payout": 2.27,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXNEXTOUTCARBUR-26NOV28-MCAR": {
-   "title": "Mark Carney is the first world leader out",
+  "KXNHLF10G-26DEC30TORLA-Y": {
+   "title": "A goal lands in the first ten minutes tonight",
    "platform": "kalshi",
-   "payout": 2.27,
-   "url": "https://kalshi.com/markets/KXNEXTOUTCARBUR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Politics",
+   "payout": 1.64,
+   "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Sports",
    "alts": {
     "kalshi": {
-     "ticker": "KXNEXTOUTCARBUR-26NOV28-MCAR",
-     "title": "Mark Carney is the first world leader out",
-     "url": "https://kalshi.com/markets/KXNEXTOUTCARBUR?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 2.27,
+     "ticker": "KXNHLF10G-26DEC30TORLA-Y",
+     "title": "A goal lands in the first ten minutes tonight",
+     "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 1.64,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXH1B-29": {
-   "title": "Trump expands high-skill immigration this term",
-   "platform": "kalshi",
-   "payout": 3.7,
-   "url": "https://kalshi.com/markets/KXH1B?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Politics",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXH1B-29",
-     "title": "Trump expands high-skill immigration this term",
-     "url": "https://kalshi.com/markets/KXH1B?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 3.7,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3956993": {
-   "title": "River scores 92+ on Rotten Tomatoes",
+  "pmus-3118254": {
+   "title": "Alaska diesel stays above $5.30 this month",
    "platform": "polymarket_us",
-   "payout": 4.76,
-   "url": "https://polymarket.us/event/t-river-2027-01-18?marketSlug=rotc-t-river-2027-01-18-gte92",
-   "category": "Entertainment",
+   "payout": 2.33,
+   "url": "https://polymarket.us/event/akdsl-month-2026-12-31?marketSlug=aaagaspc-akdsl-month-2026-12-31-gt5pt3000",
+   "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3956993",
-     "title": "River scores 92+ on Rotten Tomatoes",
-     "url": "https://polymarket.us/event/t-river-2027-01-18?marketSlug=rotc-t-river-2027-01-18-gte92",
-     "payout": 4.76,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-2147433": {
-   "title": "Louisiana bans new data centers by 2027",
-   "platform": "polymarket_us",
-   "payout": 4.76,
-   "url": "https://polymarket.us/event/la-datactrmor?marketSlug=lawec-la-datactrmor-2027-12-31",
-   "category": "World",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-2147433",
-     "title": "Louisiana bans new data centers by 2027",
-     "url": "https://polymarket.us/event/la-datactrmor?marketSlug=lawec-la-datactrmor-2027-12-31",
-     "payout": 4.76,
+     "ticker": "pmus-3118254",
+     "title": "Alaska diesel stays above $5.30 this month",
+     "url": "https://polymarket.us/event/akdsl-month-2026-12-31?marketSlug=aaagaspc-akdsl-month-2026-12-31-gt5pt3000",
+     "payout": 2.33,
      "same": true,
      "sim": 1.0
     },
     "kalshi": {
-     "ticker": "KXNYDATACENTERS-27DEC31-T180",
-     "title": "Number of data centers in New York in 2027?",
-     "url": "https://kalshi.com/markets/KXNYDATACENTERS?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 14.29,
+     "ticker": "KXDIESELMONAK-26DEC31-T6.5000",
+     "title": "Alaska diesel prices in Dec 2026",
+     "url": "https://kalshi.com/markets/KXDIESELMONAK?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 11.11,
      "same": false,
-     "sim": 0.43
+     "sim": 0.4
     }
    }
   },
-  "pmus-3653966": {
-   "title": "Banxico hikes 25 basis points in May",
-   "platform": "polymarket_us",
-   "payout": 9.09,
-   "url": "https://polymarket.us/event/banxico-2027-05-06?marketSlug=rdc-banxico-2027-05-06-hike25",
-   "category": "Other",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3653966",
-     "title": "Banxico hikes 25 basis points in May",
-     "url": "https://polymarket.us/event/banxico-2027-05-06?marketSlug=rdc-banxico-2027-05-06-hike25",
-     "payout": 9.09,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3403266": {
-   "title": "December prices go up, not down",
-   "platform": "polymarket_us",
-   "payout": 12.5,
-   "url": "https://polymarket.us/event/uscpi-dec-mom-2027-01-13?marketSlug=cpic-uscpi-dec-mom-2027-01-13-gt0pt0pct",
-   "category": "Other",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3403266",
-     "title": "December prices go up, not down",
-     "url": "https://polymarket.us/event/uscpi-dec-mom-2027-01-13?marketSlug=cpic-uscpi-dec-mom-2027-01-13-gt0pt0pct",
-     "payout": 12.5,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "MOON-27DEC31": {
-   "title": "NASA lands a person on the Moon before 2028",
+  "KXNEXTOUTTAKLAI-26NOV28-LCHI": {
+   "title": "Lai leaves office before Japan's Takaichi",
    "platform": "kalshi",
-   "payout": 22.73,
-   "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "payout": 2.78,
+   "url": "https://kalshi.com/markets/KXNEXTOUTTAKLAI?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Politics",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXNEXTOUTTAKLAI-26NOV28-LCHI",
+     "title": "Lai leaves office before Japan's Takaichi",
+     "url": "https://kalshi.com/markets/KXNEXTOUTTAKLAI?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 2.78,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-3991745": {
+   "title": "320+ ships move through the Suez next week",
+   "platform": "polymarket_us",
+   "payout": 3.23,
+   "url": "https://polymarket.us/event/suez-week-2027-01-10?marketSlug=stsc-suez-week-2027-01-10-ge320",
+   "category": "World",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-3991745",
+     "title": "320+ ships move through the Suez next week",
+     "url": "https://polymarket.us/event/suez-week-2027-01-10?marketSlug=stsc-suez-week-2027-01-10-ge320",
+     "payout": 3.23,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-426208": {
+   "title": "Jon Ossoff wins the 2028 Democratic nomination",
+   "platform": "polymarket_us",
+   "payout": 4.35,
+   "url": "https://polymarket.us/event/uspres-nom-dem-2028?marketSlug=enwc-uspres-nom-dem-2028-jonoss",
+   "category": "World",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-426208",
+     "title": "Jon Ossoff wins the 2028 Democratic nomination",
+     "url": "https://polymarket.us/event/uspres-nom-dem-2028?marketSlug=enwc-uspres-nom-dem-2028-jonoss",
+     "payout": 4.35,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXTRUMPSNL-29": {
+   "title": "Trump hosts SNL before his term ends",
+   "platform": "kalshi",
+   "payout": 7.69,
+   "url": "https://kalshi.com/markets/KXTRUMPSNL?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Politics",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXTRUMPSNL-29",
+     "title": "Trump hosts SNL before his term ends",
+     "url": "https://kalshi.com/markets/KXTRUMPSNL?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 7.69,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-2639456": {
+   "title": "Pen\u00e9lope Cruz wins Best Supporting Actress",
+   "platform": "polymarket_us",
+   "payout": 8.33,
+   "url": "https://polymarket.us/event/cca-01-03-2027-bestsupactre?marketSlug=tac-cca-01-03-2027-bestsupactre-pencru",
+   "category": "Entertainment",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-2639456",
+     "title": "Pen\u00e9lope Cruz wins Best Supporting Actress",
+     "url": "https://polymarket.us/event/cca-01-03-2027-bestsupactre?marketSlug=tac-cca-01-03-2027-bestsupactre-pencru",
+     "payout": 8.33,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXGROK-GROK48-27JAN01": {
+   "title": "SpaceX ships Grok 4.8 before 2027",
+   "platform": "kalshi",
+   "payout": 20.0,
+   "url": "https://kalshi.com/markets/KXGROK?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Science and Technology",
    "alts": {
     "kalshi": {
-     "ticker": "MOON-27DEC31",
-     "title": "NASA lands a person on the Moon before 2028",
-     "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 22.73,
+     "ticker": "KXGROK-GROK48-27JAN01",
+     "title": "SpaceX ships Grok 4.8 before 2027",
+     "url": "https://kalshi.com/markets/KXGROK?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 20.0,
      "same": true,
      "sim": 1.0
     }
@@ -148,7 +148,7 @@
   "KXMODELHIGH-27-1550-CHAT": {
    "title": "ChatGPT hits 1550 on Text Arena first",
    "platform": "kalshi",
-   "payout": 25.0,
+   "payout": 33.33,
    "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Science and Technology",
    "alts": {
@@ -156,26 +156,34 @@
      "ticker": "KXMODELHIGH-27-1550-CHAT",
      "title": "ChatGPT hits 1550 on Text Arena first",
      "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 25.0,
+     "payout": 33.33,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-1445718": {
-   "title": "One in a Million wins Best Documentary",
+  "pmus-3403331": {
+   "title": "Core CPI comes in above 3% in December",
    "platform": "polymarket_us",
    "payout": 100.0,
-   "url": "https://polymarket.us/event/oscars-03-14-2027-bestdoc?marketSlug=tac-oscars-03-14-2027-bestdoc-onein",
-   "category": "Entertainment",
+   "url": "https://polymarket.us/event/uscpicore-dec-yoy-2027-01-13?marketSlug=cpic-uscpicore-dec-yoy-2027-01-13-gt3pt0pct",
+   "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1445718",
-     "title": "One in a Million wins Best Documentary",
-     "url": "https://polymarket.us/event/oscars-03-14-2027-bestdoc?marketSlug=tac-oscars-03-14-2027-bestdoc-onein",
+     "ticker": "pmus-3403331",
+     "title": "Core CPI comes in above 3% in December",
+     "url": "https://polymarket.us/event/uscpicore-dec-yoy-2027-01-13?marketSlug=cpic-uscpicore-dec-yoy-2027-01-13-gt3pt0pct",
      "payout": 100.0,
      "same": true,
      "sim": 1.0
+    },
+    "kalshi": {
+     "ticker": "KXCPICOREHEADMOM-27JAN13",
+     "title": "Will core CPI be above headline CPI in December?",
+     "url": "https://kalshi.com/markets/KXCPICOREHEADMOM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": null,
+     "same": false,
+     "sim": 0.6
     }
    }
   }

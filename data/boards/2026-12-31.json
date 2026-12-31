@@ -1,0 +1,598 @@
+{
+  "generated_at": "2026-12-31T02:15:28.939544+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 5,
+    "polymarket_us": 5,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "KXNHLF10G-26DEC30TORLA-Y",
+      "title": "A goal lands in the first ten minutes tonight",
+      "subtitle": "TOR vs LA (Dec 30)",
+      "yes_sub_title": "Goal in first 10 min",
+      "no_sub_title": "Goal in first 10 min",
+      "payout": 1.64,
+      "tier": "green",
+      "quip": "Toronto scores first then apologizes for the next fifty minutes",
+      "yes_price": "0.6100",
+      "volume": 1734.41,
+      "category": "Sports",
+      "close_time": "2027-01-02T03:00:00Z",
+      "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 81.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "i have never once been in my seat by minute ten",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "beer guy still in line, misses the whole celebration",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "early goal, early bedtime",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "Chekhov's wrister, fired in the opening shift",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "1.64 for the exact ten minutes i spend finding parking",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "Toronto scores first then apologizes for the next fifty minutes",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "\"honey GET in here\" and then nothing happens for two hours",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "a goal before your coat is off is pure electricity",
+          "mode": 3,
+          "score": 5.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3118254",
+      "title": "Alaska diesel stays above $5.30 this month",
+      "subtitle": "",
+      "payout": 2.33,
+      "tier": "green",
+      "quip": "$5.30 a gallon and two of those dollars are helicopter",
+      "yes_price": "0.4300",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-08T04:59:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/akdsl-month-2026-12-31?marketSlug=aaagaspc-akdsl-month-2026-12-31-gt5pt3000",
+      "platform": "polymarket_us",
+      "score": 35.0,
+      "quip_alts": [
+        {
+          "quip": "i have never pumped diesel in my life and i still feel robbed",
+          "mode": 2,
+          "score": 6.5
+        },
+        {
+          "quip": "$5.30 a gallon and two of those dollars are helicopter",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "every truck in Fairbanks now idling out of pure spite",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "Alaska charges admission",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "\"that'll be ninety four dollars.\" sir i bought gas and a hot dog",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "Ice Road Truckers except the entire season is one receipt",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "diesel guys are the last honest men in this country",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "the lower 48 crying about $3 gas, adorable",
+          "mode": 7,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXNEXTOUTTAKLAI-26NOV28-LCHI",
+      "title": "Lai leaves office before Japan's Takaichi",
+      "subtitle": "Japan PM and Taiwan President",
+      "yes_sub_title": "Lai Ching-te",
+      "no_sub_title": "Lai Ching-te",
+      "payout": 2.78,
+      "tier": "green",
+      "quip": "two coaches on the hot seat, one has a scarier athletic director",
+      "yes_price": "0.3600",
+      "volume": 19.32,
+      "category": "Politics",
+      "close_time": "2035-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXNEXTOUTTAKLAI?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 74.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "i read four explainers and i'm still going entirely on vibes",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "two coaches on the hot seat, one has a scarier athletic director",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "somewhere in Taipei a bar hangs a countdown clock above the taps",
+          "mode": 1,
+          "score": 6
+        },
+        {
+          "quip": "geopolitics fantasy league",
+          "mode": 9,
+          "score": 4.5
+        },
+        {
+          "quip": "Survivor: Pacific Rim, immunity idol is a semiconductor",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "putting two heads of state in a footrace is incredible television",
+          "mode": 3,
+          "score": 7
+        },
+        {
+          "quip": "2.78 payout and a crash course in two constitutions",
+          "mode": 5,
+          "score": 6
+        },
+        {
+          "quip": "Japan's revolving door finally has competition and i'm invested",
+          "mode": 7,
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3991745",
+      "title": "320+ ships move through the Suez next week",
+      "subtitle": "",
+      "payout": 3.23,
+      "tier": "yellow",
+      "quip": "like merging onto the 405 if every car were a building",
+      "yes_price": "0.3100",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-01-26T14:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/suez-week-2027-01-10?marketSlug=stsc-suez-week-2027-01-10-ge320",
+      "platform": "polymarket_us",
+      "score": 40.0,
+      "quip_alts": [
+        {
+          "quip": "i tracked a container ship for six hours once and felt alive",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "320 ships and one guy with a clipboard counting every single one",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "boat count. elite content",
+          "mode": 9,
+          "score": 4.5
+        },
+        {
+          "quip": "the Ever Given still sitting in everybody's rearview mirror",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "like merging onto the 405 if every car were a building",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "insurance underwriters cautiously peeling off one layer of hazard pay",
+          "mode": 1,
+          "score": 6
+        },
+        {
+          "quip": "enormous boats through a little ditch, greatest show on earth",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "\"all clear,\" says a man with binoculars and no authority",
+          "mode": 4,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-426208",
+      "title": "Jon Ossoff wins the 2028 Democratic nomination",
+      "subtitle": "",
+      "payout": 4.35,
+      "tier": "yellow",
+      "quip": "\"i'm Jon Ossoff and i approve this message\" sir, the ads never stopped",
+      "yes_price": "0.2300",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2028-08-25T03:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/uspres-nom-dem-2028?marketSlug=enwc-uspres-nom-dem-2028-jonoss",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "i had to google his face and i've donated to him twice",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "Democrats speedrunning another polite man with excellent hair",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "every Brooklyn podcast host becomes a Georgia expert overnight",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "the runoff guy returns",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "$4.35 on a man whose entire brand is a January runoff",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "\"i'm Jon Ossoff and i approve this message\" sir, the ads never stopped",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "Georgia to the top of the ticket is the SEC pipeline working",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "young senator, clean suit, zero scandals. honestly i'm listening",
+          "mode": 3,
+          "score": 5
+        }
+      ]
+    },
+    {
+      "ticker": "KXTRUMPSNL-29",
+      "title": "Trump hosts SNL before his term ends",
+      "subtitle": "Before Jan 20, 2029",
+      "yes_sub_title": "Before Jan 20, 2029",
+      "no_sub_title": "Before Jan 20, 2029",
+      "payout": 7.69,
+      "tier": "orange",
+      "quip": "half the cast calling in with the same stomach bug",
+      "yes_price": "0.1300",
+      "volume": 37482.03,
+      "category": "Politics",
+      "close_time": "2029-01-20T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXTRUMPSNL?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 86.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "cold open writes itself, then resigns",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "i would watch every second. i hate that about me",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "\"live from New York\" followed by forty minutes on tariffs",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "Lorne Michaels quietly doing math on his own legacy",
+          "mode": 8,
+          "score": 7
+        },
+        {
+          "quip": "weekend update updates nothing",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "half the cast calling in with the same stomach bug",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "7.69 payout and the worst monologue since the last one",
+          "mode": 5,
+          "score": 6
+        },
+        {
+          "quip": "a Trump and Shane Gillis sketch would genuinely end me",
+          "mode": 3,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2639456",
+      "title": "Pen\u00e9lope Cruz wins Best Supporting Actress",
+      "subtitle": "",
+      "payout": 8.33,
+      "tier": "orange",
+      "quip": "Javier Bardem standing up two full seconds early again",
+      "yes_price": "0.1200",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-01-18T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/cca-01-03-2027-bestsupactre?marketSlug=tac-cca-01-03-2027-bestsupactre-pencru",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "i would clap for Pen\u00e9lope Cruz in a Verizon commercial",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "Almod\u00f3var's muse collecting hardware like it's a hobby. love it here",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "Javier Bardem standing up two full seconds early again",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "Spain remains undefeated",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "Vicky Cristina Barcelona rewired me and i never recovered",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "8.33 payout and a speech delivered in two languages",
+          "mode": 5,
+          "score": 6
+        },
+        {
+          "quip": "Critics Choice is the preseason nobody admits to watching",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "\"and the winner is\" buddy, i've known since October",
+          "mode": 4,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXGROK-GROK48-27JAN01",
+      "title": "SpaceX ships Grok 4.8 before 2027",
+      "subtitle": "Grok 4.8 or greater",
+      "yes_sub_title": "Before Jan 1, 2027",
+      "no_sub_title": "Before Jan 1, 2027",
+      "payout": 20.0,
+      "tier": "red",
+      "quip": "HAL 9000 except he posts through it",
+      "yes_price": "0.0500",
+      "volume": 82232.2,
+      "category": "Science and Technology",
+      "close_time": "2027-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXGROK?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 146.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "Falcon 9 now ships with a chatbot that calls you king",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "i can no longer tell which Elon company does what",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "rocket company. language model. sure",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "\"Grok, deorbit the Starlink.\" \"say less, legend\"",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "$20 for the week a rocket company starts shipping sentences",
+          "mode": 5,
+          "score": 6.5
+        },
+        {
+          "quip": "Tesla pushes an update and renames your car Grok overnight",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "HAL 9000 except he posts through it",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "put the model on the rocket. genuinely, i want this",
+          "mode": 3,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXMODELHIGH-27-1550-CHAT",
+      "title": "ChatGPT hits 1550 on Text Arena first",
+      "subtitle": "Before 2027",
+      "yes_sub_title": "ChatGPT",
+      "no_sub_title": "ChatGPT",
+      "payout": 33.33,
+      "tier": "red",
+      "quip": "\"Great question!\" it says, running out the clock",
+      "yes_price": "0.0300",
+      "volume": 179250.48,
+      "category": "Science and Technology",
+      "close_time": "2027-01-01T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 131.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "i've been polite to it for two years purely as insurance",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "Sam Altman posts one lowercase word and a trillion dollars moves",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "the incumbent stays boring",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "Yankees fandom, except the Yankee is a text box",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "33 to one on the most visited website in America",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "\"Great question!\" it says, running out the clock",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "Skynet arrives and still offers me a follow up summary",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "a leaderboard nobody can see and i am fully locked in",
+          "mode": 3,
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3403331",
+      "title": "Core CPI comes in above 3% in December",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "\"core excludes food and energy.\" great. i consume neither",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-28T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/uscpicore-dec-yoy-2027-01-13?marketSlug=cpic-uscpicore-dec-yoy-2027-01-13-gt3pt0pct",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "a hundred dollars, which by December covers most of a burrito",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "i've started telling people i genuinely prefer staying in",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "Powell's replacement alone with a spreadsheet, whispering transitory",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "prices do that sometimes",
+          "mode": 9,
+          "score": 7
+        },
+        {
+          "quip": "the egg guys emerging from hibernation",
+          "mode": 7,
+          "score": 7
+        },
+        {
+          "quip": "\"core excludes food and energy.\" great. i consume neither",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "shrinkflation Thanksgiving where the turkey is a Cornish hen",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "nothing unites this country like yelling about a chicken sandwich",
+          "mode": 3,
+          "score": 6.5
+        }
+      ]
+    }
+  ]
+}

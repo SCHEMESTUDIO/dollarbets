@@ -1,0 +1,436 @@
+{
+  "generated_at": "2026-12-31T02:16:14.080065+00:00",
+  "board_type": "combo-meal",
+  "board_name": "the combo meal",
+  "market_count": 10,
+  "source": "odds_api",
+  "tier_mix": {
+    "green": 10
+  },
+  "sport_mix": {
+    "Multi": 9,
+    "NCAAB": 1
+  },
+  "board": [
+    {
+      "ticker": "PARLAY-88168D60",
+      "title": "Wake Forest Demon Deacons wins + Los Angeles Kings wins",
+      "payout": 2.71,
+      "tier": "green",
+      "quip": "routine maintenance",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "draftkings",
+      "platform_display": "DraftKings",
+      "url": "https://sportsbook.draftkings.com/?outcomes=0ML87772482_1",
+      "sport": "americanfootball_ncaaf",
+      "sport_display": "Multi",
+      "matchup": "BYU Cougars @ Wake Forest Demon Deacons + Toronto Maple Leafs @ Los Angeles Kings",
+      "market_type": "2-leg parlay",
+      "american_odds": 171,
+      "implied_probability": 0.37,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "BYU Cougars @ Wake Forest Demon Deacons",
+          "pick": "Wake Forest Demon Deacons wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sportsbook.draftkings.com/?outcomes=0ML87772482_1",
+          "commence_time": "2027-01-15T00:30:00Z"
+        },
+        {
+          "matchup": "Toronto Maple Leafs @ Los Angeles Kings",
+          "pick": "Los Angeles Kings wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sportsbook.draftkings.com/?outcomes=0ML87828434_1",
+          "commence_time": "2026-12-31T03:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-31T03:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-C5252A57",
+      "title": "Dallas Cowboys wins + Los Angeles Kings wins",
+      "payout": 2.71,
+      "tier": "green",
+      "quip": "no surprises here",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44086-3451356-5411392&type=Single",
+      "sport": "americanfootball_nfl",
+      "sport_display": "Multi",
+      "matchup": "New York Giants @ Dallas Cowboys + Toronto Maple Leafs @ Los Angeles Kings",
+      "market_type": "2-leg parlay",
+      "american_odds": 171,
+      "implied_probability": 0.37,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "New York Giants @ Dallas Cowboys",
+          "pick": "Dallas Cowboys wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44086-3451356-5411392&type=Single",
+          "commence_time": "2027-01-03T18:01:00Z"
+        },
+        {
+          "matchup": "Toronto Maple Leafs @ Los Angeles Kings",
+          "pick": "Los Angeles Kings wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180304-1586013873-2371040143&type=Single",
+          "commence_time": "2026-12-31T03:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-31T03:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-D02D10C5",
+      "title": "Northern Arizona Lumberjacks wins + Wake Forest Demon Deacons wins",
+      "payout": 2.72,
+      "tier": "green",
+      "quip": "no surprises here",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "draftkings",
+      "platform_display": "DraftKings",
+      "url": "https://sportsbook.draftkings.com/?outcomes=0ML87863561_3",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Northern Arizona Lumberjacks @ Weber State Wildcats + BYU Cougars @ Wake Forest Demon Deacons",
+      "market_type": "2-leg parlay",
+      "american_odds": 172,
+      "implied_probability": 0.368,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Northern Arizona Lumberjacks @ Weber State Wildcats",
+          "pick": "Northern Arizona Lumberjacks wins",
+          "odds": -153,
+          "implied_prob": "60%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sportsbook.draftkings.com/?outcomes=0ML87863561_3",
+          "commence_time": "2026-12-31T21:00:00Z"
+        },
+        {
+          "matchup": "BYU Cougars @ Wake Forest Demon Deacons",
+          "pick": "Wake Forest Demon Deacons wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sportsbook.draftkings.com/?outcomes=0ML87772482_1",
+          "commence_time": "2027-01-15T00:30:00Z"
+        }
+      ],
+      "close_time": "2026-12-31T21:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-60F06AE4",
+      "title": "Northern Arizona Lumberjacks wins + Los Angeles Kings wins",
+      "payout": 2.72,
+      "tier": "green",
+      "quip": "just showing up",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "draftkings",
+      "platform_display": "DraftKings",
+      "url": "https://sportsbook.draftkings.com/?outcomes=0ML87863561_3",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Northern Arizona Lumberjacks @ Weber State Wildcats + Toronto Maple Leafs @ Los Angeles Kings",
+      "market_type": "2-leg parlay",
+      "american_odds": 172,
+      "implied_probability": 0.368,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Northern Arizona Lumberjacks @ Weber State Wildcats",
+          "pick": "Northern Arizona Lumberjacks wins",
+          "odds": -153,
+          "implied_prob": "60%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sportsbook.draftkings.com/?outcomes=0ML87863561_3",
+          "commence_time": "2026-12-31T21:00:00Z"
+        },
+        {
+          "matchup": "Toronto Maple Leafs @ Los Angeles Kings",
+          "pick": "Los Angeles Kings wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sportsbook.draftkings.com/?outcomes=0ML87828434_1",
+          "commence_time": "2026-12-31T03:10:00Z"
+        }
+      ],
+      "close_time": "2026-12-31T03:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-696B8EF7",
+      "title": "Dallas Cowboys wins + Saint Louis Billikens +10.5",
+      "payout": 2.72,
+      "tier": "green",
+      "quip": "routine maintenance",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "fanduel",
+      "platform_display": "FanDuel",
+      "url": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636180093&selectionId=50189",
+      "sport": "americanfootball_nfl",
+      "sport_display": "Multi",
+      "matchup": "New York Giants @ Dallas Cowboys + Saint Louis Billikens @ Fordham Rams",
+      "market_type": "2-leg parlay",
+      "american_odds": 172,
+      "implied_probability": 0.367,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "New York Giants @ Dallas Cowboys",
+          "pick": "Dallas Cowboys wins",
+          "odds": -154,
+          "implied_prob": "61%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636180093&selectionId=50189",
+          "commence_time": "2027-01-03T18:01:00Z"
+        },
+        {
+          "matchup": "Saint Louis Billikens @ Fordham Rams",
+          "pick": "Saint Louis Billikens +10.5",
+          "odds": -154,
+          "implied_prob": "61%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637543833&selectionId=3602702",
+          "commence_time": "2026-12-31T00:03:26Z"
+        }
+      ],
+      "close_time": "2026-12-31T00:03:26Z"
+    },
+    {
+      "ticker": "PARLAY-0B794AC3",
+      "title": "Dallas Cowboys wins + Under 8.5",
+      "payout": 2.72,
+      "tier": "green",
+      "quip": "tuesday energy",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "fanduel",
+      "platform_display": "FanDuel",
+      "url": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636180093&selectionId=50189",
+      "sport": "americanfootball_nfl",
+      "sport_display": "Multi",
+      "matchup": "New York Giants @ Dallas Cowboys + Buffalo Sabres @ Florida Panthers",
+      "market_type": "2-leg parlay",
+      "american_odds": 172,
+      "implied_probability": 0.367,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "New York Giants @ Dallas Cowboys",
+          "pick": "Dallas Cowboys wins",
+          "odds": -154,
+          "implied_prob": "61%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636180093&selectionId=50189",
+          "commence_time": "2027-01-03T18:01:00Z"
+        },
+        {
+          "matchup": "Buffalo Sabres @ Florida Panthers",
+          "pick": "Under 8.5",
+          "odds": -154,
+          "implied_prob": "61%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636862668&selectionId=7017912",
+          "commence_time": "2026-12-31T00:08:20Z"
+        }
+      ],
+      "close_time": "2026-12-31T00:08:20Z"
+    },
+    {
+      "ticker": "PARLAY-120C251A",
+      "title": "Saint Louis Billikens +10.5 + Under 8.5",
+      "payout": 2.72,
+      "tier": "green",
+      "quip": "rent money",
+      "yes_price": "0.37",
+      "category": "sports-parlay",
+      "platform": "fanduel",
+      "platform_display": "FanDuel",
+      "url": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637543833&selectionId=3602702",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Saint Louis Billikens @ Fordham Rams + Buffalo Sabres @ Florida Panthers",
+      "market_type": "2-leg parlay",
+      "american_odds": 172,
+      "implied_probability": 0.367,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Saint Louis Billikens @ Fordham Rams",
+          "pick": "Saint Louis Billikens +10.5",
+          "odds": -154,
+          "implied_prob": "61%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637543833&selectionId=3602702",
+          "commence_time": "2026-12-31T00:03:26Z"
+        },
+        {
+          "matchup": "Buffalo Sabres @ Florida Panthers",
+          "pick": "Under 8.5",
+          "odds": -154,
+          "implied_prob": "61%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636862668&selectionId=7017912",
+          "commence_time": "2026-12-31T00:08:20Z"
+        }
+      ],
+      "close_time": "2026-12-31T00:03:26Z"
+    },
+    {
+      "ticker": "PARLAY-838DF660",
+      "title": "Northern Arizona Lumberjacks wins + Dallas Cowboys wins",
+      "payout": 2.73,
+      "tier": "green",
+      "quip": "business as usual",
+      "yes_price": "0.36",
+      "category": "sports-parlay",
+      "platform": "fanduel",
+      "platform_display": "FanDuel",
+      "url": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637776160&selectionId=727607",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Northern Arizona Lumberjacks @ Weber State Wildcats + New York Giants @ Dallas Cowboys",
+      "market_type": "2-leg parlay",
+      "american_odds": 173,
+      "implied_probability": 0.365,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Northern Arizona Lumberjacks @ Weber State Wildcats",
+          "pick": "Northern Arizona Lumberjacks wins",
+          "odds": -152,
+          "implied_prob": "60%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637776160&selectionId=727607",
+          "commence_time": "2026-12-31T21:00:00Z"
+        },
+        {
+          "matchup": "New York Giants @ Dallas Cowboys",
+          "pick": "Dallas Cowboys wins",
+          "odds": -154,
+          "implied_prob": "61%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636180093&selectionId=50189",
+          "commence_time": "2027-01-03T18:01:00Z"
+        }
+      ],
+      "close_time": "2026-12-31T21:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-8A200C0A",
+      "title": "Northern Arizona Lumberjacks wins + Saint Louis Billikens +10.5",
+      "payout": 2.73,
+      "tier": "green",
+      "quip": "no surprises here",
+      "yes_price": "0.36",
+      "category": "sports-parlay",
+      "platform": "fanduel",
+      "platform_display": "FanDuel",
+      "url": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637776160&selectionId=727607",
+      "sport": "basketball_ncaab",
+      "sport_display": "NCAAB",
+      "matchup": "Northern Arizona Lumberjacks @ Weber State Wildcats + Saint Louis Billikens @ Fordham Rams",
+      "market_type": "2-leg parlay",
+      "american_odds": 173,
+      "implied_probability": 0.365,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Northern Arizona Lumberjacks @ Weber State Wildcats",
+          "pick": "Northern Arizona Lumberjacks wins",
+          "odds": -152,
+          "implied_prob": "60%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637776160&selectionId=727607",
+          "commence_time": "2026-12-31T21:00:00Z"
+        },
+        {
+          "matchup": "Saint Louis Billikens @ Fordham Rams",
+          "pick": "Saint Louis Billikens +10.5",
+          "odds": -154,
+          "implied_prob": "61%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637543833&selectionId=3602702",
+          "commence_time": "2026-12-31T00:03:26Z"
+        }
+      ],
+      "close_time": "2026-12-31T00:03:26Z"
+    },
+    {
+      "ticker": "PARLAY-90EB56D2",
+      "title": "Northern Arizona Lumberjacks wins + Under 8.5",
+      "payout": 2.73,
+      "tier": "green",
+      "quip": "like taking candy from a vending machine",
+      "yes_price": "0.36",
+      "category": "sports-parlay",
+      "platform": "fanduel",
+      "platform_display": "FanDuel",
+      "url": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637776160&selectionId=727607",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Northern Arizona Lumberjacks @ Weber State Wildcats + Buffalo Sabres @ Florida Panthers",
+      "market_type": "2-leg parlay",
+      "american_odds": 173,
+      "implied_probability": 0.365,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Northern Arizona Lumberjacks @ Weber State Wildcats",
+          "pick": "Northern Arizona Lumberjacks wins",
+          "odds": -152,
+          "implied_prob": "60%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637776160&selectionId=727607",
+          "commence_time": "2026-12-31T21:00:00Z"
+        },
+        {
+          "matchup": "Buffalo Sabres @ Florida Panthers",
+          "pick": "Under 8.5",
+          "odds": -154,
+          "implied_prob": "61%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636862668&selectionId=7017912",
+          "commence_time": "2026-12-31T00:08:20Z"
+        }
+      ],
+      "close_time": "2026-12-31T00:08:20Z"
+    }
+  ]
+}
