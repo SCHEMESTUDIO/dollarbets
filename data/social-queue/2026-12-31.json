@@ -80,10 +80,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-31T22:46:40.446144+00:00",
+          "tweet_id": "2138768830407045579",
+          "reply_tweet_id": "2138768831942213878"
         },
         "telegram_channel": {
           "posted": false,
@@ -94,6 +94,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "openverse",
+        "id": "709ec0f5-14f7-4a7d-944d-834197ee6723",
+        "page": "https://commons.wikimedia.org/w/index.php?curid=7713184",
+        "photographer": "Wikimania2009 Beatrice Murch",
+        "license": "CC BY 3.0",
+        "phrases": [
+          "empty theater stage night",
+          "studio hallway dressing room door"
+        ],
+        "tokens": {
+          "input_tokens": 7795,
+          "output_tokens": 40
         }
       }
     },
