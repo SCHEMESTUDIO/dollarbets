@@ -135,10 +135,10 @@
       },
       "posts": {
         "x": {
-          "posted": false,
-          "posted_at": null,
-          "tweet_id": null,
-          "reply_tweet_id": null
+          "posted": true,
+          "posted_at": "2026-12-31T07:02:52.752276+00:00",
+          "tweet_id": "2138531316664557710",
+          "reply_tweet_id": "2138531318174457865"
         },
         "telegram_channel": {
           "posted": false,
@@ -149,6 +149,22 @@
           "posted": false,
           "posted_at": null,
           "message_id": null
+        }
+      },
+      "photo": {
+        "used": true,
+        "source": "pexels",
+        "id": "29320943",
+        "page": "https://www.pexels.com/photo/vintage-enlarger-in-black-and-white-photography-29320943/",
+        "photographer": "Anh Ha",
+        "license": "Pexels License",
+        "phrases": [
+          "empty cinema seats night",
+          "film reels dark projection booth"
+        ],
+        "tokens": {
+          "input_tokens": 3392,
+          "output_tokens": 30
         }
       }
     }
