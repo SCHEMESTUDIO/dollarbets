@@ -1,189 +1,181 @@
 {
- "generated_at": "2026-12-31T02:15:28.937786+00:00",
+ "generated_at": "2027-01-01T02:32:49.332070+00:00",
  "markets": {
-  "KXNHLF10G-26DEC30TORLA-Y": {
-   "title": "A goal lands in the first ten minutes tonight",
-   "platform": "kalshi",
-   "payout": 1.64,
-   "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Sports",
+  "pmus-3396423": {
+   "title": "The government shuts down by March 2027",
+   "platform": "polymarket_us",
+   "payout": 2.08,
+   "url": "https://polymarket.us/event/usfedgvmt-by-2026-12-31?marketSlug=gsc-usfedgvmt-by-2026-12-31-2027-03-20",
+   "category": "World",
    "alts": {
-    "kalshi": {
-     "ticker": "KXNHLF10G-26DEC30TORLA-Y",
-     "title": "A goal lands in the first ten minutes tonight",
-     "url": "https://kalshi.com/markets/KXNHLF10G?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 1.64,
+    "polymarket_us": {
+     "ticker": "pmus-3396423",
+     "title": "The government shuts down by March 2027",
+     "url": "https://polymarket.us/event/usfedgvmt-by-2026-12-31?marketSlug=gsc-usfedgvmt-by-2026-12-31-2027-03-20",
+     "payout": 2.08,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3118254": {
-   "title": "Alaska diesel stays above $5.30 this month",
+  "pmus-3957774": {
+   "title": "Diesel tops $4.82 a gallon this week",
    "platform": "polymarket_us",
-   "payout": 2.33,
-   "url": "https://polymarket.us/event/akdsl-month-2026-12-31?marketSlug=aaagaspc-akdsl-month-2026-12-31-gt5pt3000",
+   "payout": 2.08,
+   "url": "https://polymarket.us/event/usdsl-week-2027-01-04?marketSlug=aaagaspc-usdsl-week-2027-01-04-gt4pt8200",
    "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3118254",
-     "title": "Alaska diesel stays above $5.30 this month",
-     "url": "https://polymarket.us/event/akdsl-month-2026-12-31?marketSlug=aaagaspc-akdsl-month-2026-12-31-gt5pt3000",
-     "payout": 2.33,
+     "ticker": "pmus-3957774",
+     "title": "Diesel tops $4.82 a gallon this week",
+     "url": "https://polymarket.us/event/usdsl-week-2027-01-04?marketSlug=aaagaspc-usdsl-week-2027-01-04-gt4pt8200",
+     "payout": 2.08,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXVANCERUBIOFIRST-28NOV07-MRUB": {
+   "title": "Rubio announces a 2028 run before Vance",
+   "platform": "kalshi",
+   "payout": 2.94,
+   "url": "https://kalshi.com/markets/KXVANCERUBIOFIRST?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Elections",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXVANCERUBIOFIRST-28NOV07-MRUB",
+     "title": "Rubio announces a 2028 run before Vance",
+     "url": "https://kalshi.com/markets/KXVANCERUBIOFIRST?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 2.94,
      "same": true,
      "sim": 1.0
     },
-    "kalshi": {
-     "ticker": "KXDIESELMONAK-26DEC31-T6.5000",
-     "title": "Alaska diesel prices in Dec 2026",
-     "url": "https://kalshi.com/markets/KXDIESELMONAK?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 11.11,
+    "polymarket_us": {
+     "ticker": "pmus-2110935",
+     "title": "Marco Rubio Announces a Presidential Run?: By June 30, 2027",
+     "url": "https://polymarket.us/event/uspres28-marrub?marketSlug=cranc-uspres28-marrub-2027-06-30",
+     "payout": 2.13,
      "same": false,
-     "sim": 0.4
+     "sim": 0.5
     }
    }
   },
-  "KXNEXTOUTTAKLAI-26NOV28-LCHI": {
-   "title": "Lai leaves office before Japan's Takaichi",
-   "platform": "kalshi",
-   "payout": 2.78,
-   "url": "https://kalshi.com/markets/KXNEXTOUTTAKLAI?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Politics",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXNEXTOUTTAKLAI-26NOV28-LCHI",
-     "title": "Lai leaves office before Japan's Takaichi",
-     "url": "https://kalshi.com/markets/KXNEXTOUTTAKLAI?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 2.78,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3991745": {
-   "title": "320+ ships move through the Suez next week",
+  "pmus-3592098": {
+   "title": "Someone solves P versus NP by 2028",
    "platform": "polymarket_us",
-   "payout": 3.23,
-   "url": "https://polymarket.us/event/suez-week-2027-01-10?marketSlug=stsc-suez-week-2027-01-10-ge320",
-   "category": "World",
+   "payout": 3.45,
+   "url": "https://polymarket.us/event/math-problems-2028?marketSlug=mathc-math-problems-2028-pvsnp",
+   "category": "Science and Technology",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3991745",
-     "title": "320+ ships move through the Suez next week",
-     "url": "https://polymarket.us/event/suez-week-2027-01-10?marketSlug=stsc-suez-week-2027-01-10-ge320",
-     "payout": 3.23,
+     "ticker": "pmus-3592098",
+     "title": "Someone solves P versus NP by 2028",
+     "url": "https://polymarket.us/event/math-problems-2028?marketSlug=mathc-math-problems-2028-pvsnp",
+     "payout": 3.45,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-426208": {
-   "title": "Jon Ossoff wins the 2028 Democratic nomination",
+  "pmus-4073753": {
+   "title": "The 10-year yield falls to 4.90% this month",
    "platform": "polymarket_us",
-   "payout": 4.35,
-   "url": "https://polymarket.us/event/uspres-nom-dem-2028?marketSlug=enwc-uspres-nom-dem-2028-jonoss",
-   "category": "World",
+   "payout": 5.88,
+   "url": "https://polymarket.us/event/10yr-lw-mth-01-2027?marketSlug=tenyc-10yr-lw-mth-01-2027-lte4pt90",
+   "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-426208",
-     "title": "Jon Ossoff wins the 2028 Democratic nomination",
-     "url": "https://polymarket.us/event/uspres-nom-dem-2028?marketSlug=enwc-uspres-nom-dem-2028-jonoss",
-     "payout": 4.35,
+     "ticker": "pmus-4073753",
+     "title": "The 10-year yield falls to 4.90% this month",
+     "url": "https://polymarket.us/event/10yr-lw-mth-01-2027?marketSlug=tenyc-10yr-lw-mth-01-2027-lte4pt90",
+     "payout": 5.88,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXTRUMPSNL-29": {
-   "title": "Trump hosts SNL before his term ends",
-   "platform": "kalshi",
-   "payout": 7.69,
-   "url": "https://kalshi.com/markets/KXTRUMPSNL?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Politics",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXTRUMPSNL-29",
-     "title": "Trump hosts SNL before his term ends",
-     "url": "https://kalshi.com/markets/KXTRUMPSNL?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 7.69,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-2639456": {
-   "title": "Pen\u00e9lope Cruz wins Best Supporting Actress",
+  "pmus-1449276": {
+   "title": "Disclosure Day gets a Best Sound nomination",
    "platform": "polymarket_us",
-   "payout": 8.33,
-   "url": "https://polymarket.us/event/cca-01-03-2027-bestsupactre?marketSlug=tac-cca-01-03-2027-bestsupactre-pencru",
+   "payout": 5.88,
+   "url": "https://polymarket.us/event/oscars-nom-bstsound-2027-01-21?marketSlug=tac-oscars-nom-bstsound-2027-01-21-disday",
    "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-2639456",
-     "title": "Pen\u00e9lope Cruz wins Best Supporting Actress",
-     "url": "https://polymarket.us/event/cca-01-03-2027-bestsupactre?marketSlug=tac-cca-01-03-2027-bestsupactre-pencru",
-     "payout": 8.33,
+     "ticker": "pmus-1449276",
+     "title": "Disclosure Day gets a Best Sound nomination",
+     "url": "https://polymarket.us/event/oscars-nom-bstsound-2027-01-21?marketSlug=tac-oscars-nom-bstsound-2027-01-21-disday",
+     "payout": 5.88,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXGROK-GROK48-27JAN01": {
-   "title": "SpaceX ships Grok 4.8 before 2027",
-   "platform": "kalshi",
-   "payout": 20.0,
-   "url": "https://kalshi.com/markets/KXGROK?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Science and Technology",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXGROK-GROK48-27JAN01",
-     "title": "SpaceX ships Grok 4.8 before 2027",
-     "url": "https://kalshi.com/markets/KXGROK?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 20.0,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "KXMODELHIGH-27-1550-CHAT": {
-   "title": "ChatGPT hits 1550 on Text Arena first",
-   "platform": "kalshi",
-   "payout": 33.33,
-   "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Science and Technology",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXMODELHIGH-27-1550-CHAT",
-     "title": "ChatGPT hits 1550 on Text Arena first",
-     "url": "https://kalshi.com/markets/KXMODELHIGH?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 33.33,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-3403331": {
-   "title": "Core CPI comes in above 3% in December",
+  "pmus-425811": {
+   "title": "JD Vance wins the 2028 election",
    "platform": "polymarket_us",
-   "payout": 100.0,
-   "url": "https://polymarket.us/event/uscpicore-dec-yoy-2027-01-13?marketSlug=cpic-uscpicore-dec-yoy-2027-01-13-gt3pt0pct",
-   "category": "Other",
+   "payout": 14.29,
+   "url": "https://polymarket.us/event/usp-2028-11-07?marketSlug=ewc-usp-2028-11-07-jdvan",
+   "category": "World",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3403331",
-     "title": "Core CPI comes in above 3% in December",
-     "url": "https://polymarket.us/event/uscpicore-dec-yoy-2027-01-13?marketSlug=cpic-uscpicore-dec-yoy-2027-01-13-gt3pt0pct",
+     "ticker": "pmus-425811",
+     "title": "JD Vance wins the 2028 election",
+     "url": "https://polymarket.us/event/usp-2028-11-07?marketSlug=ewc-usp-2028-11-07-jdvan",
+     "payout": 14.29,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "MOON-27DEC31": {
+   "title": "NASA puts a person on the Moon before 2028",
+   "platform": "kalshi",
+   "payout": 14.93,
+   "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Science and Technology",
+   "alts": {
+    "kalshi": {
+     "ticker": "MOON-27DEC31",
+     "title": "NASA puts a person on the Moon before 2028",
+     "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 14.93,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXPOPESWIFT-27": {
+   "title": "Taylor Swift meets Pope Leo XIV before 2027",
+   "platform": "kalshi",
+   "payout": 50.0,
+   "url": "https://kalshi.com/markets/KXPOPESWIFT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Politics",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXPOPESWIFT-27",
+     "title": "Taylor Swift meets Pope Leo XIV before 2027",
+     "url": "https://kalshi.com/markets/KXPOPESWIFT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 50.0,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-1446941": {
+   "title": "Saturn Return lands a Best Adapted Screenplay nod",
+   "platform": "polymarket_us",
+   "payout": 100.0,
+   "url": "https://polymarket.us/event/oscars-nom-bstadascr-2027-01-21?marketSlug=tac-oscars-nom-bstadascr-2027-01-21-satret",
+   "category": "Entertainment",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-1446941",
+     "title": "Saturn Return lands a Best Adapted Screenplay nod",
+     "url": "https://polymarket.us/event/oscars-nom-bstadascr-2027-01-21?marketSlug=tac-oscars-nom-bstadascr-2027-01-21-satret",
      "payout": 100.0,
      "same": true,
      "sim": 1.0
-    },
-    "kalshi": {
-     "ticker": "KXCPICOREHEADMOM-27JAN13",
-     "title": "Will core CPI be above headline CPI in December?",
-     "url": "https://kalshi.com/markets/KXCPICOREHEADMOM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": null,
-     "same": false,
-     "sim": 0.6
     }
    }
   }

@@ -1,0 +1,596 @@
+{
+  "generated_at": "2027-01-01T02:32:49.332680+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 3,
+    "polymarket_us": 7,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "pmus-3396423",
+      "title": "The government shuts down by March 2027",
+      "subtitle": "",
+      "payout": 2.08,
+      "tier": "green",
+      "quip": "day three and the Smithsonian pandas are unsupervised and doing crimes",
+      "yes_price": "0.4800",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-01-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/usfedgvmt-by-2026-12-31?marketSlug=gsc-usfedgvmt-by-2026-12-31-2027-03-20",
+      "platform": "polymarket_us",
+      "score": 40.0,
+      "quip_alts": [
+        {
+          "quip": "day three and the Smithsonian pandas are unsupervised and doing crimes",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "my uncle works at TSA and he already has the speech written",
+          "mode": 2,
+          "score": 5
+        },
+        {
+          "quip": "america's only renewable resource",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "Congress has done this 48 times and learned exactly zero things",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "\"we're very close. very close. everybody says it's the best shutdown.\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "DC bartenders are the only people in this country rooting for it",
+          "mode": 7,
+          "score": 7
+        },
+        {
+          "quip": "like a team that punts on fourth and one every single drive",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "nothing gets the blood moving like a continuing resolution at 11pm",
+          "mode": 3,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3957774",
+      "title": "Diesel tops $4.82 a gallon this week",
+      "subtitle": "",
+      "payout": 2.08,
+      "tier": "green",
+      "quip": "Optimus Prime quietly taking the bus to work",
+      "yes_price": "0.4800",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-01-12T04:59:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/usdsl-week-2027-01-04?marketSlug=aaagaspc-usdsl-week-2027-01-04-gt4pt8200",
+      "platform": "polymarket_us",
+      "score": 40.0,
+      "quip_alts": [
+        {
+          "quip": "I drive a Civic and somehow I am still paying for this",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "every Amazon box now arrives with a surcharge and a handwritten apology",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "trucker radio getting spicy",
+          "mode": 9,
+          "score": 4.5
+        },
+        {
+          "quip": "$4.82 a gallon, $19 for the truck stop shower, $0 for me",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "Optimus Prime quietly taking the bus to work",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "somewhere a guy with a lifted Ram is taking this extremely personally",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "\"she's a thirsty girl,\" he said, patting the F-350 like a horse",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "diesel is the offensive line of the economy. nobody looks until it folds",
+          "mode": 6,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "KXVANCERUBIOFIRST-28NOV07-MRUB",
+      "title": "Rubio announces a 2028 run before Vance",
+      "subtitle": "Before Nov 7, 2028",
+      "yes_sub_title": "Marco Rubio",
+      "no_sub_title": "Marco Rubio",
+      "payout": 2.94,
+      "tier": "green",
+      "quip": "Florida man announces early",
+      "yes_price": "0.3400",
+      "volume": 0.0,
+      "category": "Elections",
+      "close_time": "2028-11-07T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXVANCERUBIOFIRST?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 59.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "Marco grabs the mic, the water bottle, and a four year head start",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "the water bottle returns for the sequel and it's thirstier than ever",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "i have been saying this guy is 41 years old since 2011",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "\"i'm not running against anyone, i'm running FOR America.\" Marco. buddy.",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "Florida man announces early",
+          "mode": 9,
+          "score": 8.5
+        },
+        {
+          "quip": "declaring first is the onside kick of presidential politics",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "Florida cranks one of these guys out every single cycle like a vending machine",
+          "mode": 7,
+          "score": 8
+        },
+        {
+          "quip": "two guys who had to pretend to like each other for years. delicious",
+          "mode": 3,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3592098",
+      "title": "Someone solves P versus NP by 2028",
+      "subtitle": "",
+      "payout": 3.45,
+      "tier": "yellow",
+      "quip": "Good Will Hunting, except the janitor is a rack of H100s",
+      "yes_price": "0.2900",
+      "volume": 0,
+      "category": "Science and Technology",
+      "close_time": "2029-01-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/math-problems-2028?marketSlug=mathc-math-problems-2028-pvsnp",
+      "platform": "polymarket_us",
+      "score": 40.0,
+      "quip_alts": [
+        {
+          "quip": "i failed discrete math twice and i would feel genuinely vindicated by this",
+          "mode": 2,
+          "score": 7
+        },
+        {
+          "quip": "every crypto wallet on earth opens at once, briefly, hilariously",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "Good Will Hunting, except the janitor is a rack of H100s",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "your bank password says hi",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "\"the proof is trivial and left as an exercise to the reader\"",
+          "mode": 4,
+          "score": 8
+        },
+        {
+          "quip": "announced in a 29 page PDF nobody on earth can referee",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "like a mid major winning the Final Four and then the Fields Medal",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "MIT would be unbearable for an entire decade and they'd know it",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-4073753",
+      "title": "The 10-year yield falls to 4.90% this month",
+      "subtitle": "",
+      "payout": 5.88,
+      "tier": "yellow",
+      "quip": "somewhere a guy in Greenwich is already putting a deposit on the boat",
+      "yes_price": "0.1700",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-02-09T04:59:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/10yr-lw-mth-01-2027?marketSlug=tenyc-10yr-lw-mth-01-2027-lte4pt90",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "i refinance in March so personally, go lower, keep going, don't stop",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "mortgage guys relighting the group texts they abandoned back in 2022",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "bond nerds doing a lap",
+          "mode": 9,
+          "score": 5.5
+        },
+        {
+          "quip": "4.90 percent. my savings account pays 0.01 and a lollipop",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "Carville still wants to come back as this and honestly fair",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "yields dropping is the trade deadline of finance. everybody suddenly awake",
+          "mode": 6,
+          "score": 7
+        },
+        {
+          "quip": "somewhere a guy in Greenwich is already putting a deposit on the boat",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "\"we remain data dependent,\" he says, depending on absolutely no data",
+          "mode": 4,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1449276",
+      "title": "Disclosure Day gets a Best Sound nomination",
+      "subtitle": "",
+      "payout": 5.88,
+      "tier": "yellow",
+      "quip": "Best Sound is the special teams of the Academy Awards",
+      "yes_price": "0.1700",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-05T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/oscars-nom-bstsound-2027-01-21?marketSlug=tac-oscars-nom-bstsound-2027-01-21-disday",
+      "platform": "polymarket_us",
+      "score": 43.0,
+      "quip_alts": [
+        {
+          "quip": "I have not seen this movie and I'm already defending it at a party",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "the sound guys finally eat",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "three mixers thank their wives, the orchestra starts playing at word eleven",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "the category Dune won twice while nobody opened the screener",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "Best Sound is the special teams of the Academy Awards",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "a guy snapping celery in a basement for nine months. heroes, all of them",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "\"we recorded a real helicopter,\" he says, knowing you do not care",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "seventeen people have seen this and five of them are voting members",
+          "mode": 5,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-425811",
+      "title": "JD Vance wins the 2028 election",
+      "subtitle": "",
+      "payout": 14.29,
+      "tier": "orange",
+      "quip": "$14.29, which is somehow also the paperback price at the airport Hudson",
+      "yes_price": "0.0700",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2028-11-22T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/usp-2028-11-07?marketSlug=ewc-usp-2028-11-07-jdvan",
+      "platform": "polymarket_us",
+      "score": 40.0,
+      "quip_alts": [
+        {
+          "quip": "I am not emotionally prepared to hear that voice for another eight years",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "Hillbilly Elegy 2: Electoral Boogaloo, now with a Netflix adaptation",
+          "mode": 8,
+          "score": 7
+        },
+        {
+          "quip": "$14.29, which is somehow also the paperback price at the airport Hudson",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "Ohio gets a holiday",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "\"look, i was a Never Trump guy, and then i wasn't,\" he explains again",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "like the backup who got the job in week four and never gave it back",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "Yale Law is going to claim this man so fast it'll make a sound",
+          "mode": 7,
+          "score": 8.5
+        },
+        {
+          "quip": "say whatever you want, the man can absolutely do a three hour podcast",
+          "mode": 3,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "MOON-27DEC31",
+      "title": "NASA puts a person on the Moon before 2028",
+      "subtitle": "Moon landing",
+      "yes_sub_title": "Before 2028",
+      "no_sub_title": "Before 2028",
+      "payout": 14.93,
+      "tier": "orange",
+      "quip": "payout is 14.93. Columbus got back in 1493. wake up, people",
+      "yes_price": "0.0670",
+      "volume": 247194.82,
+      "category": "Science and Technology",
+      "close_time": "2027-12-31T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 134.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "payout is 14.93. Columbus got back in 1493. wake up, people",
+          "mode": 5,
+          "score": 9
+        },
+        {
+          "quip": "first words on the lunar surface brought to you by a crypto exchange",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "I will absolutely call in sick to watch this live at 3am",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "ladder still on backorder",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "Kubrick's soundstage is booked solid through the fall",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "running a 1969 offense against a 2027 salary cap",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "\"big rocket. beautiful rocket. the moon called us, folks.\"",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "humans back on the moon would make me cry at my desk and i'd let it happen",
+          "mode": 3,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXPOPESWIFT-27",
+      "title": "Taylor Swift meets Pope Leo XIV before 2027",
+      "subtitle": "Before Jan 1, 2027",
+      "yes_sub_title": "Before Jan 1, 2027",
+      "no_sub_title": "Before Jan 1, 2027",
+      "payout": 50.0,
+      "tier": "red",
+      "quip": "Travis has to wait in the hallway with the coats",
+      "yes_price": "0.0200",
+      "volume": 23013.01,
+      "category": "Politics",
+      "close_time": "2027-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXPOPESWIFT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 125.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "the Vatican gift shop begins carrying friendship bracelets by Easter",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i would read every single word of that readout. every word",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "blessed be the Eras",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "$50 payout, $49 of which goes straight into Vatican candles",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "Leo asking her to clear a sample with the Swiss Guard",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "like the halftime act getting a private sitdown with the commissioner",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "\"tell me about the boyfriends, my child. take your time.\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "Travis has to wait in the hallway with the coats",
+          "mode": 7,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-1446941",
+      "title": "Saturn Return lands a Best Adapted Screenplay nod",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "the four and a half star Letterboxd crowd fully mobilizing",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-02-05T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/oscars-nom-bstadascr-2027-01-21?marketSlug=tac-oscars-nom-bstadascr-2027-01-21-satret",
+      "platform": "polymarket_us",
+      "score": 38.0,
+      "quip_alts": [
+        {
+          "quip": "i have never heard of this and i am already calling it snubbed",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "a hundred bucks for a film nine people saw in a Telluride basement",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "adapted from what, exactly",
+          "mode": 9,
+          "score": 7.5
+        },
+        {
+          "quip": "an A24 intern is already updating the poster with a laurel wreath",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "the four and a half star Letterboxd crowd fully mobilizing",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "like a 16 seed crashing the Sweet Sixteen of film school",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "i love when something nobody watched kicks the door in at the ceremony",
+          "mode": 3,
+          "score": 6.5
+        },
+        {
+          "quip": "\"it's about time, and grief, and being 31,\" says the logline",
+          "mode": 4,
+          "score": 7.5
+        }
+      ]
+    }
+  ]
+}
