@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:33:29.446643+00:00",
+  "generated_at": "2027-01-01T16:21:25.896256+00:00",
   "board_type": "combo-meal",
   "board_name": "the combo meal",
   "market_count": 10,
@@ -8,10 +8,94 @@
     "green": 10
   },
   "sport_mix": {
-    "NFL": 6,
-    "Multi": 4
+    "NFL": 2,
+    "Multi": 8
   },
   "board": [
+    {
+      "ticker": "PARLAY-8AC6D973",
+      "title": "Minnesota Vikings wins + Jacksonville Jaguars wins",
+      "payout": 2.0,
+      "tier": "green",
+      "quip": "no surprises here",
+      "yes_price": "0.50",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44137-3451409-5411493&type=Single",
+      "sport": "americanfootball_nfl",
+      "sport_display": "NFL",
+      "matchup": "Minnesota Vikings @ New York Jets + Washington Commanders @ Jacksonville Jaguars",
+      "market_type": "2-leg parlay",
+      "american_odds": 100,
+      "implied_probability": 0.5,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Minnesota Vikings @ New York Jets",
+          "pick": "Minnesota Vikings wins",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44137-3451409-5411493&type=Single",
+          "commence_time": "2027-01-03T18:01:00Z"
+        },
+        {
+          "matchup": "Washington Commanders @ Jacksonville Jaguars",
+          "pick": "Jacksonville Jaguars wins",
+          "odds": -300,
+          "implied_prob": "75%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44095-3451365-5411410&type=Single",
+          "commence_time": "2027-01-02T21:31:00Z"
+        }
+      ],
+      "close_time": "2027-01-02T21:31:00Z"
+    },
+    {
+      "ticker": "PARLAY-A24A0E68",
+      "title": "Anaheim Ducks +1.5 + Jacksonville Jaguars wins",
+      "payout": 2.0,
+      "tier": "green",
+      "quip": "no surprises here",
+      "yes_price": "0.50",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20180837-1586051309-2371155505&type=Single",
+      "sport": "icehockey_nhl",
+      "sport_display": "Multi",
+      "matchup": "New Jersey Devils @ Anaheim Ducks + Washington Commanders @ Jacksonville Jaguars",
+      "market_type": "2-leg parlay",
+      "american_odds": 100,
+      "implied_probability": 0.5,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "New Jersey Devils @ Anaheim Ducks",
+          "pick": "Anaheim Ducks +1.5",
+          "odds": -200,
+          "implied_prob": "67%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180837-1586051309-2371155505&type=Single",
+          "commence_time": "2027-01-01T21:10:00Z"
+        },
+        {
+          "matchup": "Washington Commanders @ Jacksonville Jaguars",
+          "pick": "Jacksonville Jaguars wins",
+          "odds": -300,
+          "implied_prob": "75%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44095-3451365-5411410&type=Single",
+          "commence_time": "2027-01-02T21:31:00Z"
+        }
+      ],
+      "close_time": "2027-01-01T21:10:00Z"
+    },
     {
       "ticker": "PARLAY-EC85F317",
       "title": "Las Vegas Raiders wins + Chicago Bears wins",
@@ -55,19 +139,19 @@
       "close_time": "2027-01-03T21:06:00Z"
     },
     {
-      "ticker": "PARLAY-FFACC776",
-      "title": "Wichita St Shockers wins + Chicago Bears wins",
+      "ticker": "PARLAY-90D6CFDC",
+      "title": "Las Vegas Raiders wins + Detroit Pistons wins",
       "payout": 2.0,
       "tier": "green",
-      "quip": "like taking candy from a vending machine",
+      "quip": "paint drying, but profitable",
       "yes_price": "0.50",
       "category": "sports-parlay",
       "platform": "betmgm",
       "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=20220156-1589900149-2381292160&type=Single",
-      "sport": "basketball_ncaab",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44092-3451362-5411403&type=Single",
+      "sport": "americanfootball_nfl",
       "sport_display": "Multi",
-      "matchup": "North Texas Mean Green @ Wichita St Shockers + Detroit Lions @ Chicago Bears",
+      "matchup": "Las Vegas Raiders @ Arizona Cardinals + Orlando Magic @ Detroit Pistons",
       "market_type": "2-leg parlay",
       "american_odds": 100,
       "implied_probability": 0.501,
@@ -76,43 +160,43 @@
       "num_legs": 2,
       "legs": [
         {
-          "matchup": "North Texas Mean Green @ Wichita St Shockers",
-          "pick": "Wichita St Shockers wins",
+          "matchup": "Las Vegas Raiders @ Arizona Cardinals",
+          "pick": "Las Vegas Raiders wins",
           "odds": -235,
           "implied_prob": "70%",
-          "sport": "basketball_ncaab",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20220156-1589900149-2381292160&type=Single",
-          "commence_time": "2027-01-01T01:00:00Z"
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44092-3451362-5411403&type=Single",
+          "commence_time": "2027-01-03T21:06:00Z"
         },
         {
-          "matchup": "Detroit Lions @ Chicago Bears",
-          "pick": "Chicago Bears wins",
+          "matchup": "Orlando Magic @ Detroit Pistons",
+          "pick": "Detroit Pistons wins",
           "odds": -250,
           "implied_prob": "71%",
-          "sport": "americanfootball_nfl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44138-3451410-5411496&type=Single",
-          "commence_time": "2027-01-03T21:26:00Z"
+          "sport": "basketball_nba",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:54025-5299919-9068244&type=Single",
+          "commence_time": "2027-01-02T00:40:00Z"
         }
       ],
-      "close_time": "2027-01-01T01:00:00Z"
+      "close_time": "2027-01-02T00:40:00Z"
     },
     {
-      "ticker": "PARLAY-FCEFF64A",
-      "title": "Las Vegas Raiders wins + Wichita St Shockers wins",
-      "payout": 2.03,
+      "ticker": "PARLAY-2AC0FA3C",
+      "title": "Las Vegas Raiders wins + Winthrop Eagles wins",
+      "payout": 2.0,
       "tier": "green",
-      "quip": "autopilot engaged",
-      "yes_price": "0.49",
+      "quip": "rent money",
+      "yes_price": "0.50",
       "category": "sports-parlay",
       "platform": "betmgm",
       "platform_display": "BetMGM",
       "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44092-3451362-5411403&type=Single",
       "sport": "americanfootball_nfl",
       "sport_display": "Multi",
-      "matchup": "Las Vegas Raiders @ Arizona Cardinals + North Texas Mean Green @ Wichita St Shockers",
+      "matchup": "Las Vegas Raiders @ Arizona Cardinals + Gardner-Webb Bulldogs @ Winthrop Eagles",
       "market_type": "2-leg parlay",
-      "american_odds": 103,
-      "implied_probability": 0.491,
+      "american_odds": 100,
+      "implied_probability": 0.501,
       "has_deep_link": true,
       "type": "parlay",
       "num_legs": 2,
@@ -127,299 +211,38 @@
           "commence_time": "2027-01-03T21:06:00Z"
         },
         {
-          "matchup": "North Texas Mean Green @ Wichita St Shockers",
-          "pick": "Wichita St Shockers wins",
-          "odds": -235,
-          "implied_prob": "70%",
+          "matchup": "Gardner-Webb Bulldogs @ Winthrop Eagles",
+          "pick": "Winthrop Eagles wins",
+          "odds": -250,
+          "implied_prob": "71%",
           "sport": "basketball_ncaab",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20220156-1589900149-2381292160&type=Single",
-          "commence_time": "2027-01-01T01:00:00Z"
-        }
-      ],
-      "close_time": "2027-01-01T01:00:00Z"
-    },
-    {
-      "ticker": "PARLAY-53B56A58",
-      "title": "Cincinnati Bengals wins + Chicago Bears wins",
-      "payout": 2.07,
-      "tier": "green",
-      "quip": "bread and butter",
-      "yes_price": "0.48",
-      "category": "sports-parlay",
-      "platform": "betmgm",
-      "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-3451404-5411484&type=Single",
-      "sport": "americanfootball_nfl",
-      "sport_display": "NFL",
-      "matchup": "Baltimore Ravens @ Cincinnati Bengals + Detroit Lions @ Chicago Bears",
-      "market_type": "2-leg parlay",
-      "american_odds": 107,
-      "implied_probability": 0.483,
-      "has_deep_link": true,
-      "type": "parlay",
-      "num_legs": 2,
-      "legs": [
-        {
-          "matchup": "Baltimore Ravens @ Cincinnati Bengals",
-          "pick": "Cincinnati Bengals wins",
-          "odds": -210,
-          "implied_prob": "68%",
-          "sport": "americanfootball_nfl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-3451404-5411484&type=Single",
-          "commence_time": "2027-01-01T01:16:00Z"
-        },
-        {
-          "matchup": "Detroit Lions @ Chicago Bears",
-          "pick": "Chicago Bears wins",
-          "odds": -250,
-          "implied_prob": "71%",
-          "sport": "americanfootball_nfl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44138-3451410-5411496&type=Single",
-          "commence_time": "2027-01-03T21:26:00Z"
-        }
-      ],
-      "close_time": "2027-01-01T01:16:00Z"
-    },
-    {
-      "ticker": "PARLAY-891FB4DF",
-      "title": "Seattle Seahawks wins + Chicago Bears wins",
-      "payout": 2.07,
-      "tier": "green",
-      "quip": "the safe bet",
-      "yes_price": "0.48",
-      "category": "sports-parlay",
-      "platform": "betmgm",
-      "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44135-3451407-5411489&type=Single",
-      "sport": "americanfootball_nfl",
-      "sport_display": "NFL",
-      "matchup": "Seattle Seahawks @ Carolina Panthers + Detroit Lions @ Chicago Bears",
-      "market_type": "2-leg parlay",
-      "american_odds": 107,
-      "implied_probability": 0.483,
-      "has_deep_link": true,
-      "type": "parlay",
-      "num_legs": 2,
-      "legs": [
-        {
-          "matchup": "Seattle Seahawks @ Carolina Panthers",
-          "pick": "Seattle Seahawks wins",
-          "odds": -210,
-          "implied_prob": "68%",
-          "sport": "americanfootball_nfl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44135-3451407-5411489&type=Single",
-          "commence_time": "2027-01-03T18:01:00Z"
-        },
-        {
-          "matchup": "Detroit Lions @ Chicago Bears",
-          "pick": "Chicago Bears wins",
-          "odds": -250,
-          "implied_prob": "71%",
-          "sport": "americanfootball_nfl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44138-3451410-5411496&type=Single",
-          "commence_time": "2027-01-03T21:26:00Z"
-        }
-      ],
-      "close_time": "2027-01-03T18:01:00Z"
-    },
-    {
-      "ticker": "PARLAY-B76FF735",
-      "title": "Los Angeles Rams wins + Chicago Bears wins",
-      "payout": 2.1,
-      "tier": "green",
-      "quip": "the boring middle",
-      "yes_price": "0.48",
-      "category": "sports-parlay",
-      "platform": "betmgm",
-      "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44098-3451369-5411417&type=Single",
-      "sport": "americanfootball_nfl",
-      "sport_display": "NFL",
-      "matchup": "Los Angeles Rams @ Tampa Bay Buccaneers + Detroit Lions @ Chicago Bears",
-      "market_type": "2-leg parlay",
-      "american_odds": 110,
-      "implied_probability": 0.476,
-      "has_deep_link": true,
-      "type": "parlay",
-      "num_legs": 2,
-      "legs": [
-        {
-          "matchup": "Los Angeles Rams @ Tampa Bay Buccaneers",
-          "pick": "Los Angeles Rams wins",
-          "odds": -200,
-          "implied_prob": "67%",
-          "sport": "americanfootball_nfl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44098-3451369-5411417&type=Single",
-          "commence_time": "2027-01-03T18:01:00Z"
-        },
-        {
-          "matchup": "Detroit Lions @ Chicago Bears",
-          "pick": "Chicago Bears wins",
-          "odds": -250,
-          "implied_prob": "71%",
-          "sport": "americanfootball_nfl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44138-3451410-5411496&type=Single",
-          "commence_time": "2027-01-03T21:26:00Z"
-        }
-      ],
-      "close_time": "2027-01-03T18:01:00Z"
-    },
-    {
-      "ticker": "PARLAY-999EA9C3",
-      "title": "Minnesota Vikings wins + Chicago Bears wins",
-      "payout": 2.1,
-      "tier": "green",
-      "quip": "like taking candy from a vending machine",
-      "yes_price": "0.48",
-      "category": "sports-parlay",
-      "platform": "betmgm",
-      "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44137-3451409-5411493&type=Single",
-      "sport": "americanfootball_nfl",
-      "sport_display": "NFL",
-      "matchup": "Minnesota Vikings @ New York Jets + Detroit Lions @ Chicago Bears",
-      "market_type": "2-leg parlay",
-      "american_odds": 110,
-      "implied_probability": 0.476,
-      "has_deep_link": true,
-      "type": "parlay",
-      "num_legs": 2,
-      "legs": [
-        {
-          "matchup": "Minnesota Vikings @ New York Jets",
-          "pick": "Minnesota Vikings wins",
-          "odds": -200,
-          "implied_prob": "67%",
-          "sport": "americanfootball_nfl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44137-3451409-5411493&type=Single",
-          "commence_time": "2027-01-03T18:01:00Z"
-        },
-        {
-          "matchup": "Detroit Lions @ Chicago Bears",
-          "pick": "Chicago Bears wins",
-          "odds": -250,
-          "implied_prob": "71%",
-          "sport": "americanfootball_nfl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44138-3451410-5411496&type=Single",
-          "commence_time": "2027-01-03T21:26:00Z"
-        }
-      ],
-      "close_time": "2027-01-03T18:01:00Z"
-    },
-    {
-      "ticker": "PARLAY-A762ADB4",
-      "title": "Sacred Heart Pioneers wins + Chicago Bears wins",
-      "payout": 2.1,
-      "tier": "green",
-      "quip": "no surprises here",
-      "yes_price": "0.48",
-      "category": "sports-parlay",
-      "platform": "betmgm",
-      "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=20221469-1590075799-2381739144&type=Single",
-      "sport": "basketball_ncaab",
-      "sport_display": "Multi",
-      "matchup": "Niagara Purple Eagles @ Sacred Heart Pioneers + Detroit Lions @ Chicago Bears",
-      "market_type": "2-leg parlay",
-      "american_odds": 110,
-      "implied_probability": 0.476,
-      "has_deep_link": true,
-      "type": "parlay",
-      "num_legs": 2,
-      "legs": [
-        {
-          "matchup": "Niagara Purple Eagles @ Sacred Heart Pioneers",
-          "pick": "Sacred Heart Pioneers wins",
-          "odds": -200,
-          "implied_prob": "67%",
-          "sport": "basketball_ncaab",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20221469-1590075799-2381739144&type=Single",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20221472-1590075808-2381739150&type=Single",
           "commence_time": "2027-01-01T19:00:00Z"
-        },
-        {
-          "matchup": "Detroit Lions @ Chicago Bears",
-          "pick": "Chicago Bears wins",
-          "odds": -250,
-          "implied_prob": "71%",
-          "sport": "americanfootball_nfl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44138-3451410-5411496&type=Single",
-          "commence_time": "2027-01-03T21:26:00Z"
         }
       ],
       "close_time": "2027-01-01T19:00:00Z"
     },
     {
-      "ticker": "PARLAY-D4C11FDC",
-      "title": "Minnesota Wild wins + Chicago Bears wins",
-      "payout": 2.1,
+      "ticker": "PARLAY-7EBA0769",
+      "title": "Las Vegas Raiders wins + Philadelphia Flyers +1.5",
+      "payout": 2.0,
       "tier": "green",
-      "quip": "the safe bet",
-      "yes_price": "0.48",
+      "quip": "the sun also rises",
+      "yes_price": "0.50",
       "category": "sports-parlay",
       "platform": "betmgm",
       "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=20180839-1586051664-2371156627&type=Single",
-      "sport": "icehockey_nhl",
-      "sport_display": "Multi",
-      "matchup": "Minnesota Wild @ Pittsburgh Penguins + Detroit Lions @ Chicago Bears",
-      "market_type": "2-leg parlay",
-      "american_odds": 110,
-      "implied_probability": 0.476,
-      "has_deep_link": true,
-      "type": "parlay",
-      "num_legs": 2,
-      "legs": [
-        {
-          "matchup": "Minnesota Wild @ Pittsburgh Penguins",
-          "pick": "Minnesota Wild wins",
-          "odds": -200,
-          "implied_prob": "67%",
-          "sport": "icehockey_nhl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180839-1586051664-2371156627&type=Single",
-          "commence_time": "2027-01-01T23:10:00Z"
-        },
-        {
-          "matchup": "Detroit Lions @ Chicago Bears",
-          "pick": "Chicago Bears wins",
-          "odds": -250,
-          "implied_prob": "71%",
-          "sport": "americanfootball_nfl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44138-3451410-5411496&type=Single",
-          "commence_time": "2027-01-03T21:26:00Z"
-        }
-      ],
-      "close_time": "2027-01-01T23:10:00Z"
-    },
-    {
-      "ticker": "PARLAY-1FC470CD",
-      "title": "Cincinnati Bengals wins + Las Vegas Raiders wins",
-      "payout": 2.1,
-      "tier": "green",
-      "quip": "just showing up",
-      "yes_price": "0.47",
-      "category": "sports-parlay",
-      "platform": "betmgm",
-      "platform_display": "BetMGM",
-      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-3451404-5411484&type=Single",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:44092-3451362-5411403&type=Single",
       "sport": "americanfootball_nfl",
-      "sport_display": "NFL",
-      "matchup": "Baltimore Ravens @ Cincinnati Bengals + Las Vegas Raiders @ Arizona Cardinals",
+      "sport_display": "Multi",
+      "matchup": "Las Vegas Raiders @ Arizona Cardinals + Philadelphia Flyers @ San Jose Sharks",
       "market_type": "2-leg parlay",
-      "american_odds": 110,
-      "implied_probability": 0.475,
+      "american_odds": 100,
+      "implied_probability": 0.501,
       "has_deep_link": true,
       "type": "parlay",
       "num_legs": 2,
       "legs": [
-        {
-          "matchup": "Baltimore Ravens @ Cincinnati Bengals",
-          "pick": "Cincinnati Bengals wins",
-          "odds": -210,
-          "implied_prob": "68%",
-          "sport": "americanfootball_nfl",
-          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44132-3451404-5411484&type=Single",
-          "commence_time": "2027-01-01T01:16:00Z"
-        },
         {
           "matchup": "Las Vegas Raiders @ Arizona Cardinals",
           "pick": "Las Vegas Raiders wins",
@@ -428,9 +251,186 @@
           "sport": "americanfootball_nfl",
           "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44092-3451362-5411403&type=Single",
           "commence_time": "2027-01-03T21:06:00Z"
+        },
+        {
+          "matchup": "Philadelphia Flyers @ San Jose Sharks",
+          "pick": "Philadelphia Flyers +1.5",
+          "odds": -250,
+          "implied_prob": "71%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180838-1586051513-2371156138&type=Single",
+          "commence_time": "2027-01-01T21:10:00Z"
         }
       ],
-      "close_time": "2027-01-01T01:16:00Z"
+      "close_time": "2027-01-01T21:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-4803C7FA",
+      "title": "Las Vegas Raiders wins + Nashville Predators +1.5",
+      "payout": 2.01,
+      "tier": "green",
+      "quip": "just showing up",
+      "yes_price": "0.50",
+      "category": "sports-parlay",
+      "platform": "betrivers",
+      "platform_display": "BetRivers",
+      "url": "https://{state}.betrivers.com/?page=sportsbook#event/1030310668?coupon={pickType}|4467349050|{wagerAmount}",
+      "sport": "americanfootball_nfl",
+      "sport_display": "Multi",
+      "matchup": "Las Vegas Raiders @ Arizona Cardinals + Florida Panthers @ Nashville Predators",
+      "market_type": "2-leg parlay",
+      "american_odds": 101,
+      "implied_probability": 0.498,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Las Vegas Raiders @ Arizona Cardinals",
+          "pick": "Las Vegas Raiders wins",
+          "odds": -240,
+          "implied_prob": "71%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://{state}.betrivers.com/?page=sportsbook#event/1030310668?coupon={pickType}|4467349050|{wagerAmount}",
+          "commence_time": "2027-01-03T21:06:00Z"
+        },
+        {
+          "matchup": "Florida Panthers @ Nashville Predators",
+          "pick": "Nashville Predators +1.5",
+          "odds": -240,
+          "implied_prob": "71%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028449568?coupon={pickType}|4477030818|{wagerAmount}",
+          "commence_time": "2027-01-01T19:10:00Z"
+        }
+      ],
+      "close_time": "2027-01-01T19:10:00Z"
+    },
+    {
+      "ticker": "PARLAY-5E8B0427",
+      "title": "Gabriel Bonfim wins + Notre Dame Fighting Irish wins",
+      "payout": 2.01,
+      "tier": "green",
+      "quip": "paint drying, but profitable",
+      "yes_price": "0.50",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20193244-1587182051-2374115927&type=Single",
+      "sport": "mma_mixed_martial_arts",
+      "sport_display": "Multi",
+      "matchup": "Sean Brady @ Gabriel Bonfim + Iowa Hawkeyes @ Notre Dame Fighting Irish",
+      "market_type": "2-leg parlay",
+      "american_odds": 101,
+      "implied_probability": 0.497,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Sean Brady @ Gabriel Bonfim",
+          "pick": "Gabriel Bonfim wins",
+          "odds": -155,
+          "implied_prob": "61%",
+          "sport": "mma_mixed_martial_arts",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20193244-1587182051-2374115927&type=Single",
+          "commence_time": "2027-01-24T01:00:00Z"
+        },
+        {
+          "matchup": "Iowa Hawkeyes @ Notre Dame Fighting Irish",
+          "pick": "Notre Dame Fighting Irish wins",
+          "odds": -450,
+          "implied_prob": "82%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:53417-5130166-8707441&type=Single",
+          "commence_time": "2027-01-01T17:00:00Z"
+        }
+      ],
+      "close_time": "2027-01-01T17:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-8AD8A862",
+      "title": "Quinnipiac Bobcats wins + North Dakota State Bison wins",
+      "payout": 2.01,
+      "tier": "green",
+      "quip": "routine maintenance",
+      "yes_price": "0.50",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20221468-1590075796-2381739142&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Saint Peter's Peacocks @ Quinnipiac Bobcats + Ohio Bobcats @ North Dakota State Bison",
+      "market_type": "2-leg parlay",
+      "american_odds": 101,
+      "implied_probability": 0.497,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Saint Peter's Peacocks @ Quinnipiac Bobcats",
+          "pick": "Quinnipiac Bobcats wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20221468-1590075796-2381739142&type=Single",
+          "commence_time": "2027-01-01T19:00:00Z"
+        },
+        {
+          "matchup": "Ohio Bobcats @ North Dakota State Bison",
+          "pick": "North Dakota State Bison wins",
+          "odds": -375,
+          "implied_prob": "79%",
+          "sport": "americanfootball_ncaaf",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:52394-4929061-8296746&type=Single",
+          "commence_time": "2027-01-02T21:30:00Z"
+        }
+      ],
+      "close_time": "2027-01-01T19:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-8E094A41",
+      "title": "Quinnipiac Bobcats wins + Kansas City Chiefs wins",
+      "payout": 2.01,
+      "tier": "green",
+      "quip": "just showing up",
+      "yes_price": "0.50",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20221468-1590075796-2381739142&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Saint Peter's Peacocks @ Quinnipiac Bobcats + Kansas City Chiefs @ Los Angeles Chargers",
+      "market_type": "2-leg parlay",
+      "american_odds": 101,
+      "implied_probability": 0.497,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Saint Peter's Peacocks @ Quinnipiac Bobcats",
+          "pick": "Quinnipiac Bobcats wins",
+          "odds": -170,
+          "implied_prob": "63%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20221468-1590075796-2381739142&type=Single",
+          "commence_time": "2027-01-01T19:00:00Z"
+        },
+        {
+          "matchup": "Kansas City Chiefs @ Los Angeles Chargers",
+          "pick": "Kansas City Chiefs wins",
+          "odds": -375,
+          "implied_prob": "79%",
+          "sport": "americanfootball_nfl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:44144-3451415-5411505&type=Single",
+          "commence_time": "2027-01-03T01:01:00Z"
+        }
+      ],
+      "close_time": "2027-01-01T19:00:00Z"
     }
   ]
 }
