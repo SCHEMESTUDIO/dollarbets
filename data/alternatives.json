@@ -1,178 +1,186 @@
 {
- "generated_at": "2027-01-01T02:32:49.332070+00:00",
+ "generated_at": "2027-01-02T02:32:09.700748+00:00",
  "markets": {
-  "pmus-3396423": {
-   "title": "The government shuts down by March 2027",
-   "platform": "polymarket_us",
-   "payout": 2.08,
-   "url": "https://polymarket.us/event/usfedgvmt-by-2026-12-31?marketSlug=gsc-usfedgvmt-by-2026-12-31-2027-03-20",
-   "category": "World",
+  "KXNFLFIRSTTDTEAM-27JAN03SEACAR-CAR": {
+   "title": "Carolina scores the first touchdown tonight",
+   "platform": "kalshi",
+   "payout": 2.22,
+   "url": "https://kalshi.com/markets/KXNFLFIRSTTDTEAM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Sports",
    "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-3396423",
-     "title": "The government shuts down by March 2027",
-     "url": "https://polymarket.us/event/usfedgvmt-by-2026-12-31?marketSlug=gsc-usfedgvmt-by-2026-12-31-2027-03-20",
-     "payout": 2.08,
+    "kalshi": {
+     "ticker": "KXNFLFIRSTTDTEAM-27JAN03SEACAR-CAR",
+     "title": "Carolina scores the first touchdown tonight",
+     "url": "https://kalshi.com/markets/KXNFLFIRSTTDTEAM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 2.22,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "pmus-3957774": {
-   "title": "Diesel tops $4.82 a gallon this week",
+  "pmus-3312534": {
+   "title": "Grok runs a Big Game ad in 2027",
    "platform": "polymarket_us",
-   "payout": 2.08,
-   "url": "https://polymarket.us/event/usdsl-week-2027-01-04?marketSlug=aaagaspc-usdsl-week-2027-01-04-gt4pt8200",
+   "payout": 2.22,
+   "url": "https://polymarket.us/event/biggame-ads-2027-02-14?marketSlug=sbacd-biggame-ads-2027-02-14-grok",
    "category": "Other",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3957774",
-     "title": "Diesel tops $4.82 a gallon this week",
-     "url": "https://polymarket.us/event/usdsl-week-2027-01-04?marketSlug=aaagaspc-usdsl-week-2027-01-04-gt4pt8200",
-     "payout": 2.08,
+     "ticker": "pmus-3312534",
+     "title": "Grok runs a Big Game ad in 2027",
+     "url": "https://polymarket.us/event/biggame-ads-2027-02-14?marketSlug=sbacd-biggame-ads-2027-02-14-grok",
+     "payout": 2.22,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXVANCERUBIOFIRST-28NOV07-MRUB": {
-   "title": "Rubio announces a 2028 run before Vance",
+  "KXDEELRIP-40-RIPP": {
+   "title": "Rippling IPOs before Deel",
    "platform": "kalshi",
-   "payout": 2.94,
-   "url": "https://kalshi.com/markets/KXVANCERUBIOFIRST?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "payout": 2.5,
+   "url": "https://kalshi.com/markets/KXDEELRIP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Financials",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXDEELRIP-40-RIPP",
+     "title": "Rippling IPOs before Deel",
+     "url": "https://kalshi.com/markets/KXDEELRIP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 2.5,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-4041996": {
+   "title": "Congress bans its own stock trading by 2027",
+   "platform": "polymarket_us",
+   "payout": 4.17,
+   "url": "https://polymarket.us/event/usleg-stockban?marketSlug=lawec-usleg-stockban-2027-06-30",
+   "category": "World",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-4041996",
+     "title": "Congress bans its own stock trading by 2027",
+     "url": "https://polymarket.us/event/usleg-stockban?marketSlug=lawec-usleg-stockban-2027-06-30",
+     "payout": 4.17,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXSERIEA1H-27JAN02ROMFRO-FRO": {
+   "title": "Frosinone wins the first half today",
+   "platform": "kalshi",
+   "payout": 5.56,
+   "url": "https://kalshi.com/markets/KXSERIEA1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+   "category": "Sports",
+   "alts": {
+    "kalshi": {
+     "ticker": "KXSERIEA1H-27JAN02ROMFRO-FRO",
+     "title": "Frosinone wins the first half today",
+     "url": "https://kalshi.com/markets/KXSERIEA1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 5.56,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "pmus-4087486": {
+   "title": "Hormuz shipping traffic is back to normal by 2027",
+   "platform": "polymarket_us",
+   "payout": 6.25,
+   "url": "https://polymarket.us/event/hormuz-normal?marketSlug=stsc-hormuz-normal-2027-04-30",
+   "category": "World",
+   "alts": {
+    "polymarket_us": {
+     "ticker": "pmus-4087486",
+     "title": "Hormuz shipping traffic is back to normal by 2027",
+     "url": "https://polymarket.us/event/hormuz-normal?marketSlug=stsc-hormuz-normal-2027-04-30",
+     "payout": 6.25,
+     "same": true,
+     "sim": 1.0
+    }
+   }
+  },
+  "KXNEWSOMKHANNAFIRST-28NOV07-GNEW": {
+   "title": "Newsom announces a 2028 run before Khanna",
+   "platform": "kalshi",
+   "payout": 12.66,
+   "url": "https://kalshi.com/markets/KXNEWSOMKHANNAFIRST?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Elections",
    "alts": {
     "kalshi": {
-     "ticker": "KXVANCERUBIOFIRST-28NOV07-MRUB",
-     "title": "Rubio announces a 2028 run before Vance",
-     "url": "https://kalshi.com/markets/KXVANCERUBIOFIRST?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 2.94,
+     "ticker": "KXNEWSOMKHANNAFIRST-28NOV07-GNEW",
+     "title": "Newsom announces a 2028 run before Khanna",
+     "url": "https://kalshi.com/markets/KXNEWSOMKHANNAFIRST?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 12.66,
      "same": true,
      "sim": 1.0
     },
     "polymarket_us": {
-     "ticker": "pmus-2110935",
-     "title": "Marco Rubio Announces a Presidential Run?: By June 30, 2027",
-     "url": "https://polymarket.us/event/uspres28-marrub?marketSlug=cranc-uspres28-marrub-2027-06-30",
-     "payout": 2.13,
+     "ticker": "pmus-2110943",
+     "title": "Gavin Newsom Announces a Presidential Run?: By June 30, 2027",
+     "url": "https://polymarket.us/event/uspres28-gavnew?marketSlug=cranc-uspres28-gavnew-2027-06-30",
+     "payout": 1.59,
      "same": false,
      "sim": 0.5
     }
    }
   },
-  "pmus-3592098": {
-   "title": "Someone solves P versus NP by 2028",
+  "pmus-3623520": {
+   "title": "Waymo launches in Washington DC by 2027",
    "platform": "polymarket_us",
-   "payout": 3.45,
-   "url": "https://polymarket.us/event/math-problems-2028?marketSlug=mathc-math-problems-2028-pvsnp",
+   "payout": 14.29,
+   "url": "https://polymarket.us/event/waymo-cities-2027?marketSlug=atlc-waymo-cities-2027-washingtondc",
    "category": "Science and Technology",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-3592098",
-     "title": "Someone solves P versus NP by 2028",
-     "url": "https://polymarket.us/event/math-problems-2028?marketSlug=mathc-math-problems-2028-pvsnp",
-     "payout": 3.45,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-4073753": {
-   "title": "The 10-year yield falls to 4.90% this month",
-   "platform": "polymarket_us",
-   "payout": 5.88,
-   "url": "https://polymarket.us/event/10yr-lw-mth-01-2027?marketSlug=tenyc-10yr-lw-mth-01-2027-lte4pt90",
-   "category": "Other",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-4073753",
-     "title": "The 10-year yield falls to 4.90% this month",
-     "url": "https://polymarket.us/event/10yr-lw-mth-01-2027?marketSlug=tenyc-10yr-lw-mth-01-2027-lte4pt90",
-     "payout": 5.88,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-1449276": {
-   "title": "Disclosure Day gets a Best Sound nomination",
-   "platform": "polymarket_us",
-   "payout": 5.88,
-   "url": "https://polymarket.us/event/oscars-nom-bstsound-2027-01-21?marketSlug=tac-oscars-nom-bstsound-2027-01-21-disday",
-   "category": "Entertainment",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-1449276",
-     "title": "Disclosure Day gets a Best Sound nomination",
-     "url": "https://polymarket.us/event/oscars-nom-bstsound-2027-01-21?marketSlug=tac-oscars-nom-bstsound-2027-01-21-disday",
-     "payout": 5.88,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-425811": {
-   "title": "JD Vance wins the 2028 election",
-   "platform": "polymarket_us",
-   "payout": 14.29,
-   "url": "https://polymarket.us/event/usp-2028-11-07?marketSlug=ewc-usp-2028-11-07-jdvan",
-   "category": "World",
-   "alts": {
-    "polymarket_us": {
-     "ticker": "pmus-425811",
-     "title": "JD Vance wins the 2028 election",
-     "url": "https://polymarket.us/event/usp-2028-11-07?marketSlug=ewc-usp-2028-11-07-jdvan",
+     "ticker": "pmus-3623520",
+     "title": "Waymo launches in Washington DC by 2027",
+     "url": "https://polymarket.us/event/waymo-cities-2027?marketSlug=atlc-waymo-cities-2027-washingtondc",
      "payout": 14.29,
      "same": true,
      "sim": 1.0
+    },
+    "kalshi": {
+     "ticker": "KXRAINDCM-27JAN-7",
+     "title": "Rain in Washington DC in Jan 2027?",
+     "url": "https://kalshi.com/markets/KXRAINDCM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+     "payout": 16.67,
+     "same": false,
+     "sim": 0.4
     }
    }
   },
   "MOON-27DEC31": {
-   "title": "NASA puts a person on the Moon before 2028",
+   "title": "NASA puts boots on the Moon before 2028",
    "platform": "kalshi",
-   "payout": 14.93,
+   "payout": 16.39,
    "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
    "category": "Science and Technology",
    "alts": {
     "kalshi": {
      "ticker": "MOON-27DEC31",
-     "title": "NASA puts a person on the Moon before 2028",
+     "title": "NASA puts boots on the Moon before 2028",
      "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 14.93,
+     "payout": 16.39,
      "same": true,
      "sim": 1.0
     }
    }
   },
-  "KXPOPESWIFT-27": {
-   "title": "Taylor Swift meets Pope Leo XIV before 2027",
-   "platform": "kalshi",
-   "payout": 50.0,
-   "url": "https://kalshi.com/markets/KXPOPESWIFT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-   "category": "Politics",
-   "alts": {
-    "kalshi": {
-     "ticker": "KXPOPESWIFT-27",
-     "title": "Taylor Swift meets Pope Leo XIV before 2027",
-     "url": "https://kalshi.com/markets/KXPOPESWIFT?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
-     "payout": 50.0,
-     "same": true,
-     "sim": 1.0
-    }
-   }
-  },
-  "pmus-1446941": {
-   "title": "Saturn Return lands a Best Adapted Screenplay nod",
+  "pmus-2708990": {
+   "title": "Bruno Mars is America's top artist in 2027",
    "platform": "polymarket_us",
    "payout": 100.0,
-   "url": "https://polymarket.us/event/oscars-nom-bstadascr-2027-01-21?marketSlug=tac-oscars-nom-bstadascr-2027-01-21-satret",
+   "url": "https://polymarket.us/event/sptfy-1-artst-us-yr-2027?marketSlug=ccrc-sptfy-1-artst-us-yr-2027-brumar",
    "category": "Entertainment",
    "alts": {
     "polymarket_us": {
-     "ticker": "pmus-1446941",
-     "title": "Saturn Return lands a Best Adapted Screenplay nod",
-     "url": "https://polymarket.us/event/oscars-nom-bstadascr-2027-01-21?marketSlug=tac-oscars-nom-bstadascr-2027-01-21-satret",
+     "ticker": "pmus-2708990",
+     "title": "Bruno Mars is America's top artist in 2027",
+     "url": "https://polymarket.us/event/sptfy-1-artst-us-yr-2027?marketSlug=ccrc-sptfy-1-artst-us-yr-2027-brumar",
      "payout": 100.0,
      "same": true,
      "sim": 1.0

@@ -1,0 +1,598 @@
+{
+  "generated_at": "2027-01-02T02:32:09.701274+00:00",
+  "market_count": 10,
+  "source": "kalshi+polymarket_us+polymarket",
+  "quip_pipeline": "v2",
+  "platform_mix": {
+    "kalshi": 5,
+    "polymarket_us": 5,
+    "polymarket": 0
+  },
+  "board": [
+    {
+      "ticker": "KXNFLFIRSTTDTEAM-27JAN03SEACAR-CAR",
+      "title": "Carolina scores the first touchdown tonight",
+      "subtitle": "SEA vs CAR (Jan 3)",
+      "yes_sub_title": "Carolina",
+      "no_sub_title": "Carolina",
+      "payout": 2.22,
+      "tier": "green",
+      "quip": "Keep Pounding, briefly",
+      "yes_price": "0.4500",
+      "volume": 10.55,
+      "category": "Sports",
+      "close_time": "2027-01-05T18:00:00Z",
+      "url": "https://kalshi.com/markets/KXNFLFIRSTTDTEAM?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 69.0,
+      "_specificity": 5,
+      "quip_alts": [
+        {
+          "quip": "Chuba punches it in and half of Charlotte calls out of work Monday",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "i have watched Panthers football completely sober and i want those Sundays back",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "Keep Pounding, briefly",
+          "mode": 9,
+          "score": 8.5
+        },
+        {
+          "quip": "$2.22 is also what Bank of America Stadium charges for hope",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "like your cousin scoring first in Madden before the fourth quarter arrives",
+          "mode": 6,
+          "score": 6.5
+        },
+        {
+          "quip": "king of the world for exactly one drive, then the iceberg",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "any team finding the end zone first is genuinely electric to me",
+          "mode": 3,
+          "score": 5.5
+        },
+        {
+          "quip": "the other sideline not even bothering to look up from the tablet",
+          "mode": 7,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3312534",
+      "title": "Grok runs a Big Game ad in 2027",
+      "subtitle": "",
+      "payout": 2.22,
+      "tier": "green",
+      "quip": "anime girl. seven million dollars",
+      "yes_price": "0.4500",
+      "volume": 0,
+      "category": "Other",
+      "close_time": "2027-02-22T04:59:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/biggame-ads-2027-02-14?marketSlug=sbacd-biggame-ads-2027-02-14-grok",
+      "platform": "polymarket_us",
+      "score": 30.0,
+      "quip_alts": [
+        {
+          "quip": "halftime ends, lights dim, Elon narrates the whole thing himself in that voice",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "i'll be in the kitchen getting a beer and i will still hear it",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "anime girl. seven million dollars",
+          "mode": 9,
+          "score": 9
+        },
+        {
+          "quip": "seven million bucks to say based at 120 million Americans",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "Crypto.com 2022 energy except the mascot argues with you about demographics",
+          "mode": 6,
+          "score": 7
+        },
+        {
+          "quip": "the Clydesdales are being walked out back for this",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "honestly i want chatbots buying ad time, it's the last real benchmark",
+          "mode": 3,
+          "score": 5.5
+        },
+        {
+          "quip": "Temu budget, Tesla markup",
+          "mode": 7,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXDEELRIP-40-RIPP",
+      "title": "Rippling IPOs before Deel",
+      "subtitle": "Before 2040",
+      "yes_sub_title": "Rippling",
+      "no_sub_title": "Rippling",
+      "payout": 2.5,
+      "tier": "green",
+      "quip": "Deel's guy flushing a phone in a bathroom while the opening bell rings",
+      "yes_price": "0.4000",
+      "volume": 4446.93,
+      "category": "Financials",
+      "close_time": "2040-01-01T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXDEELRIP?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 69.0,
+      "_specificity": 15,
+      "quip_alts": [
+        {
+          "quip": "Deel's guy flushing a phone in a bathroom while the opening bell rings",
+          "mode": 1,
+          "score": 9
+        },
+        {
+          "quip": "my HR portal takes nine minutes to load and these guys are going public",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "payroll software noir continues",
+          "mode": 9,
+          "score": 4.5
+        },
+        {
+          "quip": "\"we're a people platform,\" says the man who hired a corporate spy",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "two HR departments doing Yankees Red Sox and nobody in America is watching",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "Michael Corleone settling all family business via direct deposit",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "i love when the boring software guys develop a genuine blood feud",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "$2.50 a share and one pending lawsuit in the risk factors",
+          "mode": 5,
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-4041996",
+      "title": "Congress bans its own stock trading by 2027",
+      "subtitle": "",
+      "payout": 4.17,
+      "tier": "yellow",
+      "quip": "like asking the offensive line to call holding on themselves",
+      "yes_price": "0.2400",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2029-01-15T04:00:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/usleg-stockban?marketSlug=lawec-usleg-stockban-2027-06-30",
+      "platform": "polymarket_us",
+      "score": 119.0,
+      "quip_alts": [
+        {
+          "quip": "i would like to be insider traded at just once in my life",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "a thousand congressional brokers updating LinkedIn in very nice suits",
+          "mode": 1,
+          "score": 6.5
+        },
+        {
+          "quip": "the portfolio pandemic ends",
+          "mode": 9,
+          "score": 4
+        },
+        {
+          "quip": "24 cents says they vote away their own second income",
+          "mode": 5,
+          "score": 8
+        },
+        {
+          "quip": "like asking the offensive line to call holding on themselves",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "\"we are working on it,\" he says, loading up on semiconductor calls",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "a Congress that has to beat the market on vibes alone. beautiful",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "my representative suddenly developing a deep passion for commercial real estate",
+          "mode": 7,
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "ticker": "KXSERIEA1H-27JAN02ROMFRO-FRO",
+      "title": "Frosinone wins the first half today",
+      "subtitle": "ROM vs FRO (Jan 2)",
+      "yes_sub_title": "Frosinone wins 1st Half",
+      "no_sub_title": "Frosinone wins 1st Half",
+      "payout": 5.56,
+      "tier": "yellow",
+      "quip": "leading after one quarter of a Tuesday MACtion game, same serotonin",
+      "yes_price": "0.1800",
+      "volume": 0.0,
+      "category": "Sports",
+      "close_time": "2027-01-04T17:00:00Z",
+      "url": "https://kalshi.com/markets/KXSERIEA1H?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 74.0,
+      "_specificity": 5,
+      "quip_alts": [
+        {
+          "quip": "i could not find Frosinone on a map and i am fully invested",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "halftime whistle hits, the Stirpe loses it, the second half ruins everything",
+          "mode": 1,
+          "score": 7
+        },
+        {
+          "quip": "45 minutes of joy",
+          "mode": 9,
+          "score": 4.5
+        },
+        {
+          "quip": "leading after one quarter of a Tuesday MACtion game, same serotonin",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "Cinderella leaving the ball at halftime instead of midnight",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "Serie B first halves are the purest football being played anywhere",
+          "mode": 3,
+          "score": 6
+        },
+        {
+          "quip": "$5.56 for 45 minutes of Ciociaria delirium",
+          "mode": 5,
+          "score": 6.5
+        },
+        {
+          "quip": "i set an alarm for Italian second division and my girlfriend has questions",
+          "mode": 2,
+          "score": 7
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-4087486",
+      "title": "Hormuz shipping traffic is back to normal by 2027",
+      "subtitle": "",
+      "payout": 6.25,
+      "tier": "yellow",
+      "quip": "my local Shell charging me like the strait is still on fire",
+      "yes_price": "0.1600",
+      "volume": 0,
+      "category": "World",
+      "close_time": "2027-05-15T03:59:59Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/hormuz-normal?marketSlug=stsc-hormuz-normal-2027-04-30",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "i learned what a chokepoint was last year and i cannot unlearn it",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "tanker horns everywhere, Brent drops four bucks, nobody tells the gas stations",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "boats doing boat things again",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "16 cents that the world's most important hallway reopens",
+          "mode": 5,
+          "score": 7.5
+        },
+        {
+          "quip": "the 405 clearing completely at 5pm. deeply suspicious",
+          "mode": 6,
+          "score": 8.5
+        },
+        {
+          "quip": "the scene where the music goes calm and you absolutely do not trust it",
+          "mode": 8,
+          "score": 7
+        },
+        {
+          "quip": "\"it was never closed,\" says man standing in front of an enormous map",
+          "mode": 4,
+          "score": 7
+        },
+        {
+          "quip": "my local Shell charging me like the strait is still on fire",
+          "mode": 2,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "KXNEWSOMKHANNAFIRST-28NOV07-GNEW",
+      "title": "Newsom announces a 2028 run before Khanna",
+      "subtitle": "Before Nov 7, 2028",
+      "yes_sub_title": "Gavin Newsom",
+      "no_sub_title": "Gavin Newsom",
+      "payout": 12.66,
+      "tier": "orange",
+      "quip": "the hair enters the room and Newsom walks in nine seconds later",
+      "yes_price": "0.0790",
+      "volume": 1.0,
+      "category": "Elections",
+      "close_time": "2028-11-07T04:59:00Z",
+      "url": "https://kalshi.com/markets/KXNEWSOMKHANNAFIRST?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 84.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "the hair enters the room and Newsom walks in nine seconds later",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "i can already hear the acoustic guitar in the announcement video",
+          "mode": 2,
+          "score": 7.5
+        },
+        {
+          "quip": "announcement hair is ready",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "like a quarterback declaring for the draft in early October",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "\"i'm not running\" is the new \"i'll be back\"",
+          "mode": 8,
+          "score": 7.5
+        },
+        {
+          "quip": "7 cents and a podcast studio already booked in Sacramento",
+          "mode": 5,
+          "score": 7
+        },
+        {
+          "quip": "starting 2028 this early is honestly exhilarating and i need help",
+          "mode": 3,
+          "score": 5
+        },
+        {
+          "quip": "Khanna finding out on his phone like the rest of us",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-3623520",
+      "title": "Waymo launches in Washington DC by 2027",
+      "subtitle": "",
+      "payout": 14.29,
+      "tier": "orange",
+      "quip": "i trust the software more than the guy with the Maryland plates",
+      "yes_price": "0.0700",
+      "volume": 0,
+      "category": "Science and Technology",
+      "close_time": "2028-01-08T04:59:00Z",
+      "_specificity": 20,
+      "url": "https://polymarket.us/event/waymo-cities-2027?marketSlug=atlc-waymo-cities-2027-washingtondc",
+      "platform": "polymarket_us",
+      "score": 45.0,
+      "quip_alts": [
+        {
+          "quip": "first one gets swallowed by a motorcade and becomes a national security briefing",
+          "mode": 1,
+          "score": 8
+        },
+        {
+          "quip": "i'd let a robot drive me through a city a Frenchman designed drunk",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "circles forever. traffic circles",
+          "mode": 9,
+          "score": 6
+        },
+        {
+          "quip": "\"sir, the vehicle is refusing to enter Virginia\"",
+          "mode": 4,
+          "score": 8.5
+        },
+        {
+          "quip": "DC drivers versus a polite robot is Ohio State versus a kicker",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "HAL merging onto the Beltway. i'm sorry Dave, this is K Street",
+          "mode": 8,
+          "score": 8
+        },
+        {
+          "quip": "$14 says a senator yells at an empty driver's seat by March",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "i trust the software more than the guy with the Maryland plates",
+          "mode": 2,
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "ticker": "MOON-27DEC31",
+      "title": "NASA puts boots on the Moon before 2028",
+      "subtitle": "Moon landing",
+      "yes_sub_title": "Before 2028",
+      "no_sub_title": "Before 2028",
+      "payout": 16.39,
+      "tier": "red",
+      "quip": "like the Jets promising a playoff run in the middle of June",
+      "yes_price": "0.0610",
+      "volume": 247286.95,
+      "category": "Science and Technology",
+      "close_time": "2027-12-31T15:00:00Z",
+      "url": "https://kalshi.com/markets/KXMOON?referral=e690aa11-1f29-49d1-b27f-d5e6ccf38d9f",
+      "score": 134.0,
+      "_specificity": 20,
+      "quip_alts": [
+        {
+          "quip": "i fall for this every year like a guy rejoining a gym in January",
+          "mode": 2,
+          "score": 8.5
+        },
+        {
+          "quip": "flag goes up, livestream buffers, somebody's mom asks if it's real",
+          "mode": 1,
+          "score": 7.5
+        },
+        {
+          "quip": "boots, dust, twelve delays",
+          "mode": 9,
+          "score": 6.5
+        },
+        {
+          "quip": "\"the rocket is ready,\" says man standing beside an unfinished rocket",
+          "mode": 4,
+          "score": 7.5
+        },
+        {
+          "quip": "like the Jets promising a playoff run in the middle of June",
+          "mode": 6,
+          "score": 9
+        },
+        {
+          "quip": "Kubrick's unavailable this time, we already checked",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "$16.39 is roughly what's left in the budget for actual boots",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "people back on the moon would make me cry in a parking lot",
+          "mode": 3,
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "ticker": "pmus-2708990",
+      "title": "Bruno Mars is America's top artist in 2027",
+      "subtitle": "",
+      "payout": 100.0,
+      "tier": "purple",
+      "quip": "a dollar turns into a hundred, 24K magic, very on brand",
+      "yes_price": "0.0100",
+      "volume": 0,
+      "category": "Entertainment",
+      "close_time": "2027-12-16T04:00:00Z",
+      "_specificity": 15,
+      "url": "https://polymarket.us/event/sptfy-1-artst-us-yr-2027?marketSlug=ccrc-sptfy-1-artst-us-yr-2027-brumar",
+      "platform": "polymarket_us",
+      "score": 52.0,
+      "quip_alts": [
+        {
+          "quip": "my gym playlist is a Bruno Mars monoculture and i refuse all help",
+          "mode": 2,
+          "score": 8
+        },
+        {
+          "quip": "every wedding DJ in America gets handed the same USB stick that January",
+          "mode": 1,
+          "score": 8.5
+        },
+        {
+          "quip": "silk pajamas, lasting power",
+          "mode": 9,
+          "score": 5
+        },
+        {
+          "quip": "a dollar turns into a hundred, 24K magic, very on brand",
+          "mode": 5,
+          "score": 8.5
+        },
+        {
+          "quip": "a 41 year old winning the batting title out of absolutely nowhere",
+          "mode": 6,
+          "score": 8
+        },
+        {
+          "quip": "Peter Gene Hernandez, still undefeated",
+          "mode": 8,
+          "score": 8.5
+        },
+        {
+          "quip": "the man has never made a bad song and i have checked twice",
+          "mode": 3,
+          "score": 8
+        },
+        {
+          "quip": "Drake and Morgan quietly sharing a Hawaiian shortstack in the corner",
+          "mode": 7,
+          "score": 8
+        }
+      ]
+    }
+  ]
+}

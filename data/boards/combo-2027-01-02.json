@@ -1,0 +1,436 @@
+{
+  "generated_at": "2027-01-02T02:32:53.659782+00:00",
+  "board_type": "combo-meal",
+  "board_name": "the combo meal",
+  "market_count": 10,
+  "source": "odds_api",
+  "tier_mix": {
+    "green": 10
+  },
+  "sport_mix": {
+    "Multi": 7,
+    "NCAAB": 3
+  },
+  "board": [
+    {
+      "ticker": "PARLAY-55D5587D",
+      "title": "Over 231.5 + Iowa Hawkeyes wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "steady hands",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:54025-5372370-9218717&type=Single",
+      "sport": "basketball_nba",
+      "sport_display": "Multi",
+      "matchup": "Orlando Magic @ Detroit Pistons + Ohio State Buckeyes @ Iowa Hawkeyes",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.388,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Orlando Magic @ Detroit Pistons",
+          "pick": "Over 231.5",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:54025-5372370-9218717&type=Single",
+          "commence_time": "2027-01-02T00:41:00Z"
+        },
+        {
+          "matchup": "Ohio State Buckeyes @ Iowa Hawkeyes",
+          "pick": "Iowa Hawkeyes wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20223291-1590212784-2382122350&type=Single",
+          "commence_time": "2027-01-02T17:00:00Z"
+        }
+      ],
+      "close_time": "2027-01-02T00:41:00Z"
+    },
+    {
+      "ticker": "PARLAY-6F29A5E5",
+      "title": "Over 231.5 + Stony Brook Seawolves wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "steady hands",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:54025-5372370-9218717&type=Single",
+      "sport": "basketball_nba",
+      "sport_display": "Multi",
+      "matchup": "Orlando Magic @ Detroit Pistons + Stony Brook Seawolves @ Hofstra Pride",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.388,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Orlando Magic @ Detroit Pistons",
+          "pick": "Over 231.5",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:54025-5372370-9218717&type=Single",
+          "commence_time": "2027-01-02T00:41:00Z"
+        },
+        {
+          "matchup": "Stony Brook Seawolves @ Hofstra Pride",
+          "pick": "Stony Brook Seawolves wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20223318-1590212866-2382122405&type=Single",
+          "commence_time": "2027-01-02T19:00:00Z"
+        }
+      ],
+      "close_time": "2027-01-02T00:41:00Z"
+    },
+    {
+      "ticker": "PARLAY-A3531230",
+      "title": "Over 231.5 + Calgary Flames +1.5",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "routine maintenance",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=6:54025-5372370-9218717&type=Single",
+      "sport": "basketball_nba",
+      "sport_display": "Multi",
+      "matchup": "Orlando Magic @ Detroit Pistons + Calgary Flames @ Winnipeg Jets",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.388,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Orlando Magic @ Detroit Pistons",
+          "pick": "Over 231.5",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:54025-5372370-9218717&type=Single",
+          "commence_time": "2027-01-02T00:41:00Z"
+        },
+        {
+          "matchup": "Calgary Flames @ Winnipeg Jets",
+          "pick": "Calgary Flames +1.5",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180857-1586053531-2371162441&type=Single",
+          "commence_time": "2027-01-03T00:10:00Z"
+        }
+      ],
+      "close_time": "2027-01-02T00:41:00Z"
+    },
+    {
+      "ticker": "PARLAY-06A2BEFA",
+      "title": "Iowa Hawkeyes wins + Stony Brook Seawolves wins",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "checking all the boxes",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20223291-1590212784-2382122350&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "NCAAB",
+      "matchup": "Ohio State Buckeyes @ Iowa Hawkeyes + Stony Brook Seawolves @ Hofstra Pride",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.388,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Ohio State Buckeyes @ Iowa Hawkeyes",
+          "pick": "Iowa Hawkeyes wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20223291-1590212784-2382122350&type=Single",
+          "commence_time": "2027-01-02T17:00:00Z"
+        },
+        {
+          "matchup": "Stony Brook Seawolves @ Hofstra Pride",
+          "pick": "Stony Brook Seawolves wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20223318-1590212866-2382122405&type=Single",
+          "commence_time": "2027-01-02T19:00:00Z"
+        }
+      ],
+      "close_time": "2027-01-02T17:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-FA4A2B64",
+      "title": "Iowa Hawkeyes wins + Calgary Flames +1.5",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "clock in, cash out",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20223291-1590212784-2382122350&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Ohio State Buckeyes @ Iowa Hawkeyes + Calgary Flames @ Winnipeg Jets",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.388,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Ohio State Buckeyes @ Iowa Hawkeyes",
+          "pick": "Iowa Hawkeyes wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20223291-1590212784-2382122350&type=Single",
+          "commence_time": "2027-01-02T17:00:00Z"
+        },
+        {
+          "matchup": "Calgary Flames @ Winnipeg Jets",
+          "pick": "Calgary Flames +1.5",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180857-1586053531-2371162441&type=Single",
+          "commence_time": "2027-01-03T00:10:00Z"
+        }
+      ],
+      "close_time": "2027-01-02T17:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-C3C94737",
+      "title": "Stony Brook Seawolves wins + Calgary Flames +1.5",
+      "payout": 2.58,
+      "tier": "green",
+      "quip": "another day at the office",
+      "yes_price": "0.39",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20223318-1590212866-2382122405&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Stony Brook Seawolves @ Hofstra Pride + Calgary Flames @ Winnipeg Jets",
+      "market_type": "2-leg parlay",
+      "american_odds": 158,
+      "implied_probability": 0.388,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Stony Brook Seawolves @ Hofstra Pride",
+          "pick": "Stony Brook Seawolves wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20223318-1590212866-2382122405&type=Single",
+          "commence_time": "2027-01-02T19:00:00Z"
+        },
+        {
+          "matchup": "Calgary Flames @ Winnipeg Jets",
+          "pick": "Calgary Flames +1.5",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180857-1586053531-2371162441&type=Single",
+          "commence_time": "2027-01-03T00:10:00Z"
+        }
+      ],
+      "close_time": "2027-01-02T19:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-D5FD560C",
+      "title": "Iowa State Cyclones wins + Over 231.5",
+      "payout": 2.61,
+      "tier": "green",
+      "quip": "the fundamentals",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20223292-1590212787-2382122352&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Arizona Wildcats @ Iowa State Cyclones + Orlando Magic @ Detroit Pistons",
+      "market_type": "2-leg parlay",
+      "american_odds": 161,
+      "implied_probability": 0.383,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Arizona Wildcats @ Iowa State Cyclones",
+          "pick": "Iowa State Cyclones wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20223292-1590212787-2382122352&type=Single",
+          "commence_time": "2027-01-02T17:00:00Z"
+        },
+        {
+          "matchup": "Orlando Magic @ Detroit Pistons",
+          "pick": "Over 231.5",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "basketball_nba",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=6:54025-5372370-9218717&type=Single",
+          "commence_time": "2027-01-02T00:41:00Z"
+        }
+      ],
+      "close_time": "2027-01-02T00:41:00Z"
+    },
+    {
+      "ticker": "PARLAY-B3D07640",
+      "title": "Iowa State Cyclones wins + Iowa Hawkeyes wins",
+      "payout": 2.61,
+      "tier": "green",
+      "quip": "the safe bet",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20223292-1590212787-2382122352&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "NCAAB",
+      "matchup": "Arizona Wildcats @ Iowa State Cyclones + Ohio State Buckeyes @ Iowa Hawkeyes",
+      "market_type": "2-leg parlay",
+      "american_odds": 161,
+      "implied_probability": 0.383,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Arizona Wildcats @ Iowa State Cyclones",
+          "pick": "Iowa State Cyclones wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20223292-1590212787-2382122352&type=Single",
+          "commence_time": "2027-01-02T17:00:00Z"
+        },
+        {
+          "matchup": "Ohio State Buckeyes @ Iowa Hawkeyes",
+          "pick": "Iowa Hawkeyes wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20223291-1590212784-2382122350&type=Single",
+          "commence_time": "2027-01-02T17:00:00Z"
+        }
+      ],
+      "close_time": "2027-01-02T17:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-349D63A1",
+      "title": "Iowa State Cyclones wins + Stony Brook Seawolves wins",
+      "payout": 2.61,
+      "tier": "green",
+      "quip": "steady hands",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20223292-1590212787-2382122352&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "NCAAB",
+      "matchup": "Arizona Wildcats @ Iowa State Cyclones + Stony Brook Seawolves @ Hofstra Pride",
+      "market_type": "2-leg parlay",
+      "american_odds": 161,
+      "implied_probability": 0.383,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Arizona Wildcats @ Iowa State Cyclones",
+          "pick": "Iowa State Cyclones wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20223292-1590212787-2382122352&type=Single",
+          "commence_time": "2027-01-02T17:00:00Z"
+        },
+        {
+          "matchup": "Stony Brook Seawolves @ Hofstra Pride",
+          "pick": "Stony Brook Seawolves wins",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20223318-1590212866-2382122405&type=Single",
+          "commence_time": "2027-01-02T19:00:00Z"
+        }
+      ],
+      "close_time": "2027-01-02T17:00:00Z"
+    },
+    {
+      "ticker": "PARLAY-2DCD5F42",
+      "title": "Iowa State Cyclones wins + Calgary Flames +1.5",
+      "payout": 2.61,
+      "tier": "green",
+      "quip": "paint drying, but profitable",
+      "yes_price": "0.38",
+      "category": "sports-parlay",
+      "platform": "betmgm",
+      "platform_display": "BetMGM",
+      "url": "https://sports.{state}.betmgm.com/en/sports?options=20223292-1590212787-2382122352&type=Single",
+      "sport": "basketball_ncaab",
+      "sport_display": "Multi",
+      "matchup": "Arizona Wildcats @ Iowa State Cyclones + Calgary Flames @ Winnipeg Jets",
+      "market_type": "2-leg parlay",
+      "american_odds": 161,
+      "implied_probability": 0.383,
+      "has_deep_link": true,
+      "type": "parlay",
+      "num_legs": 2,
+      "legs": [
+        {
+          "matchup": "Arizona Wildcats @ Iowa State Cyclones",
+          "pick": "Iowa State Cyclones wins",
+          "odds": -160,
+          "implied_prob": "62%",
+          "sport": "basketball_ncaab",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20223292-1590212787-2382122352&type=Single",
+          "commence_time": "2027-01-02T17:00:00Z"
+        },
+        {
+          "matchup": "Calgary Flames @ Winnipeg Jets",
+          "pick": "Calgary Flames +1.5",
+          "odds": -165,
+          "implied_prob": "62%",
+          "sport": "icehockey_nhl",
+          "deep_link": "https://sports.{state}.betmgm.com/en/sports?options=20180857-1586053531-2371162441&type=Single",
+          "commence_time": "2027-01-03T00:10:00Z"
+        }
+      ],
+      "close_time": "2027-01-02T17:00:00Z"
+    }
+  ]
+}
